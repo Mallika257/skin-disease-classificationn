@@ -1,0 +1,24 @@
+{
+    "image_size": [
+        224,
+        224
+    ],
+    "batch_size": 32,
+    "seed": 42,
+    "normalization": "none",
+    "augmentation": {
+        "random_horizontal_flip": true,
+        "random_vertical_flip": true,
+        "random_rot90": true,
+        "random_zoom": {
+            "min_scale": 0.85,
+            "max_scale": 1.0
+        },
+        "random_contrast": {
+            "lower": 0.85,
+            "upper": 1.15
+        }
+    },
+    "prefetch": true,
+    "cache": true
+}

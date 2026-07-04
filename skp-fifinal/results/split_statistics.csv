@@ -1,0 +1,22 @@
+Dataset,Class,Image Count,Lesion Count,Percentage
+Train,akiec,222,159,3.1801
+Train,bcc,361,229,5.1712
+Train,bkl,772,509,11.0586
+Train,df,71,51,1.017
+Train,mel,773,430,11.0729
+Train,nv,4683,3782,67.0821
+Train,vasc,99,69,1.4181
+Validation,akiec,53,34,3.4595
+Validation,bcc,82,49,5.3525
+Validation,bkl,160,109,10.4439
+Validation,df,24,11,1.5666
+Validation,mel,173,92,11.2924
+Validation,nv,1018,810,66.4491
+Validation,vasc,22,15,1.436
+Test,akiec,52,35,3.4621
+Test,bcc,71,49,4.727
+Test,bkl,167,109,11.1185
+Test,df,20,11,1.3316
+Test,mel,167,92,11.1185
+Test,nv,1004,811,66.8442
+Test,vasc,21,14,1.3981

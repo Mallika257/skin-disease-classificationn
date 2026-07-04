@@ -1,0 +1,22 @@
+============================================================
+               DATA PIPELINE GENERATION VALIDATION REPORT
+============================================================
+
+  Validation Status:     [PASS] Dataset Batching Verified
+  Image Size Config:     (224, 224)
+  Batch Size Config:     32
+  Normalization Type:    none
+
+  Train Batch Images:    (32, 224, 224, 3)
+  Train Batch Labels:    (32,)
+  Validation Batch Img:  (32, 224, 224, 3)
+  Validation Batch Lbl:  (32,)
+  Test Batch Images:     (32, 224, 224, 3)
+  Test Batch Labels:     (32,)
+
+  Label DataType:        <dtype: 'int32'>
+  Image DataType:        <dtype: 'float32'>
+  Min Pixel Value (Tr):  0.0000
+  Max Pixel Value (Tr):  255.0000
+
+============================================================

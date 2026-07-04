@@ -1,0 +1,17 @@
+Python Executables:
+C:\Users\ASUS\AppData\Local\Programs\Python\Python311\python.exe
+C:\Users\ASUS\AppData\Local\Programs\Python\Python312\python.exe
+
+Streamlit Executable:
+C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Scripts\streamlit.exe
+
+Python Version:
+Python 3.11.0
+
+Streamlit Version Details:
+Name: streamlit
+Version: 1.58.0
+Location: C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\site-packages
+
+Working Directory (pwd):
+C:\Users\ASUS\Desktop\SkinPrj

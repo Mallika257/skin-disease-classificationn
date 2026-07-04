@@ -1,0 +1,90 @@
+2026-06-15 10:19:05,963 [INFO] train_efficientnet: ================================================================================
+2026-06-15 10:19:05,964 [INFO] train_efficientnet:    HAM10000 EFFICIENTNETB0 DEEP LEARNING TRAINING SYSTEM
+2026-06-15 10:19:05,964 [INFO] train_efficientnet: ================================================================================
+2026-06-15 10:19:05,965 [INFO] train_efficientnet: === System Environment ===
+2026-06-15 10:19:05,965 [INFO] train_efficientnet:   TensorFlow Version: 2.19.0
+2026-06-15 10:19:05,966 [INFO] train_efficientnet:   CUDA Built Support: Yes
+2026-06-15 10:19:05,966 [INFO] train_efficientnet:   Number of GPUs Available: 1
+2026-06-15 10:19:05,967 [INFO] train_efficientnet:     GPU 0: /physical_device:GPU:0
+2026-06-15 10:19:05,967 [INFO] train_efficientnet: ================================================================================
+2026-06-15 10:19:05,968 [INFO] train_efficientnet: Random seeds set to 42 for Python, NumPy, and TensorFlow.
+2026-06-15 10:19:05,971 [INFO] train_efficientnet: Loaded and mapped class weights successfully:
+2026-06-15 10:19:05,971 [INFO] train_efficientnet:   Class 0 (akiec): 4.3753
+2026-06-15 10:19:05,972 [INFO] train_efficientnet:   Class 1 (bcc): 2.7835
+2026-06-15 10:19:05,973 [INFO] train_efficientnet:   Class 2 (bkl): 1.3018
+2026-06-15 10:19:05,973 [INFO] train_efficientnet:   Class 3 (df): 12.4410
+2026-06-15 10:19:05,974 [INFO] train_efficientnet:   Class 4 (mel): 1.2855
+2026-06-15 10:19:05,974 [INFO] train_efficientnet:   Class 5 (nv): 0.2134
+2026-06-15 10:19:05,975 [INFO] train_efficientnet:   Class 6 (vasc): 10.0755
+2026-06-15 10:19:05,975 [INFO] train_efficientnet: Initializing HAM10000 Data Pipeline at 224x224, Batch Size 8...
+2026-06-15 10:19:09,418 [INFO] train_efficientnet: EfficientNetB0 functional model built successfully with ImageNet preprocessing.
+2026-06-15 10:19:09,437 [INFO] train_efficientnet: Saved model summary to /mnt/c/Users/ASUS/Desktop/SkinPrj/results/efficientnet_model_summary.txt
+2026-06-15 10:19:09,440 [INFO] train_efficientnet: === Pre-Training Experiment Summary ===
+2026-06-15 10:19:09,441 [INFO] train_efficientnet:   Training Samples:    6981
+2026-06-15 10:19:09,441 [INFO] train_efficientnet:   Validation Samples:  1532
+2026-06-15 10:19:09,441 [INFO] train_efficientnet:   Test Samples:        1502
+2026-06-15 10:19:09,442 [INFO] train_efficientnet:   Model Parameters:
+2026-06-15 10:19:09,442 [INFO] train_efficientnet:     Total Parameters:         4,412,842
+2026-06-15 10:19:09,443 [INFO] train_efficientnet:     Trainable Parameters:     362,503
+2026-06-15 10:19:09,443 [INFO] train_efficientnet:     Non-Trainable Parameters: 4,050,339.0
+2026-06-15 10:19:09,444 [INFO] train_efficientnet:   Class Imbalance Weights:
+2026-06-15 10:19:09,445 [INFO] train_efficientnet:     Class 0 (akiec): 4.3753
+2026-06-15 10:19:09,445 [INFO] train_efficientnet:     Class 1 (bcc): 2.7835
+2026-06-15 10:19:09,446 [INFO] train_efficientnet:     Class 2 (bkl): 1.3018
+2026-06-15 10:19:09,446 [INFO] train_efficientnet:     Class 3 (df): 12.4410
+2026-06-15 10:19:09,447 [INFO] train_efficientnet:     Class 4 (mel): 1.2855
+2026-06-15 10:19:09,447 [INFO] train_efficientnet:     Class 5 (nv): 0.2134
+2026-06-15 10:19:09,447 [INFO] train_efficientnet:     Class 6 (vasc): 10.0755
+2026-06-15 10:19:09,448 [INFO] train_efficientnet: ================================================================================
+2026-06-15 10:19:09,448 [INFO] train_efficientnet: Running pre-training sanity check on a single batch functional pass...
+2026-06-15 10:19:12,606 [INFO] train_efficientnet:   [PASS] Input shape verified: (8, 224, 224, 3)
+2026-06-15 10:19:12,607 [INFO] train_efficientnet:   [PASS] Output shape verified: (8, 7)
+2026-06-15 10:19:12,608 [INFO] train_efficientnet:   [PASS] Softmax validation verified: outputs sum to 1.0
+2026-06-15 10:19:12,608 [INFO] train_efficientnet: Pre-training sanity check passed successfully.
+2026-06-15 10:19:12,611 [INFO] train_efficientnet: ================================================================================
+2026-06-15 10:19:12,611 [INFO] train_efficientnet: Starting Stage 1: Feature Extraction
+2026-06-15 10:19:12,612 [INFO] train_efficientnet: === Layer Statistics: Stage 1 Initialization ===
+2026-06-15 10:19:12,612 [INFO] train_efficientnet: Backbone (EfficientNetB0) Layers:
+2026-06-15 10:19:12,613 [INFO] train_efficientnet:   Total layers:      238
+2026-06-15 10:19:12,614 [INFO] train_efficientnet:   Frozen layers:     238
+2026-06-15 10:19:12,614 [INFO] train_efficientnet:   Trainable layers:  0
+2026-06-15 10:19:12,614 [INFO] train_efficientnet: Functional Model (Top-Level Container) Layers:
+2026-06-15 10:19:12,615 [INFO] train_efficientnet:   Total layers:      14
+2026-06-15 10:19:12,615 [INFO] train_efficientnet:   Frozen layers:     1
+2026-06-15 10:19:12,616 [INFO] train_efficientnet:   Trainable layers:  13
+2026-06-15 10:19:12,616 [INFO] train_efficientnet: Using SparseCategoricalCrossentropy as specified by USE_FOCAL_LOSS=False
+2026-06-15 10:33:20,234 [INFO] train_efficientnet: Stage 1 Training Complete.
+2026-06-15 10:33:20,235 [INFO] train_efficientnet: Stage 1 completed after 12 epochs.
+2026-06-15 10:33:20,236 [INFO] train_efficientnet: Starting Stage 2: Fine-Tuning unfreezing from layer index 162
+2026-06-15 10:33:20,239 [INFO] train_efficientnet: === Layer Statistics: Stage 2 Initialization ===
+2026-06-15 10:33:20,240 [INFO] train_efficientnet: Backbone (EfficientNetB0) Layers:
+2026-06-15 10:33:20,240 [INFO] train_efficientnet:   Total layers:      238
+2026-06-15 10:33:20,240 [INFO] train_efficientnet:   Frozen layers:     178
+2026-06-15 10:33:20,241 [INFO] train_efficientnet:   Trainable layers:  60
+2026-06-15 10:33:20,242 [INFO] train_efficientnet: Functional Model (Top-Level Container) Layers:
+2026-06-15 10:33:20,242 [INFO] train_efficientnet:   Total layers:      14
+2026-06-15 10:33:20,243 [INFO] train_efficientnet:   Frozen layers:     0
+2026-06-15 10:33:20,244 [INFO] train_efficientnet:   Trainable layers:  14
+2026-06-15 10:51:41,240 [INFO] train_efficientnet: Stage 2 Fine-Tuning Complete.
+2026-06-15 10:51:41,243 [INFO] train_efficientnet: Stage 2 completed. Total epochs trained: 27
+2026-06-15 10:51:41,868 [INFO] train_efficientnet: Saved final model binary to models/efficientnet_final.keras
+2026-06-15 10:51:41,869 [INFO] train_efficientnet: Loading best checkpoints model from models/efficientnet_best.keras...
+2026-06-15 10:51:43,244 [INFO] train_efficientnet: Evaluating best model on Validation dataset...
+2026-06-15 10:51:43,244 [INFO] train_efficientnet: Extracting true labels and predicting scores...
+2026-06-15 10:52:05,558 [INFO] train_efficientnet: Evaluating best model on Test dataset...
+2026-06-15 10:52:05,559 [INFO] train_efficientnet: Extracting true labels and predicting scores...
+2026-06-15 10:52:26,292 [INFO] train_efficientnet: Saved figures/efficientnet_accuracy.png
+2026-06-15 10:52:26,483 [INFO] train_efficientnet: Saved figures/efficientnet_loss.png
+2026-06-15 10:52:26,857 [INFO] train_efficientnet: Saved confusion matrix plot to figures/efficientnet_confusion_matrix.png
+2026-06-15 10:52:26,862 [INFO] train_efficientnet: Saved final metrics JSON to results/efficientnet_metrics.json
+2026-06-15 10:52:26,865 [INFO] train_efficientnet: Saved classification report to results/efficientnet_classification_report.txt
+2026-06-15 10:52:26,868 [INFO] train_efficientnet: Saved experiment summary markdown to results/efficientnet_experiment_summary.md
+2026-06-15 10:52:26,868 [INFO] train_efficientnet: Generating model comparison report...
+2026-06-15 10:52:26,871 [INFO] train_efficientnet: Loaded MobileNetV3 test metrics dynamically from /mnt/c/Users/ASUS/Desktop/SkinPrj/results/mobilenet_metrics.json
+2026-06-15 10:52:26,874 [INFO] train_efficientnet: Saved comparison report to /mnt/c/Users/ASUS/Desktop/SkinPrj/results/model_comparison.md
+2026-06-15 10:52:26,874 [INFO] train_efficientnet: ================================================================================
+2026-06-15 10:52:26,875 [INFO] train_efficientnet:   [SUCCESS] EfficientNetB0 training execution completed.
+2026-06-15 10:52:26,875 [INFO] train_efficientnet:   Validation Accuracy: 0.4523 | Test Accuracy: 0.4687
+2026-06-15 10:52:26,875 [INFO] train_efficientnet:   Validation Macro F1: 0.1012 | Test Macro F1: 0.1048
+2026-06-15 10:52:26,876 [INFO] train_efficientnet:   Validation Macro ROC-AUC: 0.6076 | Test Macro ROC-AUC: 0.6229
+2026-06-15 10:52:26,876 [INFO] train_efficientnet: ================================================================================

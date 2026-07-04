@@ -1,0 +1,17 @@
+============================================================
+                 MISSING VALUE HANDLING REPORT
+============================================================
+
+Training Median Age Used for Imputation: 50.0 years
+
+BASELINE MISSING COUNTS (BEFORE PROCESSING):
+  Age (NaN):                57
+  Sex (NaN or 'unknown'):    57
+  Localization (NaN/unk):   234
+
+FINAL MISSING COUNTS (AFTER IMPUTATION & STANDARDIZATION):
+  Age (NaN):                0
+  Sex ('unknown'):          57
+  Localization ('unknown'): 234
+
+============================================================

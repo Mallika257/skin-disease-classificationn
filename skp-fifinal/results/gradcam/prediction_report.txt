@@ -1,0 +1,16 @@
+======================================================================
+                  CLINICAL DIAGNOSTIC PREDICTION REPORT
+======================================================================
+Generated On:        2026-06-12 15:22:32
+Source Image:        ISIC_0029176.jpg
+----------------------------------------------------------------------
+PRIMARY DIAGNOSIS:
+  Class Code:        bcc
+  Disease Name:      Basal Cell Carcinoma
+  Confidence Score:  0.6226 (62.26%)
+----------------------------------------------------------------------
+TOP-3 DIFFERENTIAL DIAGNOSES:
+  1. [BCC] Basal Cell Carcinoma      | Probability: 0.6226 (62.26%)
+  2. [BKL] Benign Keratosis          | Probability: 0.2018 (20.18%)
+  3. [NV] Melanocytic Nevus         | Probability: 0.0993 (9.93%)
+======================================================================

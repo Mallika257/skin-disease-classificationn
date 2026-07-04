@@ -1,0 +1,38 @@
+2026-06-17 05:32:00,550 [INFO] train_skin15: ================================================================================
+2026-06-17 05:32:00,551 [INFO] train_skin15:        XDERMA - 15-CLASS SKIN CLASSIFICATION TRAINING SYSTEM
+2026-06-17 05:32:00,551 [INFO] train_skin15: ================================================================================
+2026-06-17 05:32:00,949 [INFO] train_skin15: Loading training dataset from /mnt/d/NDS/NewDataSet/train
+2026-06-17 05:32:02,972 [INFO] train_skin15: Loading validation dataset from /mnt/d/NDS/NewDataSet/val
+2026-06-17 05:32:03,047 [INFO] train_skin15: Found 15 classes: ['Acne', 'Actinic Keratosis', 'Basal Cell Carcinoma', 'Chickenpox', 'Dermato Fibroma', 'Dyshidrotic Eczema', 'Melanoma', 'Nail Fungus', 'Nevus', 'Normal Skin', 'Pigmented Benign Keratosis', 'Ringworm', 'Seborrheic Keratosis', 'Squamous Cell Carcinoma', 'Vascular Lesion']
+2026-06-17 05:32:03,053 [INFO] train_skin15: Saved discovered class names to results/class_names.txt
+2026-06-17 05:32:03,236 [INFO] train_skin15: Initializing EfficientNetB0 model backbone with weights='imagenet'...
+2026-06-17 05:32:04,629 [INFO] train_skin15: Functional classification model built successfully.
+2026-06-17 05:32:04,630 [INFO] train_skin15: === STAGE 1: FEATURE EXTRACTION (FREEZING BACKBONE) ===
+2026-06-17 06:02:21,065 [INFO] train_skin15: Stage 1 completed in 1816.42 seconds.
+2026-06-17 06:02:21,067 [INFO] train_skin15: === STAGE 2: FINE-TUNING (UNFREEZING BACKBONE) ===
+2026-06-17 06:49:14,299 [INFO] train_skin15: Stage 2 completed in 2813.09 seconds.
+2026-06-17 06:49:16,026 [INFO] train_skin15: Saved final model weights to models/skin15_final.keras
+2026-06-17 06:49:16,071 [INFO] train_skin15: Loading best model weights from models/skin15_best.keras for evaluation...
+2026-06-17 06:49:20,561 [INFO] train_skin15: Evaluating model metrics on the validation dataset...
+2026-06-17 06:49:47,959 [INFO] train_skin15: Saved confusion matrix to figures/confusion_matrix.png
+2026-06-17 06:49:47,969 [INFO] train_skin15: Saved classification report to results/classification_report.txt
+2026-06-17 06:49:47,974 [INFO] train_skin15: Saved metrics JSON to results/metrics.json
+2026-06-17 06:49:48,154 [INFO] train_skin15: Saved model metadata to results/model_metadata.json
+2026-06-17 06:49:48,158 [INFO] train_skin15: Saved experiment summary to results/experiment_summary.md
+2026-06-17 06:49:48,159 [INFO] train_skin15: Executing Grad-CAM sample generation on validation dataset...
+2026-06-17 06:49:51,140 [INFO] train_skin15: Saved correct Grad-CAM prediction example 1
+2026-06-17 06:49:51,528 [INFO] train_skin15: Saved correct Grad-CAM prediction example 2
+2026-06-17 06:49:51,882 [INFO] train_skin15: Saved correct Grad-CAM prediction example 3
+2026-06-17 06:49:52,261 [INFO] train_skin15: Saved correct Grad-CAM prediction example 4
+2026-06-17 06:49:52,652 [INFO] train_skin15: Saved correct Grad-CAM prediction example 5
+2026-06-17 06:49:53,132 [INFO] train_skin15: Saved incorrect Grad-CAM prediction example 1
+2026-06-17 06:49:53,509 [INFO] train_skin15: Saved incorrect Grad-CAM prediction example 2
+2026-06-17 06:49:54,212 [INFO] train_skin15: Saved incorrect Grad-CAM prediction example 3
+2026-06-17 06:49:54,594 [INFO] train_skin15: Saved incorrect Grad-CAM prediction example 4
+2026-06-17 06:49:55,326 [INFO] train_skin15: Saved incorrect Grad-CAM prediction example 5
+2026-06-17 06:49:55,333 [INFO] train_skin15: Grad-CAM generation completed.
+2026-06-17 06:49:55,333 [INFO] train_skin15: Correct saved: 5
+2026-06-17 06:49:55,334 [INFO] train_skin15: Incorrect saved: 5
+2026-06-17 06:49:55,334 [INFO] train_skin15: ================================================================================
+2026-06-17 06:49:55,335 [INFO] train_skin15:  [SUCCESS] XDERMA TRAINING AND EVALUATION PIPELINE COMPLETED SUCCESSFULLY.
+2026-06-17 06:49:55,336 [INFO] train_skin15: ================================================================================

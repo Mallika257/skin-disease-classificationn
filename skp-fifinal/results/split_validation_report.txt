@@ -1,0 +1,16 @@
+============================================================
+                 DATA LEAKAGE VALIDATION REPORT
+============================================================
+
+LESION ID OVERLAP CHECKS:
+  Train vs Validation overlap: 0 unique lesions
+  Train vs Test overlap:       0 unique lesions
+  Validation vs Test overlap:  0 unique lesions
+
+IMAGE ID OVERLAP CHECKS:
+  Train vs Validation overlap: 0 unique images
+  Train vs Test overlap:       0 unique images
+  Validation vs Test overlap:  0 unique images
+
+STATUS: [PASS] ZERO DATA LEAKAGE DETECTED
+============================================================

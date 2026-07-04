@@ -1,0 +1,21 @@
+{
+  "class_weights": {
+    "akiec": 4.3753,
+    "bcc": 2.7835,
+    "bkl": 1.3018,
+    "df": 12.441,
+    "mel": 1.2855,
+    "nv": 0.2134,
+    "vasc": 10.0755
+  },
+  "metadata": {
+    "formula": "total_samples / (n_classes * class_count)",
+    "total_samples": 10015,
+    "n_classes": 7,
+    "majority_class": "nv",
+    "minority_class": "df",
+    "imbalance_ratio": 58.3043,
+    "imbalance_factor": 0.9828,
+    "generated_at": "2026-06-12T12:11:47.755078"
+  }
+}

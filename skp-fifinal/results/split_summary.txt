@@ -1,0 +1,42 @@
+================================================================================
+                  HAM10000 DATASET SPLIT SUMMARY
+================================================================================
+
+SPLIT SIZES:
+  Train        -> Images: 6,981  | Unique Lesions: 5,229
+  Validation   -> Images: 1,532  | Unique Lesions: 1,120
+  Test         -> Images: 1,502  | Unique Lesions: 1,121
+
+CLASS DISTRIBUTION BREAKDOWN:
+  Dataset      | Class  | Image Count | Lesion Count | Percentage
+  ------------ | ------ | ----------- | ------------ | ----------
+  Train        | akiec  | 222         | 159          | 3.18     %
+  Train        | bcc    | 361         | 229          | 5.17     %
+  Train        | bkl    | 772         | 509          | 11.06    %
+  Train        | df     | 71          | 51           | 1.02     %
+  Train        | mel    | 773         | 430          | 11.07    %
+  Train        | nv     | 4,683       | 3,782        | 67.08    %
+  Train        | vasc   | 99          | 69           | 1.42     %
+  Validation   | akiec  | 53          | 34           | 3.46     %
+  Validation   | bcc    | 82          | 49           | 5.35     %
+  Validation   | bkl    | 160         | 109          | 10.44    %
+  Validation   | df     | 24          | 11           | 1.57     %
+  Validation   | mel    | 173         | 92           | 11.29    %
+  Validation   | nv     | 1,018       | 810          | 66.45    %
+  Validation   | vasc   | 22          | 15           | 1.44     %
+  Test         | akiec  | 52          | 35           | 3.46     %
+  Test         | bcc    | 71          | 49           | 4.73     %
+  Test         | bkl    | 167         | 109          | 11.12    %
+  Test         | df     | 20          | 11           | 1.33     %
+  Test         | mel    | 167         | 92           | 11.12    %
+  Test         | nv     | 1,004       | 811          | 66.84    %
+  Test         | vasc   | 21          | 14           | 1.40     %
+
+CLASS IMBALANCE OBSERVATIONS:
+  - Stratification successfully preserves class balance across splits.
+  - The majority class 'nv' represents approximately 66.9% of the dataset
+    in Train, Validation, and Test subsets.
+  - Minority classes ('df', 'vasc') remain appropriately stratified to maintain
+    test set validity and prevent metric distortions.
+
+================================================================================

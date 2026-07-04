@@ -1,0 +1,1503 @@
+image_id,lesion_id,image_path,dx,label,age,sex,localization
+ISIC_0029176,HAM_0002761,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029176.jpg,bkl,2,60.0,male,face
+ISIC_0029068,HAM_0002761,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029068.jpg,bkl,2,60.0,male,face
+ISIC_0025837,HAM_0005132,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025837.jpg,bkl,2,70.0,female,back
+ISIC_0025209,HAM_0005132,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025209.jpg,bkl,2,70.0,female,back
+ISIC_0029836,HAM_0007571,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029836.jpg,bkl,2,70.0,male,chest
+ISIC_0032129,HAM_0007571,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032129.jpg,bkl,2,70.0,male,chest
+ISIC_0031753,HAM_0001480,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031753.jpg,bkl,2,70.0,male,abdomen
+ISIC_0026835,HAM_0001480,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026835.jpg,bkl,2,70.0,male,abdomen
+ISIC_0025076,HAM_0007409,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025076.jpg,bkl,2,50.0,male,upper extremity
+ISIC_0029687,HAM_0007409,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029687.jpg,bkl,2,50.0,male,upper extremity
+ISIC_0025642,HAM_0007409,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025642.jpg,bkl,2,50.0,male,upper extremity
+ISIC_0030105,HAM_0003670,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030105.jpg,bkl,2,80.0,female,unknown
+ISIC_0025099,HAM_0004641,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025099.jpg,bkl,2,60.0,male,abdomen
+ISIC_0031485,HAM_0004641,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031485.jpg,bkl,2,60.0,male,abdomen
+ISIC_0031967,HAM_0004341,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031967.jpg,bkl,2,70.0,female,scalp
+ISIC_0031584,HAM_0004341,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031584.jpg,bkl,2,70.0,female,scalp
+ISIC_0029289,HAM_0001469,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029289.jpg,bkl,2,60.0,female,trunk
+ISIC_0029912,HAM_0001469,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029912.jpg,bkl,2,60.0,female,trunk
+ISIC_0025906,HAM_0007179,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025906.jpg,bkl,2,0.0,female,back
+ISIC_0027151,HAM_0007179,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027151.jpg,bkl,2,0.0,female,back
+ISIC_0028646,HAM_0005077,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028646.jpg,bkl,2,75.0,male,upper extremity
+ISIC_0033691,HAM_0006654,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033691.jpg,bkl,2,75.0,male,back
+ISIC_0033910,HAM_0006654,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033910.jpg,bkl,2,75.0,male,back
+ISIC_0032556,HAM_0006654,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032556.jpg,bkl,2,75.0,male,back
+ISIC_0033646,HAM_0003743,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033646.jpg,bkl,2,50.0,male,upper extremity
+ISIC_0033592,HAM_0003743,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033592.jpg,bkl,2,50.0,male,upper extremity
+ISIC_0033899,HAM_0003743,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033899.jpg,bkl,2,50.0,male,upper extremity
+ISIC_0033716,HAM_0006938,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033716.jpg,bkl,2,45.0,male,face
+ISIC_0034011,HAM_0006938,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034011.jpg,bkl,2,45.0,male,face
+ISIC_0033613,HAM_0006938,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033613.jpg,bkl,2,45.0,male,face
+ISIC_0033437,HAM_0000802,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033437.jpg,bkl,2,60.0,female,lower extremity
+ISIC_0033195,HAM_0000802,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033195.jpg,bkl,2,60.0,female,lower extremity
+ISIC_0032553,HAM_0000802,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032553.jpg,bkl,2,60.0,female,lower extremity
+ISIC_0033744,HAM_0003050,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033744.jpg,bkl,2,70.0,male,face
+ISIC_0033659,HAM_0003050,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033659.jpg,bkl,2,70.0,male,face
+ISIC_0032898,HAM_0007341,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032898.jpg,bkl,2,50.0,female,lower extremity
+ISIC_0033488,HAM_0007341,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033488.jpg,bkl,2,50.0,female,lower extremity
+ISIC_0033758,HAM_0007341,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033758.jpg,bkl,2,50.0,female,lower extremity
+ISIC_0033397,HAM_0001384,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033397.jpg,bkl,2,70.0,male,back
+ISIC_0033414,HAM_0001384,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033414.jpg,bkl,2,70.0,male,back
+ISIC_0034113,HAM_0001384,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034113.jpg,bkl,2,70.0,male,back
+ISIC_0034259,HAM_0004555,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034259.jpg,bkl,2,75.0,male,lower extremity
+ISIC_0033446,HAM_0004555,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033446.jpg,bkl,2,75.0,male,lower extremity
+ISIC_0033200,HAM_0004555,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033200.jpg,bkl,2,75.0,male,lower extremity
+ISIC_0029472,HAM_0004029,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029472.jpg,bkl,2,65.0,male,upper extremity
+ISIC_0029682,HAM_0004029,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029682.jpg,bkl,2,65.0,male,upper extremity
+ISIC_0034125,HAM_0004406,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034125.jpg,bkl,2,80.0,male,back
+ISIC_0033060,HAM_0004406,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033060.jpg,bkl,2,80.0,male,back
+ISIC_0027218,HAM_0001738,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027218.jpg,bkl,2,50.0,female,lower extremity
+ISIC_0030272,HAM_0006697,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030272.jpg,bkl,2,50.0,female,trunk
+ISIC_0027713,HAM_0001562,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027713.jpg,bkl,2,80.0,male,face
+ISIC_0029010,HAM_0003293,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029010.jpg,bkl,2,55.0,male,back
+ISIC_0024581,HAM_0001995,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024581.jpg,bkl,2,40.0,male,lower extremity
+ISIC_0029003,HAM_0004947,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029003.jpg,bkl,2,75.0,male,abdomen
+ISIC_0024711,HAM_0004947,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024711.jpg,bkl,2,75.0,male,abdomen
+ISIC_0025326,HAM_0003000,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025326.jpg,bkl,2,50.0,female,upper extremity
+ISIC_0027042,HAM_0002078,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027042.jpg,bkl,2,60.0,female,lower extremity
+ISIC_0028308,HAM_0003752,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028308.jpg,bkl,2,50.0,female,chest
+ISIC_0024505,HAM_0000364,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024505.jpg,bkl,2,40.0,female,face
+ISIC_0025337,HAM_0002988,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025337.jpg,bkl,2,35.0,male,face
+ISIC_0027649,HAM_0006987,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027649.jpg,bkl,2,85.0,female,upper extremity
+ISIC_0024971,HAM_0005325,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024971.jpg,bkl,2,50.0,male,neck
+ISIC_0025874,HAM_0003689,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025874.jpg,bkl,2,80.0,male,upper extremity
+ISIC_0031424,HAM_0004928,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031424.jpg,bkl,2,65.0,male,neck
+ISIC_0029770,HAM_0004928,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029770.jpg,bkl,2,65.0,male,neck
+ISIC_0024883,HAM_0006541,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024883.jpg,bkl,2,35.0,female,lower extremity
+ISIC_0027394,HAM_0006472,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027394.jpg,bkl,2,75.0,male,back
+ISIC_0027295,HAM_0003913,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027295.jpg,bkl,2,60.0,male,hand
+ISIC_0024358,HAM_0000933,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024358.jpg,bkl,2,60.0,female,back
+ISIC_0027771,HAM_0000933,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027771.jpg,bkl,2,60.0,female,back
+ISIC_0024748,HAM_0003420,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024748.jpg,bkl,2,45.0,male,abdomen
+ISIC_0029519,HAM_0005546,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029519.jpg,bkl,2,60.0,male,back
+ISIC_0030723,HAM_0000782,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030723.jpg,bkl,2,75.0,female,face
+ISIC_0029789,HAM_0001562,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029789.jpg,bkl,2,80.0,male,face
+ISIC_0030026,HAM_0004400,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030026.jpg,bkl,2,75.0,female,face
+ISIC_0027801,HAM_0003840,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027801.jpg,bkl,2,55.0,female,face
+ISIC_0025376,HAM_0006580,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025376.jpg,bkl,2,75.0,male,back
+ISIC_0024422,HAM_0001605,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024422.jpg,bkl,2,75.0,male,upper extremity
+ISIC_0029897,HAM_0001809,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029897.jpg,bkl,2,80.0,female,unknown
+ISIC_0024970,HAM_0001815,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024970.jpg,bkl,2,85.0,male,chest
+ISIC_0028881,HAM_0001605,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028881.jpg,bkl,2,75.0,male,upper extremity
+ISIC_0029580,HAM_0001958,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029580.jpg,bkl,2,60.0,female,face
+ISIC_0027451,HAM_0000207,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027451.jpg,bkl,2,75.0,female,chest
+ISIC_0031702,HAM_0006827,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031702.jpg,bkl,2,70.0,male,face
+ISIC_0029031,HAM_0004143,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029031.jpg,bkl,2,50.0,male,chest
+ISIC_0024772,HAM_0002400,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024772.jpg,bkl,2,70.0,male,lower extremity
+ISIC_0025222,HAM_0000973,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025222.jpg,bkl,2,65.0,female,face
+ISIC_0031061,HAM_0004010,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031061.jpg,bkl,2,60.0,male,back
+ISIC_0025064,HAM_0006541,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025064.jpg,bkl,2,35.0,female,lower extremity
+ISIC_0030365,HAM_0004801,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030365.jpg,bkl,2,50.0,male,back
+ISIC_0024761,HAM_0005053,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024761.jpg,bkl,2,65.0,male,face
+ISIC_0031783,HAM_0002357,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031783.jpg,bkl,2,70.0,male,neck
+ISIC_0030137,HAM_0002357,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030137.jpg,bkl,2,70.0,male,neck
+ISIC_0026947,HAM_0000425,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026947.jpg,bkl,2,50.0,male,scalp
+ISIC_0024839,HAM_0000425,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024839.jpg,bkl,2,50.0,male,scalp
+ISIC_0026316,HAM_0002400,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026316.jpg,bkl,2,70.0,male,lower extremity
+ISIC_0027470,HAM_0002548,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027470.jpg,bkl,2,50.0,female,lower extremity
+ISIC_0031150,HAM_0001094,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031150.jpg,bkl,2,70.0,female,upper extremity
+ISIC_0026072,HAM_0006622,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026072.jpg,bkl,2,45.0,male,face
+ISIC_0025939,HAM_0006622,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025939.jpg,bkl,2,45.0,male,face
+ISIC_0027335,HAM_0006670,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027335.jpg,bkl,2,75.0,male,back
+ISIC_0028656,HAM_0002548,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028656.jpg,bkl,2,50.0,female,lower extremity
+ISIC_0028650,HAM_0002358,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028650.jpg,bkl,2,85.0,female,face
+ISIC_0027973,HAM_0002358,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027973.jpg,bkl,2,85.0,female,face
+ISIC_0031138,HAM_0004908,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031138.jpg,bkl,2,45.0,female,hand
+ISIC_0028710,HAM_0004908,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028710.jpg,bkl,2,45.0,female,hand
+ISIC_0026961,HAM_0006181,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026961.jpg,bkl,2,65.0,male,upper extremity
+ISIC_0030849,HAM_0006181,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030849.jpg,bkl,2,65.0,male,upper extremity
+ISIC_0029032,HAM_0006472,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029032.jpg,bkl,2,75.0,male,back
+ISIC_0025040,HAM_0006541,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025040.jpg,bkl,2,35.0,female,lower extremity
+ISIC_0024336,HAM_0006732,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024336.jpg,bkl,2,50.0,female,lower extremity
+ISIC_0029302,HAM_0006737,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029302.jpg,bkl,2,45.0,female,face
+ISIC_0031287,HAM_0003205,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031287.jpg,bkl,2,75.0,female,lower extremity
+ISIC_0030976,HAM_0001722,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030976.jpg,bkl,2,60.0,male,back
+ISIC_0026409,HAM_0000893,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026409.jpg,bkl,2,70.0,male,lower extremity
+ISIC_0025345,HAM_0000893,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025345.jpg,bkl,2,70.0,male,lower extremity
+ISIC_0032303,HAM_0000893,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032303.jpg,bkl,2,70.0,male,lower extremity
+ISIC_0032103,HAM_0000893,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032103.jpg,bkl,2,70.0,male,lower extremity
+ISIC_0024825,HAM_0000893,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024825.jpg,bkl,2,70.0,male,lower extremity
+ISIC_0027509,HAM_0001725,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027509.jpg,bkl,2,60.0,female,face
+ISIC_0026871,HAM_0001240,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026871.jpg,bkl,2,55.0,male,face
+ISIC_0026663,HAM_0001815,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026663.jpg,bkl,2,85.0,male,chest
+ISIC_0029115,HAM_0000846,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029115.jpg,bkl,2,60.0,female,lower extremity
+ISIC_0031000,HAM_0002193,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031000.jpg,bkl,2,85.0,male,upper extremity
+ISIC_0027392,HAM_0002193,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027392.jpg,bkl,2,85.0,male,upper extremity
+ISIC_0032395,HAM_0005967,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032395.jpg,bkl,2,65.0,female,face
+ISIC_0032031,HAM_0005967,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032031.jpg,bkl,2,65.0,female,face
+ISIC_0028622,HAM_0000083,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028622.jpg,bkl,2,60.0,female,face
+ISIC_0031872,HAM_0000083,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031872.jpg,bkl,2,60.0,female,face
+ISIC_0026280,HAM_0006346,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026280.jpg,bkl,2,50.0,male,face
+ISIC_0027811,HAM_0006346,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027811.jpg,bkl,2,50.0,male,face
+ISIC_0031528,HAM_0007590,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031528.jpg,bkl,2,40.0,male,unknown
+ISIC_0028615,HAM_0007590,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028615.jpg,bkl,2,40.0,male,unknown
+ISIC_0027820,HAM_0001310,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027820.jpg,bkl,2,50.0,male,face
+ISIC_0024943,HAM_0006988,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024943.jpg,bkl,2,75.0,female,face
+ISIC_0034197,HAM_0005442,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034197.jpg,bkl,2,70.0,male,scalp
+ISIC_0034057,HAM_0005442,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034057.jpg,bkl,2,70.0,male,scalp
+ISIC_0032827,HAM_0006003,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032827.jpg,bkl,2,85.0,female,lower extremity
+ISIC_0033022,HAM_0006003,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033022.jpg,bkl,2,85.0,female,lower extremity
+ISIC_0033246,HAM_0005749,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033246.jpg,bkl,2,85.0,male,back
+ISIC_0032843,HAM_0005749,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032843.jpg,bkl,2,85.0,male,back
+ISIC_0032773,HAM_0000571,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032773.jpg,bkl,2,70.0,male,back
+ISIC_0033156,HAM_0000571,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033156.jpg,bkl,2,70.0,male,back
+ISIC_0034151,HAM_0006238,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034151.jpg,bkl,2,60.0,male,unknown
+ISIC_0033685,HAM_0000372,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033685.jpg,bkl,2,50.0,unknown,unknown
+ISIC_0034186,HAM_0000825,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034186.jpg,bkl,2,50.0,unknown,unknown
+ISIC_0034252,HAM_0006074,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034252.jpg,bkl,2,50.0,unknown,unknown
+ISIC_0033829,HAM_0006074,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033829.jpg,bkl,2,50.0,unknown,unknown
+ISIC_0032271,HAM_0002371,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032271.jpg,bkl,2,50.0,male,chest
+ISIC_0027142,HAM_0004322,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027142.jpg,bkl,2,55.0,male,trunk
+ISIC_0029202,HAM_0002355,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029202.jpg,bkl,2,35.0,male,abdomen
+ISIC_0024337,HAM_0005136,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024337.jpg,bkl,2,50.0,female,lower extremity
+ISIC_0026422,HAM_0003926,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026422.jpg,bkl,2,80.0,male,face
+ISIC_0028448,HAM_0001167,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028448.jpg,bkl,2,55.0,male,trunk
+ISIC_0031226,HAM_0002209,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031226.jpg,bkl,2,70.0,male,trunk
+ISIC_0030067,HAM_0001589,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030067.jpg,bkl,2,70.0,male,face
+ISIC_0027954,HAM_0002034,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027954.jpg,bkl,2,5.0,male,abdomen
+ISIC_0030160,HAM_0002043,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030160.jpg,bkl,2,80.0,male,lower extremity
+ISIC_0025804,HAM_0001443,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025804.jpg,bkl,2,50.0,male,lower extremity
+ISIC_0031125,HAM_0004713,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031125.jpg,bkl,2,60.0,female,trunk
+ISIC_0025454,HAM_0001423,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025454.jpg,bkl,2,70.0,male,back
+ISIC_0026556,HAM_0002005,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026556.jpg,bkl,2,70.0,female,back
+ISIC_0026941,HAM_0003715,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026941.jpg,bkl,2,70.0,female,trunk
+ISIC_0025387,HAM_0000792,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025387.jpg,bkl,2,70.0,female,back
+ISIC_0025484,HAM_0000215,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025484.jpg,bkl,2,70.0,female,lower extremity
+ISIC_0030583,HAM_0000465,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030583.jpg,bkl,2,35.0,female,trunk
+ISIC_0029760,HAM_0004330,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029760.jpg,df,3,70.0,male,lower extremity
+ISIC_0030555,HAM_0004330,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030555.jpg,df,3,70.0,male,lower extremity
+ISIC_0030579,HAM_0002546,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030579.jpg,df,3,55.0,female,upper extremity
+ISIC_0032642,HAM_0002909,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032642.jpg,df,3,50.0,male,lower extremity
+ISIC_0033790,HAM_0002909,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033790.jpg,df,3,50.0,male,lower extremity
+ISIC_0033675,HAM_0002909,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033675.jpg,df,3,50.0,male,lower extremity
+ISIC_0030757,HAM_0003290,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030757.jpg,df,3,80.0,male,upper extremity
+ISIC_0031358,HAM_0003290,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031358.jpg,df,3,80.0,male,upper extremity
+ISIC_0031735,HAM_0003290,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031735.jpg,df,3,80.0,male,upper extremity
+ISIC_0029962,HAM_0007410,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029962.jpg,df,3,65.0,male,foot
+ISIC_0031457,HAM_0007410,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031457.jpg,df,3,65.0,male,foot
+ISIC_0031372,HAM_0007418,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031372.jpg,df,3,50.0,male,lower extremity
+ISIC_0026313,HAM_0007418,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026313.jpg,df,3,50.0,male,lower extremity
+ISIC_0031443,HAM_0000827,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031443.jpg,df,3,60.0,male,upper extremity
+ISIC_0025223,HAM_0000827,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025223.jpg,df,3,60.0,male,upper extremity
+ISIC_0033422,HAM_0003597,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033422.jpg,df,3,45.0,male,lower extremity
+ISIC_0027488,HAM_0003597,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027488.jpg,df,3,45.0,male,lower extremity
+ISIC_0024994,HAM_0002960,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024994.jpg,df,3,40.0,female,lower extremity
+ISIC_0031271,HAM_0004090,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031271.jpg,df,3,45.0,female,lower extremity
+ISIC_0029973,HAM_0002045,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029973.jpg,df,3,60.0,male,lower extremity
+ISIC_0030443,HAM_0006722,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030443.jpg,mel,4,85.0,female,lower extremity
+ISIC_0031499,HAM_0006722,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031499.jpg,mel,4,85.0,female,lower extremity
+ISIC_0025450,HAM_0003832,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025450.jpg,mel,4,60.0,female,lower extremity
+ISIC_0024586,HAM_0003832,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024586.jpg,mel,4,60.0,female,lower extremity
+ISIC_0029081,HAM_0006453,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029081.jpg,mel,4,70.0,male,abdomen
+ISIC_0025744,HAM_0006453,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025744.jpg,mel,4,70.0,male,abdomen
+ISIC_0032214,HAM_0007454,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032214.jpg,mel,4,70.0,male,scalp
+ISIC_0029281,HAM_0001726,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029281.jpg,mel,4,35.0,female,back
+ISIC_0024367,HAM_0001726,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024367.jpg,mel,4,35.0,female,back
+ISIC_0031953,HAM_0000060,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031953.jpg,mel,4,55.0,male,abdomen
+ISIC_0031406,HAM_0000060,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031406.jpg,mel,4,55.0,male,abdomen
+ISIC_0027063,HAM_0004813,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027063.jpg,mel,4,80.0,male,abdomen
+ISIC_0032331,HAM_0004813,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032331.jpg,mel,4,80.0,male,abdomen
+ISIC_0029913,HAM_0007171,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029913.jpg,mel,4,30.0,female,lower extremity
+ISIC_0026909,HAM_0007171,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026909.jpg,mel,4,30.0,female,lower extremity
+ISIC_0024951,HAM_0001531,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024951.jpg,mel,4,70.0,male,back
+ISIC_0030106,HAM_0001531,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030106.jpg,mel,4,70.0,male,back
+ISIC_0028442,HAM_0001328,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028442.jpg,mel,4,75.0,male,unknown
+ISIC_0031972,HAM_0002182,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031972.jpg,mel,4,65.0,female,face
+ISIC_0030539,HAM_0002182,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030539.jpg,mel,4,65.0,female,face
+ISIC_0031517,HAM_0001202,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031517.jpg,mel,4,70.0,female,upper extremity
+ISIC_0028022,HAM_0001202,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028022.jpg,mel,4,70.0,female,upper extremity
+ISIC_0026369,HAM_0006522,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026369.jpg,mel,4,30.0,female,lower extremity
+ISIC_0030521,HAM_0006522,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030521.jpg,mel,4,30.0,female,lower extremity
+ISIC_0025363,HAM_0001796,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025363.jpg,mel,4,70.0,male,abdomen
+ISIC_0029473,HAM_0001796,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029473.jpg,mel,4,70.0,male,abdomen
+ISIC_0025783,HAM_0000417,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025783.jpg,mel,4,65.0,male,back
+ISIC_0031545,HAM_0007229,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031545.jpg,mel,4,75.0,female,back
+ISIC_0029242,HAM_0003449,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029242.jpg,mel,4,85.0,male,back
+ISIC_0027263,HAM_0003449,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027263.jpg,mel,4,85.0,male,back
+ISIC_0029216,HAM_0004153,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029216.jpg,mel,4,80.0,male,foot
+ISIC_0026489,HAM_0004153,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026489.jpg,mel,4,80.0,male,foot
+ISIC_0032182,HAM_0006651,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032182.jpg,mel,4,70.0,female,back
+ISIC_0029726,HAM_0004102,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029726.jpg,mel,4,75.0,male,face
+ISIC_0028916,HAM_0006208,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028916.jpg,mel,4,60.0,female,face
+ISIC_0032408,HAM_0002115,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032408.jpg,mel,4,60.0,female,upper extremity
+ISIC_0026086,HAM_0005403,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026086.jpg,mel,4,55.0,male,upper extremity
+ISIC_0033268,HAM_0007163,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033268.jpg,mel,4,50.0,female,lower extremity
+ISIC_0032750,HAM_0007163,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032750.jpg,mel,4,50.0,female,lower extremity
+ISIC_0032532,HAM_0004405,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032532.jpg,mel,4,80.0,male,back
+ISIC_0033500,HAM_0004405,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033500.jpg,mel,4,80.0,male,back
+ISIC_0034046,HAM_0000179,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034046.jpg,mel,4,45.0,male,back
+ISIC_0032550,HAM_0000179,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032550.jpg,mel,4,45.0,male,back
+ISIC_0033700,HAM_0000179,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033700.jpg,mel,4,45.0,male,back
+ISIC_0033975,HAM_0003983,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033975.jpg,mel,4,85.0,male,abdomen
+ISIC_0033278,HAM_0003983,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033278.jpg,mel,4,85.0,male,abdomen
+ISIC_0033679,HAM_0003983,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033679.jpg,mel,4,85.0,male,abdomen
+ISIC_0033636,HAM_0005500,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033636.jpg,mel,4,75.0,male,trunk
+ISIC_0029909,HAM_0001266,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029909.jpg,mel,4,75.0,female,ear
+ISIC_0033027,HAM_0001174,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033027.jpg,mel,4,70.0,male,scalp
+ISIC_0033804,HAM_0000611,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033804.jpg,mel,4,30.0,female,back
+ISIC_0033801,HAM_0000611,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033801.jpg,mel,4,30.0,female,back
+ISIC_0033216,HAM_0000611,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033216.jpg,mel,4,30.0,female,back
+ISIC_0033154,HAM_0005336,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033154.jpg,mel,4,30.0,male,trunk
+ISIC_0033192,HAM_0005336,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033192.jpg,mel,4,30.0,male,trunk
+ISIC_0034222,HAM_0002235,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034222.jpg,mel,4,30.0,male,back
+ISIC_0032569,HAM_0002235,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032569.jpg,mel,4,30.0,male,back
+ISIC_0034064,HAM_0002235,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034064.jpg,mel,4,30.0,male,back
+ISIC_0033337,HAM_0005581,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033337.jpg,mel,4,50.0,male,back
+ISIC_0033594,HAM_0005581,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033594.jpg,mel,4,50.0,male,back
+ISIC_0032940,HAM_0005628,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032940.jpg,mel,4,70.0,male,scalp
+ISIC_0033479,HAM_0004321,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033479.jpg,mel,4,40.0,female,back
+ISIC_0033522,HAM_0004321,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033522.jpg,mel,4,40.0,female,back
+ISIC_0033209,HAM_0001465,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033209.jpg,mel,4,65.0,male,ear
+ISIC_0034074,HAM_0001465,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034074.jpg,mel,4,65.0,male,ear
+ISIC_0032699,HAM_0001465,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032699.jpg,mel,4,65.0,male,ear
+ISIC_0033470,HAM_0003421,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033470.jpg,mel,4,55.0,female,upper extremity
+ISIC_0034094,HAM_0003421,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034094.jpg,mel,4,55.0,female,upper extremity
+ISIC_0033560,HAM_0003421,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033560.jpg,mel,4,55.0,female,upper extremity
+ISIC_0033806,HAM_0004881,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033806.jpg,mel,4,85.0,male,abdomen
+ISIC_0032913,HAM_0004881,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032913.jpg,mel,4,85.0,male,abdomen
+ISIC_0033624,HAM_0007574,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033624.jpg,mel,4,70.0,male,scalp
+ISIC_0033238,HAM_0007574,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033238.jpg,mel,4,70.0,male,scalp
+ISIC_0034089,HAM_0007574,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034089.jpg,mel,4,70.0,male,scalp
+ISIC_0034048,HAM_0000042,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034048.jpg,mel,4,45.0,female,upper extremity
+ISIC_0033905,HAM_0000042,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033905.jpg,mel,4,45.0,female,upper extremity
+ISIC_0033981,HAM_0000042,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033981.jpg,mel,4,45.0,female,upper extremity
+ISIC_0033042,HAM_0002149,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033042.jpg,mel,4,60.0,female,face
+ISIC_0032797,HAM_0001863,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032797.jpg,mel,4,70.0,male,upper extremity
+ISIC_0032596,HAM_0001863,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032596.jpg,mel,4,70.0,male,upper extremity
+ISIC_0032856,HAM_0001863,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032856.jpg,mel,4,70.0,male,upper extremity
+ISIC_0033193,HAM_0001863,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033193.jpg,mel,4,70.0,male,upper extremity
+ISIC_0033125,HAM_0001863,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033125.jpg,mel,4,70.0,male,upper extremity
+ISIC_0032810,HAM_0001863,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032810.jpg,mel,4,70.0,male,upper extremity
+ISIC_0032684,HAM_0003566,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032684.jpg,mel,4,50.0,male,abdomen
+ISIC_0034052,HAM_0003566,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034052.jpg,mel,4,50.0,male,abdomen
+ISIC_0033171,HAM_0003566,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033171.jpg,mel,4,50.0,male,abdomen
+ISIC_0032869,HAM_0003495,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032869.jpg,mel,4,85.0,male,back
+ISIC_0033524,HAM_0003495,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033524.jpg,mel,4,85.0,male,back
+ISIC_0032845,HAM_0006376,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032845.jpg,mel,4,70.0,female,lower extremity
+ISIC_0034049,HAM_0007589,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034049.jpg,mel,4,70.0,male,back
+ISIC_0032982,HAM_0002841,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032982.jpg,mel,4,20.0,male,back
+ISIC_0033196,HAM_0002841,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033196.jpg,mel,4,20.0,male,back
+ISIC_0032653,HAM_0002841,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032653.jpg,mel,4,20.0,male,back
+ISIC_0033812,HAM_0004859,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033812.jpg,mel,4,70.0,female,neck
+ISIC_0033653,HAM_0004859,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033653.jpg,mel,4,70.0,female,neck
+ISIC_0033878,HAM_0003351,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033878.jpg,mel,4,80.0,female,face
+ISIC_0032672,HAM_0006517,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032672.jpg,mel,4,55.0,female,lower extremity
+ISIC_0034076,HAM_0006517,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034076.jpg,mel,4,55.0,female,lower extremity
+ISIC_0033520,HAM_0006462,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033520.jpg,mel,4,55.0,male,neck
+ISIC_0034028,HAM_0006462,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034028.jpg,mel,4,55.0,male,neck
+ISIC_0033050,HAM_0003439,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033050.jpg,mel,4,75.0,female,back
+ISIC_0033526,HAM_0003439,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033526.jpg,mel,4,75.0,female,back
+ISIC_0033807,HAM_0001974,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033807.jpg,mel,4,65.0,female,lower extremity
+ISIC_0033533,HAM_0001974,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033533.jpg,mel,4,65.0,female,lower extremity
+ISIC_0034317,HAM_0006376,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034317.jpg,mel,4,70.0,female,lower extremity
+ISIC_0033662,HAM_0006376,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033662.jpg,mel,4,70.0,female,lower extremity
+ISIC_0033730,HAM_0001647,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033730.jpg,mel,4,70.0,female,back
+ISIC_0032975,HAM_0001647,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032975.jpg,mel,4,70.0,female,back
+ISIC_0034243,HAM_0002723,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034243.jpg,mel,4,45.0,female,lower extremity
+ISIC_0034050,HAM_0002723,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034050.jpg,mel,4,45.0,female,lower extremity
+ISIC_0031186,HAM_0000988,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031186.jpg,mel,4,70.0,male,face
+ISIC_0029502,HAM_0003617,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029502.jpg,mel,4,50.0,female,upper extremity
+ISIC_0031208,HAM_0001299,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031208.jpg,mel,4,55.0,female,back
+ISIC_0026545,HAM_0001299,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026545.jpg,mel,4,55.0,female,back
+ISIC_0029092,HAM_0004427,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029092.jpg,mel,4,65.0,female,upper extremity
+ISIC_0029819,HAM_0007586,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029819.jpg,mel,4,70.0,female,upper extremity
+ISIC_0030034,HAM_0006207,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030034.jpg,mel,4,50.0,female,back
+ISIC_0025316,HAM_0003761,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025316.jpg,mel,4,45.0,female,lower extremity
+ISIC_0028760,HAM_0006088,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028760.jpg,mel,4,30.0,female,abdomen
+ISIC_0024700,HAM_0001726,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024700.jpg,mel,4,35.0,female,trunk
+ISIC_0030192,HAM_0006453,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030192.jpg,mel,4,70.0,male,abdomen
+ISIC_0028003,HAM_0003484,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028003.jpg,mel,4,30.0,male,lower extremity
+ISIC_0030366,HAM_0002764,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030366.jpg,mel,4,60.0,female,back
+ISIC_0031386,HAM_0000417,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031386.jpg,mel,4,65.0,male,back
+ISIC_0027302,HAM_0006497,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027302.jpg,mel,4,35.0,female,lower extremity
+ISIC_0029056,HAM_0004878,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029056.jpg,mel,4,85.0,male,back
+ISIC_0025238,HAM_0004817,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025238.jpg,mel,4,55.0,male,lower extremity
+ISIC_0025651,HAM_0000075,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025651.jpg,mel,4,70.0,male,back
+ISIC_0027130,HAM_0004654,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027130.jpg,mel,4,70.0,male,chest
+ISIC_0025800,HAM_0004021,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025800.jpg,mel,4,65.0,male,back
+ISIC_0026811,HAM_0002525,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026811.jpg,mel,4,55.0,male,face
+ISIC_0026604,HAM_0002906,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026604.jpg,mel,4,70.0,male,ear
+ISIC_0029157,HAM_0007488,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029157.jpg,mel,4,60.0,male,back
+ISIC_0024952,HAM_0007488,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024952.jpg,mel,4,60.0,male,back
+ISIC_0025546,HAM_0007498,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025546.jpg,mel,4,55.0,male,upper extremity
+ISIC_0030616,HAM_0005623,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030616.jpg,mel,4,80.0,female,upper extremity
+ISIC_0031670,HAM_0006130,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031670.jpg,mel,4,80.0,female,upper extremity
+ISIC_0031339,HAM_0001744,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031339.jpg,mel,4,60.0,male,back
+ISIC_0027021,HAM_0006940,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027021.jpg,mel,4,55.0,male,upper extremity
+ISIC_0027517,HAM_0002906,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027517.jpg,mel,4,70.0,male,ear
+ISIC_0032476,HAM_0001744,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032476.jpg,mel,4,60.0,male,back
+ISIC_0029353,HAM_0001744,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029353.jpg,mel,4,60.0,male,back
+ISIC_0029170,HAM_0001814,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029170.jpg,mel,4,65.0,female,foot
+ISIC_0026586,HAM_0001976,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026586.jpg,mel,4,85.0,male,upper extremity
+ISIC_0025732,HAM_0001976,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025732.jpg,mel,4,85.0,male,upper extremity
+ISIC_0028567,HAM_0001814,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028567.jpg,mel,4,65.0,female,foot
+ISIC_0031350,HAM_0003435,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031350.jpg,mel,4,60.0,male,back
+ISIC_0032149,HAM_0001964,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032149.jpg,mel,4,50.0,male,neck
+ISIC_0024733,HAM_0001964,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024733.jpg,mel,4,50.0,male,neck
+ISIC_0032433,HAM_0005504,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032433.jpg,mel,4,55.0,female,foot
+ISIC_0027480,HAM_0005504,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027480.jpg,mel,4,55.0,female,foot
+ISIC_0028033,HAM_0005789,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028033.jpg,mel,4,55.0,male,chest
+ISIC_0032204,HAM_0005789,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032204.jpg,mel,4,55.0,male,chest
+ISIC_0032095,HAM_0005789,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032095.jpg,mel,4,55.0,male,chest
+ISIC_0026802,HAM_0004878,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026802.jpg,mel,4,85.0,male,back
+ISIC_0032232,HAM_0004878,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032232.jpg,mel,4,85.0,male,back
+ISIC_0031005,HAM_0000517,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031005.jpg,mel,4,65.0,male,back
+ISIC_0030507,HAM_0000517,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030507.jpg,mel,4,65.0,male,back
+ISIC_0026735,HAM_0007293,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026735.jpg,mel,4,85.0,female,face
+ISIC_0026045,HAM_0005909,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026045.jpg,mel,4,65.0,male,upper extremity
+ISIC_0028156,HAM_0007498,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028156.jpg,mel,4,55.0,male,upper extremity
+ISIC_0024864,HAM_0003167,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024864.jpg,mel,4,40.0,female,lower extremity
+ISIC_0031303,HAM_0004547,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031303.jpg,mel,4,65.0,male,face
+ISIC_0028764,HAM_0004746,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028764.jpg,mel,4,65.0,female,back
+ISIC_0029021,HAM_0004746,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029021.jpg,mel,4,65.0,female,back
+ISIC_0025188,HAM_0002525,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025188.jpg,mel,4,55.0,male,face
+ISIC_0028163,HAM_0006617,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028163.jpg,vasc,6,25.0,female,abdomen
+ISIC_0024669,HAM_0006617,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024669.jpg,vasc,6,25.0,female,abdomen
+ISIC_0031217,HAM_0004765,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031217.jpg,vasc,6,15.0,male,face
+ISIC_0025599,HAM_0004765,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025599.jpg,vasc,6,15.0,male,face
+ISIC_0033031,HAM_0003862,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033031.jpg,vasc,6,45.0,male,upper extremity
+ISIC_0032775,HAM_0003862,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032775.jpg,vasc,6,45.0,male,upper extremity
+ISIC_0033458,HAM_0003862,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033458.jpg,vasc,6,45.0,male,upper extremity
+ISIC_0033749,HAM_0001852,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033749.jpg,vasc,6,80.0,male,lower extremity
+ISIC_0034196,HAM_0001852,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034196.jpg,vasc,6,80.0,male,lower extremity
+ISIC_0031090,HAM_0001719,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031090.jpg,vasc,6,55.0,female,upper extremity
+ISIC_0028146,HAM_0005471,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028146.jpg,vasc,6,60.0,female,back
+ISIC_0026876,HAM_0002610,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026876.jpg,vasc,6,0.0,female,abdomen
+ISIC_0030606,HAM_0002610,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030606.jpg,vasc,6,0.0,female,abdomen
+ISIC_0031719,HAM_0007020,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031719.jpg,vasc,6,75.0,female,hand
+ISIC_0030070,HAM_0007020,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030070.jpg,vasc,6,75.0,female,hand
+ISIC_0031201,HAM_0004549,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031201.jpg,vasc,6,45.0,male,trunk
+ISIC_0025244,HAM_0000845,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025244.jpg,vasc,6,45.0,female,trunk
+ISIC_0029742,HAM_0002650,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029742.jpg,vasc,6,5.0,male,back
+ISIC_0026490,HAM_0006291,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026490.jpg,vasc,6,65.0,female,trunk
+ISIC_0031065,HAM_0000109,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031065.jpg,vasc,6,35.0,female,trunk
+ISIC_0027937,HAM_0006280,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027937.jpg,vasc,6,70.0,male,trunk
+ISIC_0028155,HAM_0000781,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028155.jpg,bcc,1,50.0,male,back
+ISIC_0029230,HAM_0007141,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029230.jpg,bcc,1,50.0,male,trunk
+ISIC_0031513,HAM_0007141,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031513.jpg,bcc,1,50.0,male,trunk
+ISIC_0028238,HAM_0005776,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028238.jpg,bcc,1,80.0,male,back
+ISIC_0029755,HAM_0005776,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029755.jpg,bcc,1,80.0,male,back
+ISIC_0030446,HAM_0003805,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030446.jpg,bcc,1,80.0,female,scalp
+ISIC_0031527,HAM_0003805,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031527.jpg,bcc,1,80.0,female,scalp
+ISIC_0028994,HAM_0000687,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028994.jpg,bcc,1,85.0,male,lower extremity
+ISIC_0028457,HAM_0007446,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028457.jpg,bcc,1,75.0,female,face
+ISIC_0027545,HAM_0000994,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027545.jpg,bcc,1,80.0,male,scalp
+ISIC_0027609,HAM_0000994,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027609.jpg,bcc,1,80.0,male,scalp
+ISIC_0027365,HAM_0002346,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027365.jpg,bcc,1,70.0,male,face
+ISIC_0026343,HAM_0002346,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026343.jpg,bcc,1,70.0,male,face
+ISIC_0029341,HAM_0002346,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029341.jpg,bcc,1,70.0,male,face
+ISIC_0027998,HAM_0005947,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027998.jpg,bcc,1,65.0,female,upper extremity
+ISIC_0028079,HAM_0005947,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028079.jpg,bcc,1,65.0,female,upper extremity
+ISIC_0031824,HAM_0001326,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031824.jpg,bcc,1,60.0,male,scalp
+ISIC_0030145,HAM_0001326,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030145.jpg,bcc,1,60.0,male,scalp
+ISIC_0031272,HAM_0006384,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031272.jpg,bcc,1,80.0,male,face
+ISIC_0026324,HAM_0005058,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026324.jpg,bcc,1,85.0,female,face
+ISIC_0025700,HAM_0005058,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025700.jpg,bcc,1,85.0,female,face
+ISIC_0026831,HAM_0006387,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026831.jpg,bcc,1,70.0,male,face
+ISIC_0032482,HAM_0006387,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032482.jpg,bcc,1,70.0,male,face
+ISIC_0033720,HAM_0005396,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033720.jpg,bcc,1,75.0,male,abdomen
+ISIC_0034255,HAM_0005396,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034255.jpg,bcc,1,75.0,male,abdomen
+ISIC_0032834,HAM_0005396,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032834.jpg,bcc,1,75.0,male,abdomen
+ISIC_0034299,HAM_0007335,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034299.jpg,bcc,1,60.0,male,upper extremity
+ISIC_0032808,HAM_0007335,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032808.jpg,bcc,1,60.0,male,upper extremity
+ISIC_0025102,HAM_0007248,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025102.jpg,bcc,1,70.0,male,lower extremity
+ISIC_0032850,HAM_0007248,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032850.jpg,bcc,1,70.0,male,lower extremity
+ISIC_0030712,HAM_0007248,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030712.jpg,bcc,1,70.0,male,lower extremity
+ISIC_0031836,HAM_0003600,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031836.jpg,bcc,1,40.0,female,abdomen
+ISIC_0026528,HAM_0007550,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026528.jpg,bcc,1,70.0,male,trunk
+ISIC_0029564,HAM_0004515,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029564.jpg,bcc,1,55.0,female,face
+ISIC_0030233,HAM_0003112,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030233.jpg,bcc,1,80.0,male,chest
+ISIC_0028688,HAM_0006844,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028688.jpg,bcc,1,60.0,male,scalp
+ISIC_0028818,HAM_0003694,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028818.jpg,bcc,1,70.0,male,foot
+ISIC_0025576,HAM_0006115,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025576.jpg,bcc,1,55.0,male,back
+ISIC_0029392,HAM_0002983,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029392.jpg,bcc,1,75.0,male,upper extremity
+ISIC_0028570,HAM_0002818,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028570.jpg,bcc,1,85.0,female,back
+ISIC_0025301,HAM_0000987,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025301.jpg,bcc,1,70.0,male,back
+ISIC_0026213,HAM_0000953,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026213.jpg,bcc,1,70.0,male,chest
+ISIC_0026442,HAM_0000953,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026442.jpg,bcc,1,70.0,male,chest
+ISIC_0026716,HAM_0000504,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026716.jpg,bcc,1,45.0,male,back
+ISIC_0025971,HAM_0000504,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025971.jpg,bcc,1,45.0,male,back
+ISIC_0029391,HAM_0006575,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029391.jpg,bcc,1,65.0,female,chest
+ISIC_0030403,HAM_0004027,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030403.jpg,bcc,1,65.0,female,back
+ISIC_0024595,HAM_0004027,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024595.jpg,bcc,1,65.0,female,back
+ISIC_0030528,HAM_0000512,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030528.jpg,bcc,1,45.0,female,face
+ISIC_0030594,HAM_0002736,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030594.jpg,bcc,1,75.0,male,back
+ISIC_0024634,HAM_0005933,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024634.jpg,bcc,1,80.0,female,back
+ISIC_0031266,HAM_0006609,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031266.jpg,bcc,1,80.0,male,back
+ISIC_0028937,HAM_0003610,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028937.jpg,bcc,1,80.0,male,face
+ISIC_0029489,HAM_0006005,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029489.jpg,bcc,1,85.0,female,lower extremity
+ISIC_0026798,HAM_0005536,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026798.jpg,bcc,1,45.0,male,lower extremity
+ISIC_0027189,HAM_0006708,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027189.jpg,bcc,1,80.0,female,lower extremity
+ISIC_0031976,HAM_0006851,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031976.jpg,bcc,1,80.0,male,face
+ISIC_0027825,HAM_0005268,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027825.jpg,bcc,1,55.0,male,chest
+ISIC_0029856,HAM_0001457,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029856.jpg,bcc,1,75.0,male,back
+ISIC_0025711,HAM_0005501,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025711.jpg,bcc,1,80.0,male,back
+ISIC_0024743,HAM_0004495,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024743.jpg,bcc,1,65.0,female,lower extremity
+ISIC_0024949,HAM_0005669,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024949.jpg,bcc,1,75.0,male,upper extremity
+ISIC_0027722,HAM_0000987,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027722.jpg,bcc,1,70.0,male,back
+ISIC_0030514,HAM_0006872,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030514.jpg,bcc,1,85.0,male,back
+ISIC_0024345,HAM_0006872,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024345.jpg,bcc,1,85.0,male,back
+ISIC_0029053,HAM_0002812,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029053.jpg,bcc,1,75.0,female,back
+ISIC_0028350,HAM_0003827,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028350.jpg,bcc,1,70.0,female,back
+ISIC_0028814,HAM_0005375,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028814.jpg,bcc,1,70.0,male,neck
+ISIC_0027788,HAM_0002812,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027788.jpg,bcc,1,75.0,female,back
+ISIC_0028978,HAM_0005026,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028978.jpg,bcc,1,40.0,female,abdomen
+ISIC_0028728,HAM_0005026,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028728.jpg,bcc,1,40.0,female,abdomen
+ISIC_0028239,HAM_0002530,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028239.jpg,nv,5,45.0,female,lower extremity
+ISIC_0032285,HAM_0006830,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032285.jpg,nv,5,45.0,female,abdomen
+ISIC_0029979,HAM_0004233,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029979.jpg,nv,5,45.0,female,back
+ISIC_0031282,HAM_0003042,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031282.jpg,nv,5,50.0,male,trunk
+ISIC_0029961,HAM_0000727,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029961.jpg,nv,5,50.0,male,lower extremity
+ISIC_0026583,HAM_0007329,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026583.jpg,nv,5,50.0,male,lower extremity
+ISIC_0032226,HAM_0000289,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032226.jpg,nv,5,50.0,male,lower extremity
+ISIC_0026824,HAM_0004408,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026824.jpg,nv,5,50.0,male,foot
+ISIC_0031068,HAM_0003396,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031068.jpg,nv,5,45.0,male,lower extremity
+ISIC_0031463,HAM_0001263,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031463.jpg,nv,5,45.0,male,back
+ISIC_0028480,HAM_0003548,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028480.jpg,nv,5,55.0,male,back
+ISIC_0030517,HAM_0005093,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030517.jpg,nv,5,55.0,male,back
+ISIC_0026768,HAM_0002514,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026768.jpg,nv,5,55.0,male,lower extremity
+ISIC_0029526,HAM_0001061,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029526.jpg,nv,5,45.0,male,back
+ISIC_0031895,HAM_0007316,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031895.jpg,nv,5,50.0,female,upper extremity
+ISIC_0030820,HAM_0002112,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030820.jpg,nv,5,55.0,male,upper extremity
+ISIC_0030148,HAM_0000381,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030148.jpg,nv,5,55.0,male,back
+ISIC_0029637,HAM_0001807,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029637.jpg,nv,5,45.0,male,trunk
+ISIC_0025143,HAM_0000561,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025143.jpg,nv,5,45.0,male,genital
+ISIC_0025161,HAM_0006715,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025161.jpg,nv,5,20.0,male,trunk
+ISIC_0031926,HAM_0007391,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031926.jpg,nv,5,55.0,female,trunk
+ISIC_0027221,HAM_0004737,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027221.jpg,nv,5,75.0,male,trunk
+ISIC_0031833,HAM_0006703,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031833.jpg,nv,5,45.0,female,lower extremity
+ISIC_0029685,HAM_0002443,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029685.jpg,nv,5,50.0,female,trunk
+ISIC_0029911,HAM_0000647,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029911.jpg,nv,5,45.0,female,upper extremity
+ISIC_0027784,HAM_0001723,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027784.jpg,nv,5,45.0,female,lower extremity
+ISIC_0027808,HAM_0006668,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027808.jpg,nv,5,50.0,female,abdomen
+ISIC_0025593,HAM_0001957,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025593.jpg,nv,5,50.0,female,abdomen
+ISIC_0025487,HAM_0005690,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025487.jpg,nv,5,50.0,female,lower extremity
+ISIC_0027752,HAM_0007241,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027752.jpg,nv,5,50.0,female,trunk
+ISIC_0028339,HAM_0000472,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028339.jpg,nv,5,50.0,female,back
+ISIC_0031997,HAM_0003250,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031997.jpg,nv,5,50.0,female,lower extremity
+ISIC_0030669,HAM_0007244,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030669.jpg,nv,5,40.0,male,abdomen
+ISIC_0030050,HAM_0001662,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030050.jpg,nv,5,50.0,female,upper extremity
+ISIC_0025142,HAM_0004163,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025142.jpg,nv,5,40.0,male,trunk
+ISIC_0026621,HAM_0001494,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026621.jpg,nv,5,45.0,female,abdomen
+ISIC_0030599,HAM_0004074,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030599.jpg,nv,5,45.0,female,back
+ISIC_0027836,HAM_0002994,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027836.jpg,nv,5,50.0,female,back
+ISIC_0027195,HAM_0006279,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027195.jpg,nv,5,25.0,female,neck
+ISIC_0025224,HAM_0000572,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025224.jpg,nv,5,55.0,male,trunk
+ISIC_0028353,HAM_0000326,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028353.jpg,nv,5,65.0,female,trunk
+ISIC_0025813,HAM_0001915,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025813.jpg,nv,5,50.0,male,trunk
+ISIC_0026242,HAM_0006306,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026242.jpg,nv,5,50.0,male,trunk
+ISIC_0028282,HAM_0002624,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028282.jpg,nv,5,50.0,male,foot
+ISIC_0029892,HAM_0006511,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029892.jpg,nv,5,50.0,female,trunk
+ISIC_0031704,HAM_0002918,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031704.jpg,nv,5,35.0,female,abdomen
+ISIC_0031185,HAM_0000329,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031185.jpg,nv,5,35.0,female,back
+ISIC_0024369,HAM_0004657,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024369.jpg,nv,5,60.0,male,trunk
+ISIC_0029015,HAM_0002321,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029015.jpg,nv,5,45.0,male,back
+ISIC_0024433,HAM_0001675,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024433.jpg,nv,5,40.0,female,lower extremity
+ISIC_0032011,HAM_0002433,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032011.jpg,nv,5,45.0,female,upper extremity
+ISIC_0032366,HAM_0004046,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032366.jpg,nv,5,50.0,male,trunk
+ISIC_0031777,HAM_0006909,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031777.jpg,nv,5,45.0,female,lower extremity
+ISIC_0024692,HAM_0004744,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024692.jpg,nv,5,45.0,female,abdomen
+ISIC_0027691,HAM_0001482,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027691.jpg,nv,5,45.0,female,trunk
+ISIC_0026778,HAM_0002344,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026778.jpg,nv,5,45.0,female,trunk
+ISIC_0031606,HAM_0006270,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031606.jpg,nv,5,55.0,female,lower extremity
+ISIC_0029784,HAM_0005563,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029784.jpg,nv,5,50.0,male,abdomen
+ISIC_0027763,HAM_0000548,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027763.jpg,nv,5,55.0,male,abdomen
+ISIC_0026700,HAM_0006901,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026700.jpg,nv,5,55.0,male,abdomen
+ISIC_0031174,HAM_0000713,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031174.jpg,nv,5,55.0,male,abdomen
+ISIC_0030376,HAM_0000053,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030376.jpg,nv,5,55.0,male,back
+ISIC_0031776,HAM_0002404,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031776.jpg,nv,5,55.0,male,back
+ISIC_0029385,HAM_0005187,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029385.jpg,nv,5,40.0,female,trunk
+ISIC_0026986,HAM_0006044,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026986.jpg,nv,5,40.0,female,lower extremity
+ISIC_0028864,HAM_0005800,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028864.jpg,nv,5,40.0,female,upper extremity
+ISIC_0025508,HAM_0000705,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025508.jpg,nv,5,40.0,female,back
+ISIC_0024788,HAM_0001121,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024788.jpg,nv,5,40.0,female,trunk
+ISIC_0027843,HAM_0006671,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027843.jpg,nv,5,60.0,male,lower extremity
+ISIC_0030902,HAM_0004790,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030902.jpg,nv,5,35.0,female,trunk
+ISIC_0024493,HAM_0006689,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024493.jpg,nv,5,40.0,male,lower extremity
+ISIC_0026075,HAM_0004134,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026075.jpg,nv,5,30.0,male,back
+ISIC_0031291,HAM_0001918,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031291.jpg,nv,5,45.0,female,back
+ISIC_0030904,HAM_0000120,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030904.jpg,nv,5,55.0,male,lower extremity
+ISIC_0031035,HAM_0004253,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031035.jpg,nv,5,60.0,male,lower extremity
+ISIC_0030411,HAM_0001392,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030411.jpg,nv,5,45.0,female,lower extremity
+ISIC_0030315,HAM_0002584,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030315.jpg,nv,5,45.0,female,upper extremity
+ISIC_0024690,HAM_0005295,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024690.jpg,nv,5,40.0,female,back
+ISIC_0025878,HAM_0001231,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025878.jpg,nv,5,45.0,male,trunk
+ISIC_0027145,HAM_0001357,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027145.jpg,nv,5,45.0,male,back
+ISIC_0030483,HAM_0006569,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030483.jpg,nv,5,35.0,male,lower extremity
+ISIC_0028933,HAM_0001572,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028933.jpg,nv,5,35.0,male,lower extremity
+ISIC_0028699,HAM_0002260,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028699.jpg,nv,5,35.0,male,lower extremity
+ISIC_0030566,HAM_0002464,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030566.jpg,nv,5,35.0,male,lower extremity
+ISIC_0026136,HAM_0003145,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026136.jpg,nv,5,75.0,male,neck
+ISIC_0031699,HAM_0003611,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031699.jpg,nv,5,75.0,male,hand
+ISIC_0031038,HAM_0007323,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031038.jpg,nv,5,75.0,male,back
+ISIC_0032337,HAM_0002038,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032337.jpg,nv,5,75.0,male,back
+ISIC_0025536,HAM_0005035,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025536.jpg,nv,5,35.0,female,trunk
+ISIC_0026822,HAM_0002626,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026822.jpg,nv,5,45.0,male,lower extremity
+ISIC_0030787,HAM_0005066,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030787.jpg,nv,5,45.0,male,lower extremity
+ISIC_0028819,HAM_0003536,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028819.jpg,nv,5,45.0,male,back
+ISIC_0026460,HAM_0006792,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026460.jpg,nv,5,45.0,male,trunk
+ISIC_0025084,HAM_0001522,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025084.jpg,nv,5,45.0,male,back
+ISIC_0024429,HAM_0006272,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024429.jpg,nv,5,55.0,male,trunk
+ISIC_0031469,HAM_0003283,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031469.jpg,nv,5,50.0,female,upper extremity
+ISIC_0025003,HAM_0004269,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025003.jpg,nv,5,50.0,female,lower extremity
+ISIC_0024556,HAM_0003151,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024556.jpg,nv,5,50.0,female,foot
+ISIC_0025328,HAM_0004834,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025328.jpg,nv,5,20.0,female,trunk
+ISIC_0029699,HAM_0005241,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029699.jpg,nv,5,30.0,male,trunk
+ISIC_0025861,HAM_0006917,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025861.jpg,nv,5,30.0,male,upper extremity
+ISIC_0027333,HAM_0000564,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027333.jpg,nv,5,40.0,male,foot
+ISIC_0024944,HAM_0003296,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024944.jpg,nv,5,40.0,male,lower extremity
+ISIC_0025482,HAM_0000328,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025482.jpg,nv,5,40.0,male,lower extremity
+ISIC_0028813,HAM_0001067,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028813.jpg,nv,5,40.0,male,lower extremity
+ISIC_0024374,HAM_0005361,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024374.jpg,nv,5,35.0,female,face
+ISIC_0028184,HAM_0007152,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028184.jpg,nv,5,20.0,male,trunk
+ISIC_0025815,HAM_0005036,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025815.jpg,nv,5,50.0,female,trunk
+ISIC_0025104,HAM_0007128,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025104.jpg,nv,5,50.0,female,upper extremity
+ISIC_0028789,HAM_0003032,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028789.jpg,nv,5,45.0,female,trunk
+ISIC_0025678,HAM_0006836,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025678.jpg,nv,5,30.0,male,back
+ISIC_0028062,HAM_0004964,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028062.jpg,nv,5,30.0,male,scalp
+ISIC_0024815,HAM_0005166,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024815.jpg,nv,5,25.0,female,abdomen
+ISIC_0031114,HAM_0005214,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031114.jpg,nv,5,75.0,female,lower extremity
+ISIC_0030734,HAM_0004692,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030734.jpg,nv,5,60.0,male,abdomen
+ISIC_0030332,HAM_0007035,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030332.jpg,nv,5,55.0,male,lower extremity
+ISIC_0031364,HAM_0000723,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031364.jpg,nv,5,35.0,female,upper extremity
+ISIC_0031963,HAM_0005521,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031963.jpg,nv,5,65.0,male,lower extremity
+ISIC_0030743,HAM_0003513,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030743.jpg,nv,5,60.0,male,upper extremity
+ISIC_0030374,HAM_0007095,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030374.jpg,nv,5,60.0,male,abdomen
+ISIC_0030911,HAM_0005111,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030911.jpg,nv,5,40.0,female,trunk
+ISIC_0032266,HAM_0002289,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032266.jpg,nv,5,55.0,female,lower extremity
+ISIC_0031682,HAM_0002144,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031682.jpg,nv,5,35.0,female,abdomen
+ISIC_0030285,HAM_0005178,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030285.jpg,nv,5,45.0,female,foot
+ISIC_0031018,HAM_0005097,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031018.jpg,nv,5,75.0,male,lower extremity
+ISIC_0030679,HAM_0005784,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030679.jpg,nv,5,65.0,female,trunk
+ISIC_0030477,HAM_0000141,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030477.jpg,nv,5,35.0,female,lower extremity
+ISIC_0031390,HAM_0007544,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031390.jpg,nv,5,60.0,male,lower extremity
+ISIC_0027307,HAM_0002262,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027307.jpg,nv,5,50.0,female,abdomen
+ISIC_0029490,HAM_0003721,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029490.jpg,nv,5,50.0,female,lower extremity
+ISIC_0026241,HAM_0003412,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026241.jpg,nv,5,50.0,female,back
+ISIC_0030099,HAM_0000474,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030099.jpg,nv,5,45.0,female,hand
+ISIC_0027019,HAM_0004629,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027019.jpg,nv,5,45.0,female,abdomen
+ISIC_0026144,HAM_0000023,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026144.jpg,nv,5,40.0,male,lower extremity
+ISIC_0026208,HAM_0007201,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026208.jpg,nv,5,50.0,male,lower extremity
+ISIC_0025474,HAM_0004271,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025474.jpg,nv,5,55.0,female,trunk
+ISIC_0024510,HAM_0007453,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024510.jpg,nv,5,55.0,female,lower extremity
+ISIC_0030481,HAM_0003876,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030481.jpg,nv,5,55.0,female,lower extremity
+ISIC_0028609,HAM_0007608,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028609.jpg,nv,5,55.0,female,lower extremity
+ISIC_0025866,HAM_0001882,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025866.jpg,nv,5,55.0,female,trunk
+ISIC_0032188,HAM_0003865,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032188.jpg,nv,5,55.0,male,abdomen
+ISIC_0025822,HAM_0004404,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025822.jpg,nv,5,55.0,male,neck
+ISIC_0030490,HAM_0001438,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030490.jpg,nv,5,55.0,male,back
+ISIC_0029436,HAM_0006786,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029436.jpg,nv,5,50.0,female,lower extremity
+ISIC_0025929,HAM_0005195,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025929.jpg,nv,5,50.0,female,lower extremity
+ISIC_0030711,HAM_0002418,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030711.jpg,nv,5,50.0,female,lower extremity
+ISIC_0030971,HAM_0001700,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030971.jpg,nv,5,50.0,female,lower extremity
+ISIC_0031898,HAM_0001008,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031898.jpg,nv,5,50.0,female,back
+ISIC_0024563,HAM_0000497,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024563.jpg,nv,5,50.0,female,lower extremity
+ISIC_0027892,HAM_0004015,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027892.jpg,nv,5,50.0,female,lower extremity
+ISIC_0027400,HAM_0002062,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027400.jpg,nv,5,45.0,female,trunk
+ISIC_0025551,HAM_0003022,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025551.jpg,nv,5,45.0,female,upper extremity
+ISIC_0024404,HAM_0005076,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024404.jpg,nv,5,45.0,female,lower extremity
+ISIC_0030186,HAM_0006850,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030186.jpg,nv,5,45.0,female,trunk
+ISIC_0027309,HAM_0003199,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027309.jpg,nv,5,55.0,female,lower extremity
+ISIC_0026814,HAM_0003917,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026814.jpg,nv,5,65.0,female,back
+ISIC_0029004,HAM_0001584,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029004.jpg,nv,5,65.0,female,lower extremity
+ISIC_0025109,HAM_0005031,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025109.jpg,nv,5,65.0,male,abdomen
+ISIC_0024989,HAM_0002035,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024989.jpg,nv,5,45.0,female,upper extremity
+ISIC_0027712,HAM_0002784,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027712.jpg,nv,5,55.0,male,lower extremity
+ISIC_0026253,HAM_0005170,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026253.jpg,nv,5,80.0,male,trunk
+ISIC_0029167,HAM_0000213,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029167.jpg,nv,5,60.0,female,upper extremity
+ISIC_0025087,HAM_0004359,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025087.jpg,nv,5,50.0,female,neck
+ISIC_0028021,HAM_0002239,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028021.jpg,nv,5,70.0,female,lower extremity
+ISIC_0030380,HAM_0002405,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030380.jpg,nv,5,80.0,male,upper extremity
+ISIC_0027951,HAM_0005080,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027951.jpg,nv,5,65.0,male,abdomen
+ISIC_0031532,HAM_0004247,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031532.jpg,nv,5,65.0,male,trunk
+ISIC_0025017,HAM_0006874,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025017.jpg,nv,5,65.0,male,lower extremity
+ISIC_0025007,HAM_0001558,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025007.jpg,nv,5,50.0,female,lower extremity
+ISIC_0024395,HAM_0000813,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024395.jpg,nv,5,60.0,female,lower extremity
+ISIC_0030866,HAM_0001636,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030866.jpg,nv,5,50.0,female,upper extremity
+ISIC_0026436,HAM_0000260,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026436.jpg,nv,5,75.0,male,trunk
+ISIC_0031693,HAM_0007388,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031693.jpg,nv,5,75.0,male,trunk
+ISIC_0027617,HAM_0000363,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027617.jpg,nv,5,60.0,male,abdomen
+ISIC_0027653,HAM_0005890,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027653.jpg,nv,5,60.0,male,abdomen
+ISIC_0031033,HAM_0006767,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031033.jpg,nv,5,60.0,male,back
+ISIC_0025639,HAM_0004647,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025639.jpg,nv,5,60.0,female,trunk
+ISIC_0027638,HAM_0004527,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027638.jpg,nv,5,55.0,female,trunk
+ISIC_0027056,HAM_0005306,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027056.jpg,nv,5,60.0,male,back
+ISIC_0030402,HAM_0002019,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030402.jpg,nv,5,60.0,male,back
+ISIC_0025438,HAM_0003697,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025438.jpg,nv,5,40.0,male,back
+ISIC_0024574,HAM_0005390,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024574.jpg,nv,5,40.0,female,lower extremity
+ISIC_0030578,HAM_0002789,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030578.jpg,nv,5,50.0,male,back
+ISIC_0024570,HAM_0006307,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024570.jpg,nv,5,50.0,male,back
+ISIC_0026322,HAM_0007624,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026322.jpg,nv,5,60.0,male,trunk
+ISIC_0024859,HAM_0003390,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024859.jpg,nv,5,50.0,male,trunk
+ISIC_0027695,HAM_0005445,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027695.jpg,nv,5,40.0,female,trunk
+ISIC_0029440,HAM_0000829,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029440.jpg,nv,5,60.0,male,lower extremity
+ISIC_0025968,HAM_0007490,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025968.jpg,nv,5,60.0,male,lower extremity
+ISIC_0028934,HAM_0000514,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028934.jpg,nv,5,80.0,male,trunk
+ISIC_0024960,HAM_0000489,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024960.jpg,nv,5,80.0,male,trunk
+ISIC_0032183,HAM_0007351,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032183.jpg,nv,5,35.0,male,back
+ISIC_0024321,HAM_0003511,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024321.jpg,nv,5,35.0,male,lower extremity
+ISIC_0031240,HAM_0004602,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031240.jpg,nv,5,55.0,female,trunk
+ISIC_0025549,HAM_0005128,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025549.jpg,nv,5,55.0,female,back
+ISIC_0026224,HAM_0005589,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026224.jpg,nv,5,45.0,male,foot
+ISIC_0028683,HAM_0006839,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028683.jpg,nv,5,50.0,female,trunk
+ISIC_0027214,HAM_0004938,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027214.jpg,nv,5,50.0,female,trunk
+ISIC_0028422,HAM_0002820,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028422.jpg,nv,5,35.0,male,back
+ISIC_0026701,HAM_0002389,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026701.jpg,nv,5,50.0,male,trunk
+ISIC_0028301,HAM_0005069,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028301.jpg,nv,5,60.0,female,lower extremity
+ISIC_0032413,HAM_0004723,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032413.jpg,nv,5,60.0,female,genital
+ISIC_0032180,HAM_0004236,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032180.jpg,nv,5,55.0,female,back
+ISIC_0032083,HAM_0005491,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032083.jpg,nv,5,55.0,female,trunk
+ISIC_0024660,HAM_0001441,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024660.jpg,nv,5,55.0,female,lower extremity
+ISIC_0030989,HAM_0000784,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030989.jpg,nv,5,50.0,female,lower extremity
+ISIC_0027962,HAM_0003432,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027962.jpg,nv,5,50.0,female,upper extremity
+ISIC_0030196,HAM_0006361,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030196.jpg,nv,5,50.0,female,lower extremity
+ISIC_0029423,HAM_0005177,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029423.jpg,nv,5,40.0,female,lower extremity
+ISIC_0030385,HAM_0000997,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030385.jpg,nv,5,75.0,female,trunk
+ISIC_0024456,HAM_0003612,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024456.jpg,nv,5,75.0,female,back
+ISIC_0032049,HAM_0000839,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032049.jpg,nv,5,55.0,female,trunk
+ISIC_0027048,HAM_0001281,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027048.jpg,nv,5,55.0,female,lower extremity
+ISIC_0027895,HAM_0001653,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027895.jpg,nv,5,55.0,female,lower extremity
+ISIC_0024306,HAM_0000550,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024306.jpg,nv,5,45.0,male,trunk
+ISIC_0031089,HAM_0003467,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031089.jpg,nv,5,30.0,male,trunk
+ISIC_0026896,HAM_0002328,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026896.jpg,nv,5,40.0,female,back
+ISIC_0031141,HAM_0006278,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031141.jpg,nv,5,40.0,female,lower extremity
+ISIC_0025448,HAM_0003733,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025448.jpg,nv,5,40.0,female,lower extremity
+ISIC_0028071,HAM_0000969,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028071.jpg,nv,5,40.0,female,lower extremity
+ISIC_0031679,HAM_0002219,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031679.jpg,nv,5,55.0,female,trunk
+ISIC_0031854,HAM_0007593,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031854.jpg,nv,5,60.0,female,abdomen
+ISIC_0026119,HAM_0005827,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026119.jpg,nv,5,60.0,female,abdomen
+ISIC_0028674,HAM_0000962,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028674.jpg,nv,5,60.0,female,lower extremity
+ISIC_0026977,HAM_0002831,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026977.jpg,nv,5,45.0,male,lower extremity
+ISIC_0025060,HAM_0004394,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025060.jpg,nv,5,50.0,male,trunk
+ISIC_0026972,HAM_0001251,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026972.jpg,nv,5,45.0,male,lower extremity
+ISIC_0024568,HAM_0007386,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024568.jpg,nv,5,40.0,male,lower extremity
+ISIC_0025561,HAM_0000739,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025561.jpg,nv,5,40.0,male,trunk
+ISIC_0030863,HAM_0005070,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030863.jpg,nv,5,55.0,female,trunk
+ISIC_0029050,HAM_0003481,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029050.jpg,nv,5,35.0,female,back
+ISIC_0024427,HAM_0003988,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024427.jpg,nv,5,65.0,male,abdomen
+ISIC_0027191,HAM_0003701,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027191.jpg,nv,5,45.0,female,lower extremity
+ISIC_0026597,HAM_0002339,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026597.jpg,nv,5,75.0,female,trunk
+ISIC_0029016,HAM_0006441,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029016.jpg,nv,5,40.0,female,lower extremity
+ISIC_0029944,HAM_0006119,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029944.jpg,nv,5,40.0,female,upper extremity
+ISIC_0024826,HAM_0000522,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024826.jpg,nv,5,40.0,female,upper extremity
+ISIC_0028207,HAM_0000491,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028207.jpg,nv,5,45.0,male,trunk
+ISIC_0029378,HAM_0006620,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029378.jpg,nv,5,45.0,female,upper extremity
+ISIC_0029225,HAM_0003226,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029225.jpg,nv,5,55.0,male,trunk
+ISIC_0026184,HAM_0002524,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026184.jpg,nv,5,55.0,male,trunk
+ISIC_0031427,HAM_0002279,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031427.jpg,nv,5,45.0,female,lower extremity
+ISIC_0031782,HAM_0002636,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031782.jpg,nv,5,45.0,female,trunk
+ISIC_0025343,HAM_0001476,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025343.jpg,nv,5,35.0,male,lower extremity
+ISIC_0032094,HAM_0006087,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032094.jpg,nv,5,45.0,male,back
+ISIC_0027885,HAM_0002133,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027885.jpg,nv,5,35.0,female,lower extremity
+ISIC_0026469,HAM_0003553,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026469.jpg,nv,5,45.0,female,abdomen
+ISIC_0027785,HAM_0006259,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027785.jpg,nv,5,45.0,female,foot
+ISIC_0026002,HAM_0007371,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026002.jpg,nv,5,60.0,female,trunk
+ISIC_0027476,HAM_0001942,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027476.jpg,nv,5,60.0,male,lower extremity
+ISIC_0027696,HAM_0002155,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027696.jpg,nv,5,40.0,female,back
+ISIC_0025059,HAM_0000450,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025059.jpg,nv,5,40.0,female,lower extremity
+ISIC_0029383,HAM_0005344,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029383.jpg,nv,5,45.0,male,upper extremity
+ISIC_0024755,HAM_0006133,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024755.jpg,nv,5,45.0,male,lower extremity
+ISIC_0025591,HAM_0006446,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025591.jpg,nv,5,60.0,male,trunk
+ISIC_0024500,HAM_0004465,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024500.jpg,nv,5,45.0,male,abdomen
+ISIC_0029858,HAM_0005965,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029858.jpg,nv,5,40.0,female,abdomen
+ISIC_0027132,HAM_0004987,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027132.jpg,nv,5,70.0,male,back
+ISIC_0024719,HAM_0007154,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024719.jpg,nv,5,70.0,male,upper extremity
+ISIC_0026484,HAM_0002608,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026484.jpg,nv,5,40.0,female,foot
+ISIC_0028778,HAM_0006534,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028778.jpg,nv,5,55.0,female,lower extremity
+ISIC_0030294,HAM_0007215,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030294.jpg,nv,5,40.0,female,back
+ISIC_0028839,HAM_0004994,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028839.jpg,nv,5,40.0,female,abdomen
+ISIC_0032117,HAM_0006336,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032117.jpg,nv,5,55.0,female,abdomen
+ISIC_0028954,HAM_0000166,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028954.jpg,nv,5,55.0,female,lower extremity
+ISIC_0030799,HAM_0005771,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030799.jpg,nv,5,50.0,female,trunk
+ISIC_0028796,HAM_0002420,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028796.jpg,nv,5,35.0,female,back
+ISIC_0027092,HAM_0007582,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027092.jpg,nv,5,50.0,male,lower extremity
+ISIC_0032053,HAM_0005945,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032053.jpg,nv,5,50.0,male,lower extremity
+ISIC_0025307,HAM_0002362,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025307.jpg,nv,5,40.0,male,back
+ISIC_0030213,HAM_0005622,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030213.jpg,nv,5,45.0,male,lower extremity
+ISIC_0026357,HAM_0001718,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026357.jpg,nv,5,50.0,male,abdomen
+ISIC_0027185,HAM_0003849,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027185.jpg,nv,5,50.0,male,abdomen
+ISIC_0026155,HAM_0002458,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026155.jpg,nv,5,50.0,male,lower extremity
+ISIC_0025011,HAM_0002700,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025011.jpg,nv,5,55.0,female,trunk
+ISIC_0024956,HAM_0005904,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024956.jpg,nv,5,60.0,male,trunk
+ISIC_0031370,HAM_0007092,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031370.jpg,nv,5,50.0,male,upper extremity
+ISIC_0031914,HAM_0002767,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031914.jpg,nv,5,55.0,male,upper extremity
+ISIC_0024532,HAM_0004415,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024532.jpg,nv,5,40.0,male,abdomen
+ISIC_0029398,HAM_0002101,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029398.jpg,nv,5,35.0,female,upper extremity
+ISIC_0030222,HAM_0002213,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030222.jpg,nv,5,55.0,female,lower extremity
+ISIC_0028942,HAM_0006690,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028942.jpg,nv,5,55.0,female,unknown
+ISIC_0028748,HAM_0005516,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028748.jpg,nv,5,50.0,male,abdomen
+ISIC_0031235,HAM_0007055,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031235.jpg,nv,5,55.0,female,upper extremity
+ISIC_0028391,HAM_0005528,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028391.jpg,nv,5,55.0,female,lower extremity
+ISIC_0027543,HAM_0006952,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027543.jpg,nv,5,50.0,female,upper extremity
+ISIC_0025608,HAM_0003624,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025608.jpg,nv,5,50.0,female,trunk
+ISIC_0032416,HAM_0003347,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032416.jpg,nv,5,55.0,female,lower extremity
+ISIC_0030763,HAM_0002157,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030763.jpg,nv,5,30.0,female,trunk
+ISIC_0031022,HAM_0000875,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031022.jpg,nv,5,60.0,male,back
+ISIC_0029478,HAM_0002937,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029478.jpg,nv,5,40.0,male,trunk
+ISIC_0030199,HAM_0001165,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030199.jpg,nv,5,40.0,male,upper extremity
+ISIC_0032264,HAM_0006814,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032264.jpg,nv,5,40.0,male,trunk
+ISIC_0029882,HAM_0007440,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029882.jpg,nv,5,50.0,male,upper extremity
+ISIC_0024769,HAM_0002863,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024769.jpg,nv,5,50.0,male,back
+ISIC_0025494,HAM_0000677,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025494.jpg,nv,5,55.0,male,abdomen
+ISIC_0030467,HAM_0004759,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030467.jpg,nv,5,45.0,female,lower extremity
+ISIC_0025462,HAM_0000367,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025462.jpg,nv,5,45.0,female,trunk
+ISIC_0024320,HAM_0005039,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024320.jpg,nv,5,65.0,male,trunk
+ISIC_0032503,HAM_0002487,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032503.jpg,nv,5,55.0,female,trunk
+ISIC_0030386,HAM_0003201,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030386.jpg,nv,5,50.0,female,trunk
+ISIC_0032401,HAM_0001229,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032401.jpg,nv,5,25.0,female,upper extremity
+ISIC_0030252,HAM_0002263,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030252.jpg,nv,5,25.0,female,abdomen
+ISIC_0028070,HAM_0000989,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028070.jpg,nv,5,55.0,male,lower extremity
+ISIC_0031264,HAM_0006227,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031264.jpg,nv,5,45.0,female,abdomen
+ISIC_0031680,HAM_0003731,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031680.jpg,nv,5,45.0,female,trunk
+ISIC_0026917,HAM_0001898,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026917.jpg,nv,5,50.0,female,abdomen
+ISIC_0030304,HAM_0000493,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030304.jpg,nv,5,55.0,female,lower extremity
+ISIC_0024509,HAM_0002966,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024509.jpg,nv,5,55.0,female,trunk
+ISIC_0027014,HAM_0002627,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027014.jpg,nv,5,40.0,female,lower extremity
+ISIC_0030113,HAM_0005729,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030113.jpg,nv,5,40.0,male,back
+ISIC_0024783,HAM_0007223,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024783.jpg,nv,5,35.0,female,abdomen
+ISIC_0032167,HAM_0000916,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032167.jpg,nv,5,45.0,female,abdomen
+ISIC_0031324,HAM_0003628,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031324.jpg,nv,5,45.0,female,trunk
+ISIC_0031058,HAM_0003180,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031058.jpg,nv,5,40.0,male,upper extremity
+ISIC_0030577,HAM_0000281,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030577.jpg,nv,5,60.0,female,genital
+ISIC_0027521,HAM_0005554,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027521.jpg,nv,5,55.0,male,abdomen
+ISIC_0025423,HAM_0002229,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025423.jpg,nv,5,55.0,female,lower extremity
+ISIC_0029144,HAM_0007319,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029144.jpg,nv,5,55.0,female,lower extremity
+ISIC_0029648,HAM_0005099,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029648.jpg,nv,5,45.0,male,abdomen
+ISIC_0026662,HAM_0005140,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026662.jpg,nv,5,45.0,male,lower extremity
+ISIC_0028013,HAM_0007363,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028013.jpg,nv,5,55.0,male,trunk
+ISIC_0024622,HAM_0004771,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024622.jpg,nv,5,55.0,male,trunk
+ISIC_0028781,HAM_0005208,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028781.jpg,nv,5,45.0,male,abdomen
+ISIC_0030506,HAM_0000384,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030506.jpg,nv,5,35.0,male,trunk
+ISIC_0025821,HAM_0002528,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025821.jpg,nv,5,35.0,male,upper extremity
+ISIC_0029237,HAM_0006477,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029237.jpg,nv,5,35.0,male,foot
+ISIC_0027449,HAM_0006410,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027449.jpg,nv,5,45.0,female,abdomen
+ISIC_0030716,HAM_0006308,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030716.jpg,nv,5,55.0,female,lower extremity
+ISIC_0027330,HAM_0001985,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027330.jpg,nv,5,45.0,male,back
+ISIC_0030834,HAM_0001871,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030834.jpg,nv,5,50.0,female,abdomen
+ISIC_0031684,HAM_0001351,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031684.jpg,nv,5,50.0,female,back
+ISIC_0025163,HAM_0002320,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025163.jpg,nv,5,50.0,male,abdomen
+ISIC_0030474,HAM_0005399,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030474.jpg,nv,5,60.0,male,back
+ISIC_0024438,HAM_0002251,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024438.jpg,nv,5,50.0,male,back
+ISIC_0029769,HAM_0004107,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029769.jpg,nv,5,40.0,female,trunk
+ISIC_0031780,HAM_0005167,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031780.jpg,nv,5,40.0,female,abdomen
+ISIC_0025110,HAM_0001893,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025110.jpg,nv,5,40.0,female,trunk
+ISIC_0025537,HAM_0007257,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025537.jpg,nv,5,50.0,female,back
+ISIC_0028125,HAM_0003604,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028125.jpg,nv,5,45.0,female,upper extremity
+ISIC_0026284,HAM_0001252,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026284.jpg,nv,5,40.0,male,hand
+ISIC_0027050,HAM_0004597,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027050.jpg,nv,5,40.0,male,upper extremity
+ISIC_0026680,HAM_0006773,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026680.jpg,nv,5,45.0,male,abdomen
+ISIC_0029262,HAM_0004353,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029262.jpg,nv,5,55.0,female,face
+ISIC_0027511,HAM_0005897,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027511.jpg,nv,5,50.0,male,lower extremity
+ISIC_0026198,HAM_0004729,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026198.jpg,nv,5,40.0,female,upper extremity
+ISIC_0031616,HAM_0002071,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031616.jpg,nv,5,45.0,female,abdomen
+ISIC_0026919,HAM_0001945,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026919.jpg,nv,5,45.0,female,back
+ISIC_0029969,HAM_0006038,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029969.jpg,nv,5,50.0,male,abdomen
+ISIC_0026616,HAM_0007105,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026616.jpg,nv,5,35.0,male,abdomen
+ISIC_0031683,HAM_0002579,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031683.jpg,nv,5,35.0,male,lower extremity
+ISIC_0025282,HAM_0003923,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025282.jpg,nv,5,35.0,male,trunk
+ISIC_0029275,HAM_0003905,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029275.jpg,nv,5,35.0,male,upper extremity
+ISIC_0027880,HAM_0005687,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027880.jpg,nv,5,65.0,male,upper extremity
+ISIC_0024326,HAM_0001812,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024326.jpg,nv,5,75.0,male,back
+ISIC_0030345,HAM_0004598,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030345.jpg,nv,5,50.0,female,abdomen
+ISIC_0024966,HAM_0004137,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024966.jpg,nv,5,45.0,female,abdomen
+ISIC_0031096,HAM_0005773,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031096.jpg,nv,5,45.0,female,lower extremity
+ISIC_0027441,HAM_0007455,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027441.jpg,nv,5,45.0,female,trunk
+ISIC_0027864,HAM_0000944,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027864.jpg,nv,5,75.0,male,upper extremity
+ISIC_0029552,HAM_0005477,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029552.jpg,nv,5,75.0,male,lower extremity
+ISIC_0031788,HAM_0004490,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031788.jpg,nv,5,70.0,male,lower extremity
+ISIC_0031397,HAM_0000178,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031397.jpg,nv,5,60.0,male,abdomen
+ISIC_0025848,HAM_0002310,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025848.jpg,nv,5,60.0,male,abdomen
+ISIC_0030325,HAM_0004493,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030325.jpg,nv,5,60.0,male,upper extremity
+ISIC_0027792,HAM_0003929,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027792.jpg,nv,5,75.0,male,back
+ISIC_0024485,HAM_0006172,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024485.jpg,nv,5,60.0,male,upper extremity
+ISIC_0027443,HAM_0000738,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027443.jpg,nv,5,60.0,male,lower extremity
+ISIC_0028638,HAM_0001320,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028638.jpg,nv,5,35.0,male,trunk
+ISIC_0029154,HAM_0001426,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029154.jpg,nv,5,40.0,female,abdomen
+ISIC_0029734,HAM_0003537,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029734.jpg,nv,5,40.0,female,lower extremity
+ISIC_0029178,HAM_0000594,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029178.jpg,nv,5,50.0,female,abdomen
+ISIC_0025037,HAM_0002893,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025037.jpg,nv,5,75.0,male,trunk
+ISIC_0029818,HAM_0001577,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029818.jpg,nv,5,65.0,male,abdomen
+ISIC_0032488,HAM_0002383,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032488.jpg,nv,5,55.0,male,trunk
+ISIC_0027977,HAM_0004512,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027977.jpg,nv,5,55.0,male,abdomen
+ISIC_0030185,HAM_0001204,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030185.jpg,nv,5,55.0,male,back
+ISIC_0026197,HAM_0003678,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026197.jpg,nv,5,55.0,female,abdomen
+ISIC_0024391,HAM_0002449,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024391.jpg,nv,5,50.0,male,chest
+ISIC_0027741,HAM_0000419,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027741.jpg,nv,5,50.0,male,trunk
+ISIC_0024750,HAM_0000616,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024750.jpg,nv,5,50.0,male,trunk
+ISIC_0025232,HAM_0003588,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025232.jpg,nv,5,40.0,male,upper extremity
+ISIC_0031879,HAM_0003065,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031879.jpg,nv,5,85.0,male,back
+ISIC_0027845,HAM_0006167,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027845.jpg,nv,5,50.0,female,foot
+ISIC_0026973,HAM_0003557,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026973.jpg,nv,5,75.0,male,trunk
+ISIC_0025725,HAM_0000056,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025725.jpg,nv,5,55.0,female,trunk
+ISIC_0031830,HAM_0005340,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031830.jpg,nv,5,55.0,female,abdomen
+ISIC_0028471,HAM_0004085,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028471.jpg,nv,5,55.0,female,abdomen
+ISIC_0031098,HAM_0006504,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031098.jpg,nv,5,55.0,female,lower extremity
+ISIC_0032390,HAM_0000155,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032390.jpg,nv,5,40.0,male,abdomen
+ISIC_0032435,HAM_0002963,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032435.jpg,nv,5,45.0,male,trunk
+ISIC_0031765,HAM_0001489,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031765.jpg,nv,5,50.0,female,foot
+ISIC_0031818,HAM_0001395,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031818.jpg,nv,5,50.0,female,foot
+ISIC_0028458,HAM_0006680,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028458.jpg,nv,5,40.0,female,back
+ISIC_0031047,HAM_0002594,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031047.jpg,nv,5,45.0,female,upper extremity
+ISIC_0030576,HAM_0004414,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030576.jpg,nv,5,45.0,female,lower extremity
+ISIC_0027979,HAM_0003272,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027979.jpg,nv,5,30.0,male,upper extremity
+ISIC_0025739,HAM_0002036,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025739.jpg,nv,5,35.0,female,lower extremity
+ISIC_0026925,HAM_0000285,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026925.jpg,nv,5,50.0,male,upper extremity
+ISIC_0028564,HAM_0003204,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028564.jpg,nv,5,45.0,female,back
+ISIC_0026937,HAM_0002267,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026937.jpg,nv,5,45.0,female,lower extremity
+ISIC_0028553,HAM_0003075,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028553.jpg,nv,5,45.0,female,trunk
+ISIC_0028320,HAM_0005577,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028320.jpg,nv,5,40.0,male,trunk
+ISIC_0026703,HAM_0005290,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026703.jpg,nv,5,65.0,male,trunk
+ISIC_0029977,HAM_0003252,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029977.jpg,nv,5,45.0,female,lower extremity
+ISIC_0031328,HAM_0000424,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031328.jpg,nv,5,45.0,female,lower extremity
+ISIC_0026238,HAM_0001375,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026238.jpg,nv,5,45.0,female,trunk
+ISIC_0029646,HAM_0002674,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029646.jpg,nv,5,20.0,female,back
+ISIC_0025315,HAM_0007084,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025315.jpg,nv,5,40.0,female,back
+ISIC_0027180,HAM_0001063,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027180.jpg,nv,5,60.0,female,abdomen
+ISIC_0025864,HAM_0005630,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025864.jpg,nv,5,45.0,female,lower extremity
+ISIC_0032037,HAM_0002687,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032037.jpg,nv,5,60.0,female,back
+ISIC_0030948,HAM_0001255,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030948.jpg,nv,5,50.0,female,trunk
+ISIC_0025645,HAM_0002543,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025645.jpg,nv,5,45.0,male,abdomen
+ISIC_0025004,HAM_0005043,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025004.jpg,nv,5,35.0,male,back
+ISIC_0026181,HAM_0001560,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026181.jpg,nv,5,35.0,female,back
+ISIC_0030558,HAM_0007192,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030558.jpg,nv,5,35.0,female,upper extremity
+ISIC_0026808,HAM_0004661,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026808.jpg,nv,5,55.0,female,trunk
+ISIC_0031316,HAM_0006089,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031316.jpg,nv,5,45.0,male,upper extremity
+ISIC_0031458,HAM_0007561,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031458.jpg,nv,5,45.0,male,upper extremity
+ISIC_0029623,HAM_0004433,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029623.jpg,nv,5,45.0,male,lower extremity
+ISIC_0032393,HAM_0005200,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032393.jpg,nv,5,70.0,male,trunk
+ISIC_0026636,HAM_0005222,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026636.jpg,nv,5,70.0,male,back
+ISIC_0032033,HAM_0005943,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032033.jpg,nv,5,50.0,female,trunk
+ISIC_0031137,HAM_0005774,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031137.jpg,nv,5,50.0,female,lower extremity
+ISIC_0030720,HAM_0002663,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030720.jpg,nv,5,35.0,female,trunk
+ISIC_0029716,HAM_0000098,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029716.jpg,nv,5,35.0,female,back
+ISIC_0029707,HAM_0000774,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029707.jpg,nv,5,55.0,female,lower extremity
+ISIC_0025602,HAM_0006402,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025602.jpg,nv,5,40.0,female,lower extremity
+ISIC_0024385,HAM_0006164,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024385.jpg,nv,5,40.0,female,lower extremity
+ISIC_0027096,HAM_0000656,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027096.jpg,nv,5,50.0,male,abdomen
+ISIC_0028296,HAM_0006365,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028296.jpg,nv,5,80.0,male,lower extremity
+ISIC_0030872,HAM_0004580,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030872.jpg,nv,5,80.0,male,back
+ISIC_0031054,HAM_0007347,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031054.jpg,nv,5,25.0,female,trunk
+ISIC_0027079,HAM_0000246,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027079.jpg,nv,5,25.0,female,upper extremity
+ISIC_0024678,HAM_0000011,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024678.jpg,nv,5,45.0,female,trunk
+ISIC_0028838,HAM_0004541,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028838.jpg,nv,5,65.0,male,trunk
+ISIC_0030946,HAM_0001084,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030946.jpg,nv,5,65.0,male,trunk
+ISIC_0031722,HAM_0002805,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031722.jpg,nv,5,50.0,male,trunk
+ISIC_0029376,HAM_0002637,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029376.jpg,nv,5,30.0,male,upper extremity
+ISIC_0029952,HAM_0002570,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029952.jpg,nv,5,30.0,male,trunk
+ISIC_0031393,HAM_0006247,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031393.jpg,nv,5,50.0,female,upper extremity
+ISIC_0026161,HAM_0007407,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026161.jpg,nv,5,50.0,female,trunk
+ISIC_0026005,HAM_0003889,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026005.jpg,nv,5,45.0,male,back
+ISIC_0028776,HAM_0002065,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028776.jpg,nv,5,55.0,male,lower extremity
+ISIC_0028575,HAM_0003528,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028575.jpg,nv,5,55.0,male,trunk
+ISIC_0028089,HAM_0006059,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028089.jpg,nv,5,55.0,male,back
+ISIC_0032458,HAM_0001602,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032458.jpg,nv,5,55.0,male,trunk
+ISIC_0027280,HAM_0005618,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027280.jpg,nv,5,40.0,male,foot
+ISIC_0030195,HAM_0004110,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030195.jpg,nv,5,35.0,female,lower extremity
+ISIC_0025801,HAM_0004132,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025801.jpg,nv,5,50.0,female,abdomen
+ISIC_0030735,HAM_0004837,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030735.jpg,nv,5,50.0,female,lower extremity
+ISIC_0031083,HAM_0002439,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031083.jpg,nv,5,65.0,female,abdomen
+ISIC_0032381,HAM_0004904,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032381.jpg,nv,5,55.0,male,lower extremity
+ISIC_0030776,HAM_0000543,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030776.jpg,nv,5,50.0,male,back
+ISIC_0032480,HAM_0001146,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032480.jpg,nv,5,75.0,male,trunk
+ISIC_0030724,HAM_0000862,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030724.jpg,nv,5,50.0,male,back
+ISIC_0028762,HAM_0001080,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028762.jpg,nv,5,35.0,female,back
+ISIC_0026971,HAM_0003407,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026971.jpg,nv,5,35.0,female,trunk
+ISIC_0029529,HAM_0007034,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029529.jpg,nv,5,40.0,male,trunk
+ISIC_0032394,HAM_0005667,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032394.jpg,nv,5,40.0,male,back
+ISIC_0026342,HAM_0000051,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026342.jpg,nv,5,45.0,male,abdomen
+ISIC_0028191,HAM_0001677,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028191.jpg,nv,5,35.0,female,upper extremity
+ISIC_0027288,HAM_0001581,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027288.jpg,nv,5,35.0,female,upper extremity
+ISIC_0026271,HAM_0007103,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026271.jpg,nv,5,65.0,female,abdomen
+ISIC_0024754,HAM_0007042,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024754.jpg,nv,5,30.0,male,back
+ISIC_0027168,HAM_0006072,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027168.jpg,nv,5,30.0,male,back
+ISIC_0025486,HAM_0006784,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025486.jpg,nv,5,50.0,female,trunk
+ISIC_0025673,HAM_0005089,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025673.jpg,nv,5,45.0,male,upper extremity
+ISIC_0027207,HAM_0005138,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027207.jpg,nv,5,45.0,female,trunk
+ISIC_0025215,HAM_0006495,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025215.jpg,nv,5,45.0,female,trunk
+ISIC_0029700,HAM_0001787,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029700.jpg,nv,5,45.0,female,lower extremity
+ISIC_0030651,HAM_0004374,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030651.jpg,nv,5,35.0,male,back
+ISIC_0024389,HAM_0001760,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024389.jpg,nv,5,45.0,male,lower extremity
+ISIC_0028664,HAM_0002695,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028664.jpg,nv,5,45.0,male,back
+ISIC_0029988,HAM_0002212,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029988.jpg,nv,5,40.0,male,back
+ISIC_0028629,HAM_0001003,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028629.jpg,nv,5,70.0,male,back
+ISIC_0028351,HAM_0002485,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028351.jpg,nv,5,35.0,male,upper extremity
+ISIC_0026363,HAM_0006745,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026363.jpg,nv,5,35.0,male,back
+ISIC_0030934,HAM_0004355,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030934.jpg,nv,5,40.0,female,trunk
+ISIC_0027341,HAM_0007041,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027341.jpg,nv,5,25.0,male,lower extremity
+ISIC_0031387,HAM_0004562,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031387.jpg,nv,5,45.0,male,abdomen
+ISIC_0028743,HAM_0001075,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028743.jpg,nv,5,30.0,female,back
+ISIC_0030780,HAM_0007501,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030780.jpg,nv,5,45.0,male,trunk
+ISIC_0028169,HAM_0002500,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028169.jpg,nv,5,45.0,male,back
+ISIC_0029096,HAM_0006672,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029096.jpg,nv,5,30.0,female,trunk
+ISIC_0025115,HAM_0006995,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025115.jpg,nv,5,30.0,male,upper extremity
+ISIC_0024478,HAM_0002682,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024478.jpg,nv,5,45.0,female,trunk
+ISIC_0030969,HAM_0003413,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030969.jpg,nv,5,40.0,male,upper extremity
+ISIC_0030699,HAM_0006688,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030699.jpg,nv,5,50.0,male,abdomen
+ISIC_0031242,HAM_0003242,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031242.jpg,nv,5,40.0,female,lower extremity
+ISIC_0030136,HAM_0001867,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030136.jpg,nv,5,55.0,female,back
+ISIC_0030112,HAM_0005152,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030112.jpg,nv,5,40.0,male,abdomen
+ISIC_0031566,HAM_0002422,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031566.jpg,nv,5,60.0,male,lower extremity
+ISIC_0027842,HAM_0000355,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027842.jpg,nv,5,30.0,male,abdomen
+ISIC_0024423,HAM_0006485,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024423.jpg,nv,5,40.0,male,trunk
+ISIC_0028953,HAM_0000660,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028953.jpg,nv,5,40.0,male,abdomen
+ISIC_0031433,HAM_0007061,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031433.jpg,nv,5,50.0,male,abdomen
+ISIC_0032495,HAM_0004770,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032495.jpg,nv,5,50.0,male,lower extremity
+ISIC_0030190,HAM_0003956,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030190.jpg,nv,5,55.0,female,upper extremity
+ISIC_0025426,HAM_0006677,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025426.jpg,nv,5,60.0,male,trunk
+ISIC_0028704,HAM_0006427,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028704.jpg,nv,5,60.0,male,upper extremity
+ISIC_0029916,HAM_0001222,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029916.jpg,nv,5,60.0,male,back
+ISIC_0030051,HAM_0003581,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030051.jpg,nv,5,40.0,male,trunk
+ISIC_0029907,HAM_0003285,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029907.jpg,nv,5,30.0,female,back
+ISIC_0026982,HAM_0005358,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026982.jpg,nv,5,50.0,male,lower extremity
+ISIC_0032354,HAM_0001714,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032354.jpg,nv,5,30.0,female,trunk
+ISIC_0032465,HAM_0004557,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032465.jpg,nv,5,30.0,female,trunk
+ISIC_0026121,HAM_0002415,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026121.jpg,nv,5,30.0,female,trunk
+ISIC_0030739,HAM_0002678,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030739.jpg,nv,5,30.0,female,trunk
+ISIC_0025418,HAM_0006571,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025418.jpg,nv,5,30.0,female,upper extremity
+ISIC_0030453,HAM_0003116,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030453.jpg,nv,5,30.0,female,lower extremity
+ISIC_0025002,HAM_0006023,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025002.jpg,nv,5,35.0,male,trunk
+ISIC_0027158,HAM_0003953,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027158.jpg,nv,5,45.0,male,back
+ISIC_0027929,HAM_0003442,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027929.jpg,nv,5,45.0,male,back
+ISIC_0027494,HAM_0003554,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027494.jpg,nv,5,45.0,male,trunk
+ISIC_0025124,HAM_0004484,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025124.jpg,nv,5,45.0,male,trunk
+ISIC_0025263,HAM_0003705,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025263.jpg,nv,5,50.0,male,trunk
+ISIC_0026646,HAM_0004477,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026646.jpg,nv,5,50.0,male,trunk
+ISIC_0031507,HAM_0003510,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031507.jpg,nv,5,65.0,male,trunk
+ISIC_0030497,HAM_0004804,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030497.jpg,nv,5,25.0,female,back
+ISIC_0024609,HAM_0003498,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024609.jpg,nv,5,40.0,male,trunk
+ISIC_0031448,HAM_0004486,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031448.jpg,nv,5,45.0,male,upper extremity
+ISIC_0031152,HAM_0007314,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031152.jpg,nv,5,40.0,female,trunk
+ISIC_0027054,HAM_0005414,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027054.jpg,nv,5,40.0,female,trunk
+ISIC_0028716,HAM_0000864,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028716.jpg,nv,5,40.0,female,abdomen
+ISIC_0032282,HAM_0007064,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032282.jpg,nv,5,40.0,female,back
+ISIC_0031347,HAM_0003494,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031347.jpg,nv,5,40.0,female,back
+ISIC_0028828,HAM_0002690,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028828.jpg,nv,5,70.0,male,trunk
+ISIC_0026736,HAM_0001844,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026736.jpg,nv,5,70.0,male,abdomen
+ISIC_0026772,HAM_0002273,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026772.jpg,nv,5,70.0,male,lower extremity
+ISIC_0029120,HAM_0002081,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029120.jpg,nv,5,70.0,male,trunk
+ISIC_0026673,HAM_0004251,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026673.jpg,nv,5,70.0,male,trunk
+ISIC_0032161,HAM_0005216,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032161.jpg,nv,5,70.0,male,back
+ISIC_0027222,HAM_0005741,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027222.jpg,nv,5,40.0,male,trunk
+ISIC_0025828,HAM_0006515,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025828.jpg,nv,5,40.0,female,abdomen
+ISIC_0027169,HAM_0003844,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027169.jpg,nv,5,50.0,male,back
+ISIC_0025048,HAM_0005734,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025048.jpg,nv,5,50.0,male,trunk
+ISIC_0025893,HAM_0007156,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025893.jpg,nv,5,45.0,male,lower extremity
+ISIC_0030205,HAM_0007322,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030205.jpg,nv,5,35.0,female,trunk
+ISIC_0028315,HAM_0002516,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028315.jpg,nv,5,35.0,female,lower extremity
+ISIC_0030449,HAM_0007071,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030449.jpg,nv,5,35.0,female,trunk
+ISIC_0029236,HAM_0000503,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029236.jpg,nv,5,65.0,female,abdomen
+ISIC_0032262,HAM_0003061,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032262.jpg,nv,5,65.0,female,upper extremity
+ISIC_0026707,HAM_0003247,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026707.jpg,nv,5,40.0,female,abdomen
+ISIC_0028234,HAM_0003618,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028234.jpg,nv,5,50.0,male,trunk
+ISIC_0031416,HAM_0003592,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031416.jpg,nv,5,50.0,male,trunk
+ISIC_0030865,HAM_0007012,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030865.jpg,nv,5,50.0,male,abdomen
+ISIC_0025034,HAM_0001205,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025034.jpg,nv,5,50.0,male,abdomen
+ISIC_0030109,HAM_0000606,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030109.jpg,nv,5,50.0,male,trunk
+ISIC_0025360,HAM_0002006,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025360.jpg,nv,5,50.0,male,back
+ISIC_0028012,HAM_0002927,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028012.jpg,nv,5,50.0,male,trunk
+ISIC_0030108,HAM_0005165,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030108.jpg,nv,5,50.0,male,lower extremity
+ISIC_0027921,HAM_0003547,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027921.jpg,nv,5,50.0,male,lower extremity
+ISIC_0025194,HAM_0005512,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025194.jpg,nv,5,35.0,female,abdomen
+ISIC_0024717,HAM_0004887,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024717.jpg,nv,5,35.0,female,back
+ISIC_0028213,HAM_0000200,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028213.jpg,nv,5,35.0,female,lower extremity
+ISIC_0028732,HAM_0002780,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028732.jpg,nv,5,70.0,male,lower extremity
+ISIC_0032217,HAM_0006503,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032217.jpg,nv,5,45.0,female,lower extremity
+ISIC_0026589,HAM_0004089,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026589.jpg,nv,5,45.0,female,upper extremity
+ISIC_0028423,HAM_0006439,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028423.jpg,nv,5,30.0,female,neck
+ISIC_0025621,HAM_0006439,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025621.jpg,nv,5,30.0,female,neck
+ISIC_0024594,HAM_0000892,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024594.jpg,nv,5,40.0,male,trunk
+ISIC_0029845,HAM_0000892,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029845.jpg,nv,5,40.0,male,trunk
+ISIC_0027305,HAM_0004997,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027305.jpg,nv,5,35.0,male,back
+ISIC_0027718,HAM_0004997,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027718.jpg,nv,5,35.0,male,back
+ISIC_0026012,HAM_0000028,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026012.jpg,nv,5,35.0,female,back
+ISIC_0029752,HAM_0000028,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029752.jpg,nv,5,35.0,female,back
+ISIC_0026251,HAM_0004380,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026251.jpg,nv,5,30.0,female,face
+ISIC_0029072,HAM_0004380,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029072.jpg,nv,5,30.0,female,face
+ISIC_0031404,HAM_0006150,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031404.jpg,nv,5,70.0,male,back
+ISIC_0026569,HAM_0006150,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026569.jpg,nv,5,70.0,male,back
+ISIC_0029735,HAM_0002120,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029735.jpg,nv,5,50.0,male,chest
+ISIC_0028010,HAM_0002120,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028010.jpg,nv,5,50.0,male,chest
+ISIC_0025672,HAM_0007123,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025672.jpg,nv,5,70.0,male,hand
+ISIC_0030664,HAM_0007123,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030664.jpg,nv,5,70.0,male,hand
+ISIC_0031733,HAM_0005237,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031733.jpg,nv,5,70.0,male,hand
+ISIC_0027240,HAM_0005237,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027240.jpg,nv,5,70.0,male,hand
+ISIC_0030858,HAM_0001813,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030858.jpg,nv,5,60.0,male,trunk
+ISIC_0030609,HAM_0001813,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030609.jpg,nv,5,60.0,male,trunk
+ISIC_0024314,HAM_0002198,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024314.jpg,nv,5,75.0,male,lower extremity
+ISIC_0026722,HAM_0002198,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026722.jpg,nv,5,75.0,male,lower extremity
+ISIC_0027077,HAM_0003848,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027077.jpg,nv,5,55.0,female,abdomen
+ISIC_0032096,HAM_0003848,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032096.jpg,nv,5,55.0,female,abdomen
+ISIC_0029366,HAM_0001342,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029366.jpg,nv,5,55.0,female,abdomen
+ISIC_0032378,HAM_0001342,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032378.jpg,nv,5,55.0,female,abdomen
+ISIC_0029430,HAM_0003327,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029430.jpg,nv,5,45.0,male,upper extremity
+ISIC_0027312,HAM_0003327,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027312.jpg,nv,5,45.0,male,upper extremity
+ISIC_0027427,HAM_0005447,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027427.jpg,nv,5,70.0,male,back
+ISIC_0026389,HAM_0005447,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026389.jpg,nv,5,70.0,male,back
+ISIC_0028385,HAM_0006359,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028385.jpg,nv,5,45.0,female,foot
+ISIC_0027403,HAM_0006359,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027403.jpg,nv,5,45.0,female,foot
+ISIC_0027031,HAM_0006742,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027031.jpg,nv,5,30.0,male,back
+ISIC_0024813,HAM_0006742,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024813.jpg,nv,5,30.0,male,back
+ISIC_0027462,HAM_0006914,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027462.jpg,nv,5,75.0,male,abdomen
+ISIC_0025254,HAM_0006914,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025254.jpg,nv,5,75.0,male,abdomen
+ISIC_0025108,HAM_0007476,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025108.jpg,nv,5,40.0,female,back
+ISIC_0029296,HAM_0007476,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029296.jpg,nv,5,40.0,female,back
+ISIC_0031646,HAM_0003684,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031646.jpg,nv,5,75.0,male,face
+ISIC_0031385,HAM_0003684,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031385.jpg,nv,5,75.0,male,face
+ISIC_0029986,HAM_0006711,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029986.jpg,nv,5,70.0,male,trunk
+ISIC_0027010,HAM_0006711,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027010.jpg,nv,5,70.0,male,trunk
+ISIC_0031817,HAM_0004461,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031817.jpg,nv,5,20.0,female,lower extremity
+ISIC_0032421,HAM_0004461,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032421.jpg,nv,5,20.0,female,lower extremity
+ISIC_0024855,HAM_0003627,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024855.jpg,nv,5,30.0,female,back
+ISIC_0026497,HAM_0003627,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026497.jpg,nv,5,30.0,female,back
+ISIC_0031959,HAM_0001088,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031959.jpg,nv,5,45.0,female,upper extremity
+ISIC_0032078,HAM_0001088,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032078.jpg,nv,5,45.0,female,upper extremity
+ISIC_0032443,HAM_0005484,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032443.jpg,nv,5,35.0,male,abdomen
+ISIC_0025370,HAM_0004869,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025370.jpg,nv,5,15.0,female,lower extremity
+ISIC_0027768,HAM_0005227,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027768.jpg,nv,5,75.0,male,face
+ISIC_0027410,HAM_0005227,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027410.jpg,nv,5,75.0,male,face
+ISIC_0030194,HAM_0000589,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030194.jpg,nv,5,15.0,female,neck
+ISIC_0027103,HAM_0000589,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027103.jpg,nv,5,15.0,female,neck
+ISIC_0025863,HAM_0004156,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025863.jpg,nv,5,65.0,female,lower extremity
+ISIC_0024387,HAM_0004156,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024387.jpg,nv,5,65.0,female,lower extremity
+ISIC_0031720,HAM_0003222,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031720.jpg,nv,5,45.0,female,lower extremity
+ISIC_0026382,HAM_0003222,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026382.jpg,nv,5,45.0,female,lower extremity
+ISIC_0029720,HAM_0000230,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029720.jpg,nv,5,50.0,female,lower extremity
+ISIC_0032150,HAM_0000230,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032150.jpg,nv,5,50.0,female,lower extremity
+ISIC_0028015,HAM_0002575,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028015.jpg,nv,5,55.0,female,back
+ISIC_0026781,HAM_0002575,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026781.jpg,nv,5,55.0,female,back
+ISIC_0024340,HAM_0001160,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024340.jpg,nv,5,10.0,female,foot
+ISIC_0027361,HAM_0001160,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027361.jpg,nv,5,10.0,female,foot
+ISIC_0027709,HAM_0007312,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027709.jpg,nv,5,5.0,male,upper extremity
+ISIC_0028045,HAM_0003892,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028045.jpg,nv,5,25.0,female,lower extremity
+ISIC_0026608,HAM_0001497,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026608.jpg,nv,5,50.0,male,upper extremity
+ISIC_0030334,HAM_0001497,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030334.jpg,nv,5,50.0,male,upper extremity
+ISIC_0025905,HAM_0004138,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025905.jpg,nv,5,45.0,male,abdomen
+ISIC_0030184,HAM_0004138,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030184.jpg,nv,5,45.0,male,abdomen
+ISIC_0028098,HAM_0002541,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028098.jpg,nv,5,15.0,female,upper extremity
+ISIC_0024831,HAM_0007468,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024831.jpg,nv,5,50.0,female,upper extremity
+ISIC_0026869,HAM_0007468,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026869.jpg,nv,5,50.0,female,upper extremity
+ISIC_0028195,HAM_0006221,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028195.jpg,nv,5,35.0,female,upper extremity
+ISIC_0025300,HAM_0006221,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025300.jpg,nv,5,35.0,female,upper extremity
+ISIC_0025610,HAM_0003308,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025610.jpg,nv,5,35.0,male,face
+ISIC_0024615,HAM_0003308,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024615.jpg,nv,5,35.0,male,face
+ISIC_0028751,HAM_0005034,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028751.jpg,nv,5,35.0,female,back
+ISIC_0027024,HAM_0005034,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027024.jpg,nv,5,35.0,female,back
+ISIC_0030303,HAM_0005143,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030303.jpg,nv,5,40.0,male,chest
+ISIC_0031158,HAM_0006709,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031158.jpg,nv,5,40.0,male,back
+ISIC_0032181,HAM_0003369,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032181.jpg,nv,5,45.0,female,trunk
+ISIC_0033686,HAM_0002494,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033686.jpg,nv,5,65.0,female,abdomen
+ISIC_0033852,HAM_0004708,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033852.jpg,nv,5,45.0,male,trunk
+ISIC_0033775,HAM_0004708,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033775.jpg,nv,5,45.0,male,trunk
+ISIC_0033561,HAM_0004708,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033561.jpg,nv,5,45.0,male,trunk
+ISIC_0034290,HAM_0002009,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034290.jpg,nv,5,60.0,female,back
+ISIC_0033165,HAM_0002009,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033165.jpg,nv,5,60.0,female,back
+ISIC_0033430,HAM_0002009,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033430.jpg,nv,5,60.0,female,back
+ISIC_0027087,HAM_0005523,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027087.jpg,nv,5,25.0,male,lower extremity
+ISIC_0033767,HAM_0005300,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033767.jpg,nv,5,35.0,female,lower extremity
+ISIC_0033755,HAM_0005300,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033755.jpg,nv,5,35.0,female,lower extremity
+ISIC_0033625,HAM_0005300,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033625.jpg,nv,5,35.0,female,lower extremity
+ISIC_0034110,HAM_0000268,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034110.jpg,nv,5,10.0,female,trunk
+ISIC_0025160,HAM_0000268,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025160.jpg,nv,5,10.0,female,trunk
+ISIC_0033389,HAM_0000268,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033389.jpg,nv,5,10.0,female,trunk
+ISIC_0034234,HAM_0004706,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034234.jpg,nv,5,30.0,female,abdomen
+ISIC_0033308,HAM_0004706,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033308.jpg,nv,5,30.0,female,abdomen
+ISIC_0034274,HAM_0004706,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034274.jpg,nv,5,30.0,female,abdomen
+ISIC_0033989,HAM_0007444,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033989.jpg,nv,5,50.0,female,lower extremity
+ISIC_0032977,HAM_0007444,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032977.jpg,nv,5,50.0,female,lower extremity
+ISIC_0033664,HAM_0007444,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033664.jpg,nv,5,50.0,female,lower extremity
+ISIC_0025990,HAM_0000609,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025990.jpg,nv,5,75.0,female,upper extremity
+ISIC_0025778,HAM_0000609,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025778.jpg,nv,5,75.0,female,upper extremity
+ISIC_0029656,HAM_0000395,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029656.jpg,nv,5,40.0,male,upper extremity
+ISIC_0025421,HAM_0000395,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025421.jpg,nv,5,40.0,male,upper extremity
+ISIC_0030085,HAM_0000012,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030085.jpg,nv,5,85.0,male,back
+ISIC_0029348,HAM_0000012,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029348.jpg,nv,5,85.0,male,back
+ISIC_0031202,HAM_0007350,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031202.jpg,nv,5,45.0,male,back
+ISIC_0030892,HAM_0007350,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030892.jpg,nv,5,45.0,male,back
+ISIC_0032767,HAM_0006520,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032767.jpg,nv,5,65.0,male,back
+ISIC_0033503,HAM_0006520,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033503.jpg,nv,5,65.0,male,back
+ISIC_0033795,HAM_0006520,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033795.jpg,nv,5,65.0,male,back
+ISIC_0032679,HAM_0005942,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032679.jpg,nv,5,60.0,unknown,foot
+ISIC_0032529,HAM_0005942,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032529.jpg,nv,5,60.0,unknown,foot
+ISIC_0033119,HAM_0005942,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033119.jpg,nv,5,60.0,unknown,foot
+ISIC_0032902,HAM_0005248,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032902.jpg,nv,5,45.0,female,upper extremity
+ISIC_0032948,HAM_0005248,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032948.jpg,nv,5,45.0,female,upper extremity
+ISIC_0034264,HAM_0005248,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034264.jpg,nv,5,45.0,female,upper extremity
+ISIC_0033296,HAM_0005539,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033296.jpg,nv,5,30.0,female,lower extremity
+ISIC_0033838,HAM_0005539,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033838.jpg,nv,5,30.0,female,lower extremity
+ISIC_0033409,HAM_0005539,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033409.jpg,nv,5,30.0,female,lower extremity
+ISIC_0032585,HAM_0002721,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032585.jpg,nv,5,25.0,male,abdomen
+ISIC_0032899,HAM_0002721,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032899.jpg,nv,5,25.0,male,abdomen
+ISIC_0034157,HAM_0002721,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034157.jpg,nv,5,25.0,male,abdomen
+ISIC_0033984,HAM_0002878,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033984.jpg,nv,5,45.0,female,back
+ISIC_0032640,HAM_0002878,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032640.jpg,nv,5,45.0,female,back
+ISIC_0032520,HAM_0004548,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032520.jpg,nv,5,45.0,female,upper extremity
+ISIC_0032832,HAM_0004548,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032832.jpg,nv,5,45.0,female,upper extremity
+ISIC_0033917,HAM_0004548,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033917.jpg,nv,5,45.0,female,upper extremity
+ISIC_0033992,HAM_0006980,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033992.jpg,nv,5,25.0,female,upper extremity
+ISIC_0033715,HAM_0006980,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033715.jpg,nv,5,25.0,female,upper extremity
+ISIC_0033920,HAM_0006980,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033920.jpg,nv,5,25.0,female,upper extremity
+ISIC_0033825,HAM_0007552,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033825.jpg,nv,5,70.0,male,chest
+ISIC_0033857,HAM_0007552,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033857.jpg,nv,5,70.0,male,chest
+ISIC_0032731,HAM_0007552,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032731.jpg,nv,5,70.0,male,chest
+ISIC_0032989,HAM_0005135,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032989.jpg,nv,5,15.0,male,back
+ISIC_0033618,HAM_0005135,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033618.jpg,nv,5,15.0,male,back
+ISIC_0033016,HAM_0005135,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033016.jpg,nv,5,15.0,male,back
+ISIC_0033906,HAM_0005433,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033906.jpg,nv,5,55.0,female,trunk
+ISIC_0033298,HAM_0005433,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033298.jpg,nv,5,55.0,female,trunk
+ISIC_0034210,HAM_0005433,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034210.jpg,nv,5,55.0,female,trunk
+ISIC_0026810,HAM_0007306,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026810.jpg,nv,5,30.0,male,back
+ISIC_0033641,HAM_0003259,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033641.jpg,nv,5,40.0,male,lower extremity
+ISIC_0033527,HAM_0003259,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033527.jpg,nv,5,40.0,male,lower extremity
+ISIC_0032895,HAM_0003259,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032895.jpg,nv,5,40.0,male,lower extremity
+ISIC_0034300,HAM_0003512,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034300.jpg,nv,5,35.0,male,back
+ISIC_0033155,HAM_0003512,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033155.jpg,nv,5,35.0,male,back
+ISIC_0032609,HAM_0003512,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032609.jpg,nv,5,35.0,male,back
+ISIC_0033318,HAM_0001808,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033318.jpg,nv,5,35.0,female,back
+ISIC_0032615,HAM_0001808,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032615.jpg,nv,5,35.0,female,back
+ISIC_0033862,HAM_0001808,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033862.jpg,nv,5,35.0,female,back
+ISIC_0025587,HAM_0007510,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025587.jpg,nv,5,20.0,female,lower extremity
+ISIC_0033145,HAM_0001912,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033145.jpg,nv,5,40.0,female,lower extremity
+ISIC_0033799,HAM_0001912,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033799.jpg,nv,5,40.0,female,lower extremity
+ISIC_0034060,HAM_0001511,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034060.jpg,nv,5,30.0,female,back
+ISIC_0033002,HAM_0001511,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033002.jpg,nv,5,30.0,female,back
+ISIC_0033683,HAM_0001511,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033683.jpg,nv,5,30.0,female,back
+ISIC_0033121,HAM_0001824,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033121.jpg,nv,5,55.0,male,lower extremity
+ISIC_0034158,HAM_0001824,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034158.jpg,nv,5,55.0,male,lower extremity
+ISIC_0033213,HAM_0001824,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033213.jpg,nv,5,55.0,male,lower extremity
+ISIC_0032705,HAM_0007367,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032705.jpg,nv,5,5.0,male,trunk
+ISIC_0034198,HAM_0007367,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034198.jpg,nv,5,5.0,male,trunk
+ISIC_0033658,HAM_0007367,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033658.jpg,nv,5,5.0,male,trunk
+ISIC_0033046,HAM_0007367,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033046.jpg,nv,5,5.0,male,trunk
+ISIC_0032689,HAM_0007367,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032689.jpg,nv,5,5.0,male,trunk
+ISIC_0033150,HAM_0002367,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033150.jpg,nv,5,60.0,male,abdomen
+ISIC_0033698,HAM_0002367,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033698.jpg,nv,5,60.0,male,abdomen
+ISIC_0034240,HAM_0002367,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034240.jpg,nv,5,60.0,male,abdomen
+ISIC_0033665,HAM_0002582,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033665.jpg,nv,5,50.0,male,abdomen
+ISIC_0032813,HAM_0002582,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032813.jpg,nv,5,50.0,male,abdomen
+ISIC_0033128,HAM_0007348,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033128.jpg,nv,5,50.0,female,lower extremity
+ISIC_0033115,HAM_0007348,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033115.jpg,nv,5,50.0,female,lower extremity
+ISIC_0032625,HAM_0007348,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032625.jpg,nv,5,50.0,female,lower extremity
+ISIC_0033940,HAM_0002208,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033940.jpg,nv,5,20.0,female,lower extremity
+ISIC_0033818,HAM_0002208,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033818.jpg,nv,5,20.0,female,lower extremity
+ISIC_0034029,HAM_0002208,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034029.jpg,nv,5,20.0,female,lower extremity
+ISIC_0026429,HAM_0006118,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026429.jpg,nv,5,65.0,male,back
+ISIC_0034237,HAM_0002170,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034237.jpg,nv,5,40.0,male,lower extremity
+ISIC_0034032,HAM_0002170,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034032.jpg,nv,5,40.0,male,lower extremity
+ISIC_0033075,HAM_0002170,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033075.jpg,nv,5,40.0,male,lower extremity
+ISIC_0033451,HAM_0003424,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033451.jpg,nv,5,45.0,male,back
+ISIC_0033552,HAM_0003424,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033552.jpg,nv,5,45.0,male,back
+ISIC_0034310,HAM_0003424,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034310.jpg,nv,5,45.0,male,back
+ISIC_0034244,HAM_0006121,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034244.jpg,nv,5,20.0,female,chest
+ISIC_0032855,HAM_0006121,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032855.jpg,nv,5,20.0,female,chest
+ISIC_0032792,HAM_0006121,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032792.jpg,nv,5,20.0,female,chest
+ISIC_0033288,HAM_0000578,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033288.jpg,nv,5,30.0,female,back
+ISIC_0033087,HAM_0000578,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033087.jpg,nv,5,30.0,female,back
+ISIC_0031290,HAM_0001872,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031290.jpg,nv,5,60.0,female,lower extremity
+ISIC_0032865,HAM_0007519,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032865.jpg,nv,5,35.0,female,upper extremity
+ISIC_0033726,HAM_0007519,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033726.jpg,nv,5,35.0,female,upper extremity
+ISIC_0033880,HAM_0004149,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033880.jpg,nv,5,45.0,female,foot
+ISIC_0033994,HAM_0004149,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033994.jpg,nv,5,45.0,female,foot
+ISIC_0032755,HAM_0004149,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032755.jpg,nv,5,45.0,female,foot
+ISIC_0033724,HAM_0005052,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033724.jpg,nv,5,35.0,male,lower extremity
+ISIC_0033786,HAM_0005052,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033786.jpg,nv,5,35.0,male,lower extremity
+ISIC_0033564,HAM_0003969,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033564.jpg,nv,5,15.0,female,chest
+ISIC_0032627,HAM_0003969,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032627.jpg,nv,5,15.0,female,chest
+ISIC_0033532,HAM_0005209,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033532.jpg,nv,5,45.0,female,back
+ISIC_0032713,HAM_0005209,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032713.jpg,nv,5,45.0,female,back
+ISIC_0033021,HAM_0002325,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033021.jpg,nv,5,45.0,male,abdomen
+ISIC_0033835,HAM_0002325,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033835.jpg,nv,5,45.0,male,abdomen
+ISIC_0033329,HAM_0004586,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033329.jpg,nv,5,55.0,male,unknown
+ISIC_0034181,HAM_0004587,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034181.jpg,nv,5,55.0,male,unknown
+ISIC_0027397,HAM_0003699,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027397.jpg,nv,5,60.0,male,back
+ISIC_0034217,HAM_0003310,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034217.jpg,nv,5,60.0,male,abdomen
+ISIC_0032952,HAM_0003310,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032952.jpg,nv,5,60.0,male,abdomen
+ISIC_0033993,HAM_0001948,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033993.jpg,nv,5,35.0,male,foot
+ISIC_0032926,HAM_0001948,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032926.jpg,nv,5,35.0,male,foot
+ISIC_0033049,HAM_0001948,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033049.jpg,nv,5,35.0,male,foot
+ISIC_0025210,HAM_0006478,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025210.jpg,nv,5,45.0,male,back
+ISIC_0026372,HAM_0006478,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026372.jpg,nv,5,45.0,male,back
+ISIC_0025972,HAM_0007164,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025972.jpg,nv,5,75.0,male,trunk
+ISIC_0027582,HAM_0001269,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027582.jpg,nv,5,40.0,female,trunk
+ISIC_0024608,HAM_0000231,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024608.jpg,nv,5,55.0,male,lower extremity
+ISIC_0025267,HAM_0000626,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025267.jpg,nv,5,35.0,female,foot
+ISIC_0029581,HAM_0000626,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029581.jpg,nv,5,35.0,female,foot
+ISIC_0030771,HAM_0001450,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030771.jpg,nv,5,45.0,male,lower extremity
+ISIC_0025618,HAM_0001612,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025618.jpg,nv,5,30.0,female,foot
+ISIC_0031923,HAM_0007195,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031923.jpg,nv,5,40.0,female,lower extremity
+ISIC_0030841,HAM_0000231,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030841.jpg,nv,5,55.0,male,lower extremity
+ISIC_0031654,HAM_0005428,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031654.jpg,nv,5,15.0,female,trunk
+ISIC_0025226,HAM_0004919,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025226.jpg,nv,5,40.0,male,upper extremity
+ISIC_0027285,HAM_0005902,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027285.jpg,nv,5,40.0,female,foot
+ISIC_0031521,HAM_0001637,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031521.jpg,nv,5,35.0,male,chest
+ISIC_0030773,HAM_0005840,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030773.jpg,nv,5,45.0,female,chest
+ISIC_0028692,HAM_0005840,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028692.jpg,nv,5,45.0,female,chest
+ISIC_0032260,HAM_0005840,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032260.jpg,nv,5,45.0,female,chest
+ISIC_0024936,HAM_0006363,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024936.jpg,nv,5,25.0,male,abdomen
+ISIC_0029027,HAM_0006364,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029027.jpg,nv,5,30.0,female,back
+ISIC_0032291,HAM_0000032,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032291.jpg,nv,5,60.0,male,abdomen
+ISIC_0030615,HAM_0001236,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030615.jpg,nv,5,60.0,male,back
+ISIC_0027925,HAM_0002031,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027925.jpg,nv,5,30.0,male,back
+ISIC_0031917,HAM_0002031,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031917.jpg,nv,5,30.0,male,back
+ISIC_0024975,HAM_0003276,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024975.jpg,nv,5,35.0,female,trunk
+ISIC_0025782,HAM_0003276,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025782.jpg,nv,5,35.0,female,trunk
+ISIC_0029188,HAM_0001872,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029188.jpg,nv,5,60.0,female,lower extremity
+ISIC_0027800,HAM_0001872,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027800.jpg,nv,5,60.0,female,lower extremity
+ISIC_0029450,HAM_0004239,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029450.jpg,nv,5,75.0,female,lower extremity
+ISIC_0027887,HAM_0004239,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027887.jpg,nv,5,75.0,female,lower extremity
+ISIC_0024928,HAM_0004239,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024928.jpg,nv,5,75.0,female,lower extremity
+ISIC_0027208,HAM_0001715,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027208.jpg,nv,5,30.0,female,lower extremity
+ISIC_0032368,HAM_0001715,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032368.jpg,nv,5,30.0,female,lower extremity
+ISIC_0029504,HAM_0001715,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029504.jpg,nv,5,30.0,female,lower extremity
+ISIC_0030135,HAM_0001297,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030135.jpg,nv,5,60.0,male,back
+ISIC_0030941,HAM_0001297,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030941.jpg,nv,5,60.0,male,back
+ISIC_0024394,HAM_0002547,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024394.jpg,nv,5,20.0,female,back
+ISIC_0029516,HAM_0002547,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029516.jpg,nv,5,20.0,female,back
+ISIC_0030066,HAM_0007089,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030066.jpg,nv,5,35.0,male,chest
+ISIC_0028944,HAM_0007340,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028944.jpg,nv,5,40.0,female,trunk
+ISIC_0031631,HAM_0003742,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031631.jpg,nv,5,20.0,female,back
+ISIC_0027150,HAM_0003742,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027150.jpg,nv,5,20.0,female,back
+ISIC_0030588,HAM_0002979,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030588.jpg,nv,5,35.0,female,back
+ISIC_0025511,HAM_0002979,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025511.jpg,nv,5,35.0,female,back
+ISIC_0029640,HAM_0005284,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029640.jpg,nv,5,20.0,male,back
+ISIC_0029724,HAM_0005284,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029724.jpg,nv,5,20.0,male,back
+ISIC_0027707,HAM_0005284,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027707.jpg,nv,5,20.0,male,back
+ISIC_0031541,HAM_0004007,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031541.jpg,nv,5,35.0,female,lower extremity
+ISIC_0027596,HAM_0004007,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027596.jpg,nv,5,35.0,female,lower extremity
+ISIC_0028960,HAM_0004007,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028960.jpg,nv,5,35.0,female,lower extremity
+ISIC_0027020,HAM_0000188,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027020.jpg,nv,5,40.0,male,abdomen
+ISIC_0028390,HAM_0000188,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028390.jpg,nv,5,40.0,male,abdomen
+ISIC_0029199,HAM_0000188,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029199.jpg,nv,5,40.0,male,abdomen
+ISIC_0025386,HAM_0003686,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025386.jpg,nv,5,25.0,male,upper extremity
+ISIC_0028510,HAM_0002835,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028510.jpg,nv,5,30.0,female,foot
+ISIC_0024870,HAM_0003686,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024870.jpg,nv,5,25.0,male,upper extremity
+ISIC_0028999,HAM_0006296,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028999.jpg,nv,5,70.0,male,trunk
+ISIC_0028723,HAM_0007160,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028723.jpg,nv,5,30.0,female,trunk
+ISIC_0025039,HAM_0005457,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025039.jpg,nv,5,75.0,male,back
+ISIC_0030397,HAM_0005614,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030397.jpg,nv,5,35.0,female,trunk
+ISIC_0027897,HAM_0003164,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027897.jpg,nv,5,30.0,female,trunk
+ISIC_0029339,HAM_0000418,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029339.jpg,nv,5,55.0,male,back
+ISIC_0025149,HAM_0000904,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025149.jpg,nv,5,30.0,male,back
+ISIC_0025938,HAM_0000904,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025938.jpg,nv,5,30.0,male,back
+ISIC_0031727,HAM_0005855,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031727.jpg,nv,5,60.0,male,lower extremity
+ISIC_0031483,HAM_0002298,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031483.jpg,nv,5,25.0,male,lower extremity
+ISIC_0031603,HAM_0002128,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031603.jpg,nv,5,35.0,female,scalp
+ISIC_0029867,HAM_0002128,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029867.jpg,nv,5,35.0,female,scalp
+ISIC_0027224,HAM_0002668,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027224.jpg,nv,5,30.0,male,back
+ISIC_0026784,HAM_0002668,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026784.jpg,nv,5,30.0,male,back
+ISIC_0030819,HAM_0006302,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030819.jpg,nv,5,50.0,female,ear
+ISIC_0031285,HAM_0006025,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031285.jpg,nv,5,70.0,female,foot
+ISIC_0029994,HAM_0007080,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029994.jpg,nv,5,50.0,male,back
+ISIC_0024937,HAM_0006318,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024937.jpg,nv,5,45.0,female,back
+ISIC_0031353,HAM_0000168,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031353.jpg,nv,5,55.0,male,neck
+ISIC_0030525,HAM_0007004,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030525.jpg,nv,5,70.0,female,hand
+ISIC_0031126,HAM_0003434,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031126.jpg,nv,5,30.0,female,neck
+ISIC_0026592,HAM_0001406,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026592.jpg,nv,5,25.0,female,chest
+ISIC_0030914,HAM_0001406,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030914.jpg,nv,5,25.0,female,chest
+ISIC_0029197,HAM_0001911,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029197.jpg,nv,5,55.0,male,back
+ISIC_0026034,HAM_0002103,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026034.jpg,nv,5,60.0,male,lower extremity
+ISIC_0032126,HAM_0000045,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032126.jpg,nv,5,50.0,male,back
+ISIC_0029298,HAM_0001508,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029298.jpg,nv,5,65.0,female,lower extremity
+ISIC_0027569,HAM_0005009,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027569.jpg,nv,5,20.0,male,back
+ISIC_0031117,HAM_0005176,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031117.jpg,nv,5,70.0,male,back
+ISIC_0029109,HAM_0003820,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029109.jpg,nv,5,20.0,female,back
+ISIC_0028297,HAM_0001630,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028297.jpg,nv,5,70.0,female,back
+ISIC_0029203,HAM_0005510,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029203.jpg,nv,5,30.0,female,lower extremity
+ISIC_0032444,HAM_0000949,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032444.jpg,nv,5,65.0,male,back
+ISIC_0024836,HAM_0002291,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024836.jpg,nv,5,45.0,male,back
+ISIC_0031451,HAM_0006401,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031451.jpg,nv,5,45.0,female,foot
+ISIC_0029286,HAM_0005450,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029286.jpg,nv,5,40.0,female,lower extremity
+ISIC_0028631,HAM_0000338,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028631.jpg,nv,5,30.0,male,back
+ISIC_0026053,HAM_0001319,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026053.jpg,nv,5,70.0,male,back
+ISIC_0028599,HAM_0001319,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028599.jpg,nv,5,70.0,male,back
+ISIC_0027917,HAM_0003117,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027917.jpg,nv,5,35.0,male,upper extremity
+ISIC_0030079,HAM_0003241,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030079.jpg,nv,5,40.0,male,back
+ISIC_0024908,HAM_0003241,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024908.jpg,nv,5,40.0,male,back
+ISIC_0031596,HAM_0002794,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031596.jpg,nv,5,55.0,female,back
+ISIC_0027382,HAM_0007510,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027382.jpg,nv,5,20.0,female,lower extremity
+ISIC_0028032,HAM_0003058,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028032.jpg,nv,5,70.0,male,back
+ISIC_0028130,HAM_0007263,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028130.jpg,nv,5,50.0,female,lower extremity
+ISIC_0028400,HAM_0006118,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028400.jpg,nv,5,65.0,male,back
+ISIC_0032028,HAM_0002518,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032028.jpg,nv,5,60.0,male,abdomen
+ISIC_0029054,HAM_0005822,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029054.jpg,nv,5,45.0,male,upper extremity
+ISIC_0032327,HAM_0004806,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032327.jpg,nv,5,80.0,male,back
+ISIC_0024363,HAM_0004534,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024363.jpg,nv,5,40.0,male,back
+ISIC_0031681,HAM_0006069,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031681.jpg,nv,5,45.0,female,abdomen
+ISIC_0025579,HAM_0005894,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025579.jpg,nv,5,45.0,female,back
+ISIC_0029905,HAM_0006420,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029905.jpg,nv,5,50.0,female,upper extremity
+ISIC_0031031,HAM_0004806,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031031.jpg,nv,5,80.0,male,back
+ISIC_0031113,HAM_0000707,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031113.jpg,nv,5,70.0,female,abdomen
+ISIC_0028166,HAM_0005510,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028166.jpg,nv,5,30.0,female,lower extremity
+ISIC_0026406,HAM_0005510,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026406.jpg,nv,5,30.0,female,lower extremity
+ISIC_0026805,HAM_0006323,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026805.jpg,nv,5,75.0,female,lower extremity
+ISIC_0024680,HAM_0006323,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024680.jpg,nv,5,75.0,female,lower extremity
+ISIC_0029465,HAM_0006323,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029465.jpg,nv,5,75.0,female,lower extremity
+ISIC_0031594,HAM_0006835,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031594.jpg,nv,5,75.0,male,chest
+ISIC_0025967,HAM_0004518,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025967.jpg,nv,5,35.0,female,upper extremity
+ISIC_0031960,HAM_0004518,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031960.jpg,nv,5,35.0,female,upper extremity
+ISIC_0024578,HAM_0004518,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024578.jpg,nv,5,35.0,female,upper extremity
+ISIC_0031802,HAM_0003836,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031802.jpg,nv,5,55.0,male,unknown
+ISIC_0030625,HAM_0007342,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030625.jpg,nv,5,35.0,male,back
+ISIC_0029026,HAM_0002905,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029026.jpg,nv,5,40.0,male,neck
+ISIC_0029479,HAM_0005175,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029479.jpg,nv,5,60.0,female,back
+ISIC_0032278,HAM_0005175,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032278.jpg,nv,5,60.0,female,back
+ISIC_0027255,HAM_0007284,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027255.jpg,nv,5,60.0,female,back
+ISIC_0026581,HAM_0000889,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026581.jpg,nv,5,30.0,female,lower extremity
+ISIC_0025936,HAM_0000889,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025936.jpg,nv,5,30.0,female,lower extremity
+ISIC_0026401,HAM_0000889,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026401.jpg,nv,5,30.0,female,lower extremity
+ISIC_0030370,HAM_0000889,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030370.jpg,nv,5,30.0,female,lower extremity
+ISIC_0026577,HAM_0006835,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026577.jpg,nv,5,75.0,male,chest
+ISIC_0031121,HAM_0006205,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031121.jpg,nv,5,55.0,male,chest
+ISIC_0032034,HAM_0006205,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032034.jpg,nv,5,55.0,male,chest
+ISIC_0028602,HAM_0000778,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028602.jpg,nv,5,30.0,female,back
+ISIC_0030833,HAM_0000976,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030833.jpg,nv,5,40.0,male,chest
+ISIC_0031982,HAM_0002345,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031982.jpg,nv,5,35.0,male,upper extremity
+ISIC_0027840,HAM_0002271,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027840.jpg,nv,5,65.0,female,back
+ISIC_0030922,HAM_0005197,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030922.jpg,nv,5,75.0,male,trunk
+ISIC_0028128,HAM_0005102,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028128.jpg,nv,5,55.0,male,chest
+ISIC_0031074,HAM_0006420,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031074.jpg,nv,5,50.0,female,upper extremity
+ISIC_0024561,HAM_0000707,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024561.jpg,nv,5,70.0,female,abdomen
+ISIC_0026048,HAM_0002271,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026048.jpg,nv,5,65.0,female,back
+ISIC_0031930,HAM_0002271,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031930.jpg,nv,5,65.0,female,back
+ISIC_0029671,HAM_0003754,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029671.jpg,nv,5,60.0,male,foot
+ISIC_0030061,HAM_0000836,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030061.jpg,nv,5,45.0,female,back
+ISIC_0030960,HAM_0000836,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030960.jpg,nv,5,45.0,female,back
+ISIC_0030311,HAM_0000836,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030311.jpg,nv,5,45.0,female,back
+ISIC_0025505,HAM_0000836,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025505.jpg,nv,5,45.0,female,back
+ISIC_0030456,HAM_0000194,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030456.jpg,nv,5,50.0,female,lower extremity
+ISIC_0030942,HAM_0000194,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030942.jpg,nv,5,50.0,female,lower extremity
+ISIC_0031880,HAM_0000976,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031880.jpg,nv,5,40.0,male,chest
+ISIC_0029145,HAM_0000500,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029145.jpg,nv,5,45.0,male,lower extremity
+ISIC_0029441,HAM_0000500,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029441.jpg,nv,5,45.0,male,lower extremity
+ISIC_0031039,HAM_0000778,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031039.jpg,nv,5,30.0,female,back
+ISIC_0026665,HAM_0000778,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026665.jpg,nv,5,30.0,female,back
+ISIC_0028608,HAM_0003434,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028608.jpg,nv,5,30.0,female,neck
+ISIC_0028649,HAM_0003754,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028649.jpg,nv,5,60.0,male,foot
+ISIC_0026166,HAM_0000562,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026166.jpg,nv,5,55.0,male,upper extremity
+ISIC_0028504,HAM_0006910,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028504.jpg,nv,5,40.0,female,lower extremity
+ISIC_0029862,HAM_0006910,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029862.jpg,nv,5,40.0,female,lower extremity
+ISIC_0027959,HAM_0007083,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027959.jpg,nv,5,85.0,male,lower extremity
+ISIC_0030176,HAM_0005450,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030176.jpg,nv,5,40.0,female,lower extremity
+ISIC_0026157,HAM_0000787,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026157.jpg,nv,5,35.0,male,back
+ISIC_0028947,HAM_0002486,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028947.jpg,nv,5,35.0,male,abdomen
+ISIC_0029252,HAM_0004095,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029252.jpg,nv,5,65.0,male,back
+ISIC_0026017,HAM_0004095,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026017.jpg,nv,5,65.0,male,back
+ISIC_0024716,HAM_0001058,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024716.jpg,nv,5,75.0,female,upper extremity
+ISIC_0026580,HAM_0005008,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026580.jpg,nv,5,60.0,male,lower extremity
+ISIC_0030919,HAM_0005008,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030919.jpg,nv,5,60.0,male,lower extremity
+ISIC_0030210,HAM_0004534,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030210.jpg,nv,5,40.0,male,back
+ISIC_0030263,HAM_0003672,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030263.jpg,nv,5,55.0,male,back
+ISIC_0029208,HAM_0000604,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029208.jpg,nv,5,35.0,male,ear
+ISIC_0028009,HAM_0005479,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028009.jpg,nv,5,10.0,female,hand
+ISIC_0028891,HAM_0006600,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028891.jpg,nv,5,25.0,female,lower extremity
+ISIC_0032018,HAM_0006600,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032018.jpg,nv,5,25.0,female,lower extremity
+ISIC_0024902,HAM_0000505,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024902.jpg,nv,5,25.0,male,face
+ISIC_0027415,HAM_0000505,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027415.jpg,nv,5,25.0,male,face
+ISIC_0024519,HAM_0007543,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024519.jpg,nv,5,55.0,female,lower extremity
+ISIC_0026676,HAM_0007543,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026676.jpg,nv,5,55.0,female,lower extremity
+ISIC_0029498,HAM_0001356,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029498.jpg,nv,5,60.0,female,chest
+ISIC_0026333,HAM_0001356,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026333.jpg,nv,5,60.0,female,chest
+ISIC_0028477,HAM_0005531,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028477.jpg,nv,5,45.0,male,lower extremity
+ISIC_0024577,HAM_0005531,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024577.jpg,nv,5,45.0,male,lower extremity
+ISIC_0029920,HAM_0004475,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029920.jpg,nv,5,85.0,female,back
+ISIC_0031188,HAM_0004475,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031188.jpg,nv,5,85.0,female,back
+ISIC_0026742,HAM_0005193,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026742.jpg,nv,5,50.0,female,ear
+ISIC_0028665,HAM_0005193,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028665.jpg,nv,5,50.0,female,ear
+ISIC_0025860,HAM_0002726,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025860.jpg,nv,5,5.0,male,foot
+ISIC_0025473,HAM_0002726,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025473.jpg,nv,5,5.0,male,foot
+ISIC_0029786,HAM_0007058,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029786.jpg,nv,5,50.0,male,back
+ISIC_0027642,HAM_0007058,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027642.jpg,nv,5,50.0,male,back
+ISIC_0026749,HAM_0004777,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026749.jpg,nv,5,25.0,female,foot
+ISIC_0029895,HAM_0004777,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029895.jpg,nv,5,25.0,female,foot
+ISIC_0030479,HAM_0007566,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030479.jpg,nv,5,50.0,male,back
+ISIC_0028834,HAM_0007566,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028834.jpg,nv,5,50.0,male,back
+ISIC_0030086,HAM_0000229,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030086.jpg,nv,5,35.0,female,face
+ISIC_0034265,HAM_0005122,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034265.jpg,nv,5,70.0,male,trunk
+ISIC_0033140,HAM_0003360,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033140.jpg,nv,5,45.0,female,unknown
+ISIC_0033313,HAM_0003362,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033313.jpg,nv,5,45.0,female,unknown
+ISIC_0033105,HAM_0003356,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033105.jpg,nv,5,45.0,female,unknown
+ISIC_0032572,HAM_0003356,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032572.jpg,nv,5,45.0,female,unknown
+ISIC_0033132,HAM_0004387,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033132.jpg,nv,5,55.0,female,trunk
+ISIC_0033821,HAM_0004387,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033821.jpg,nv,5,55.0,female,trunk
+ISIC_0034018,HAM_0002569,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034018.jpg,nv,5,30.0,male,back
+ISIC_0032575,HAM_0002074,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032575.jpg,nv,5,40.0,female,face
+ISIC_0032793,HAM_0002074,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032793.jpg,nv,5,40.0,female,face
+ISIC_0033896,HAM_0004349,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033896.jpg,nv,5,40.0,female,unknown
+ISIC_0034193,HAM_0004351,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034193.jpg,nv,5,40.0,female,unknown
+ISIC_0033173,HAM_0003813,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033173.jpg,nv,5,40.0,male,unknown
+ISIC_0033290,HAM_0006233,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033290.jpg,nv,5,60.0,male,unknown
+ISIC_0034072,HAM_0006237,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034072.jpg,nv,5,60.0,male,unknown
+ISIC_0033741,HAM_0006236,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033741.jpg,nv,5,60.0,male,unknown
+ISIC_0033043,HAM_0006232,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033043.jpg,nv,5,60.0,male,unknown
+ISIC_0032632,HAM_0006230,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032632.jpg,nv,5,60.0,male,unknown
+ISIC_0034248,HAM_0004214,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034248.jpg,nv,5,40.0,female,unknown
+ISIC_0033892,HAM_0004208,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033892.jpg,nv,5,40.0,female,unknown
+ISIC_0032571,HAM_0004181,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032571.jpg,nv,5,40.0,female,unknown
+ISIC_0033101,HAM_0004194,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033101.jpg,nv,5,40.0,female,unknown
+ISIC_0032606,HAM_0004183,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032606.jpg,nv,5,40.0,female,unknown
+ISIC_0034081,HAM_0004210,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034081.jpg,nv,5,40.0,female,unknown
+ISIC_0033481,HAM_0004198,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033481.jpg,nv,5,40.0,female,unknown
+ISIC_0034312,HAM_0004216,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034312.jpg,nv,5,40.0,female,unknown
+ISIC_0033733,HAM_0002037,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033733.jpg,nv,5,50.0,unknown,unknown
+ISIC_0032789,HAM_0004430,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032789.jpg,nv,5,50.0,unknown,unknown
+ISIC_0033187,HAM_0003034,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033187.jpg,nv,5,50.0,unknown,unknown
+ISIC_0033515,HAM_0002402,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033515.jpg,nv,5,50.0,unknown,unknown
+ISIC_0034195,HAM_0003300,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034195.jpg,nv,5,50.0,unknown,unknown
+ISIC_0034040,HAM_0003808,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0034040.jpg,bkl,2,40.0,male,unknown
+ISIC_0029143,HAM_0001410,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029143.jpg,nv,5,15.0,female,chest
+ISIC_0028585,HAM_0002554,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028585.jpg,nv,5,30.0,male,back
+ISIC_0026326,HAM_0007609,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026326.jpg,nv,5,30.0,male,face
+ISIC_0032102,HAM_0002554,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032102.jpg,nv,5,30.0,male,back
+ISIC_0024830,HAM_0001410,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024830.jpg,nv,5,15.0,female,chest
+ISIC_0029659,HAM_0000673,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029659.jpg,akiec,0,70.0,female,face
+ISIC_0029041,HAM_0006898,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0029041.jpg,akiec,0,80.0,male,scalp
+ISIC_0031040,HAM_0006898,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031040.jpg,akiec,0,80.0,male,scalp
+ISIC_0032173,HAM_0001694,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032173.jpg,akiec,0,80.0,female,upper extremity
+ISIC_0027795,HAM_0001526,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027795.jpg,akiec,0,70.0,male,ear
+ISIC_0032329,HAM_0005027,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032329.jpg,akiec,0,85.0,female,back
+ISIC_0031198,HAM_0003422,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031198.jpg,akiec,0,55.0,female,neck
+ISIC_0030242,HAM_0006898,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030242.jpg,akiec,0,80.0,male,scalp
+ISIC_0027084,HAM_0006893,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027084.jpg,akiec,0,65.0,female,lower extremity
+ISIC_0028381,HAM_0004522,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028381.jpg,akiec,0,55.0,female,neck
+ISIC_0026625,HAM_0005354,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026625.jpg,akiec,0,60.0,male,face
+ISIC_0031852,HAM_0004441,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031852.jpg,akiec,0,85.0,female,upper extremity
+ISIC_0026992,HAM_0003146,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026992.jpg,akiec,0,85.0,male,upper extremity
+ISIC_0029563,HAM_0003146,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029563.jpg,akiec,0,85.0,male,upper extremity
+ISIC_0030491,HAM_0002441,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030491.jpg,akiec,0,80.0,male,scalp
+ISIC_0029860,HAM_0001967,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029860.jpg,akiec,0,85.0,male,chest
+ISIC_0028314,HAM_0006434,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028314.jpg,akiec,0,60.0,male,lower extremity
+ISIC_0026138,HAM_0005027,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026138.jpg,akiec,0,85.0,female,back
+ISIC_0030953,HAM_0005924,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030953.jpg,akiec,0,80.0,female,upper extremity
+ISIC_0025196,HAM_0005924,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025196.jpg,akiec,0,80.0,female,upper extremity
+ISIC_0025182,HAM_0006213,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025182.jpg,akiec,0,60.0,female,hand
+ISIC_0026212,HAM_0003262,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026212.jpg,akiec,0,45.0,male,face
+ISIC_0032371,HAM_0006483,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032371.jpg,akiec,0,75.0,male,upper extremity
+ISIC_0031381,HAM_0002441,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031381.jpg,akiec,0,80.0,male,scalp
+ISIC_0028558,HAM_0002646,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028558.jpg,akiec,0,75.0,male,face
+ISIC_0029573,HAM_0006879,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029573.jpg,akiec,0,70.0,male,lower extremity
+ISIC_0030280,HAM_0003633,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030280.jpg,akiec,0,70.0,male,upper extremity
+ISIC_0031672,HAM_0004439,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031672.jpg,akiec,0,55.0,female,face
+ISIC_0030986,HAM_0004439,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030986.jpg,akiec,0,55.0,female,face
+ISIC_0031431,HAM_0004439,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031431.jpg,akiec,0,55.0,female,face
+ISIC_0029781,HAM_0002646,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029781.jpg,akiec,0,75.0,male,face
+ISIC_0026981,HAM_0000909,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026981.jpg,akiec,0,55.0,male,lower extremity
+ISIC_0031286,HAM_0000909,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031286.jpg,akiec,0,55.0,male,lower extremity
+ISIC_0026905,HAM_0006180,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026905.jpg,akiec,0,70.0,male,upper extremity
+ISIC_0031228,HAM_0006524,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031228.jpg,akiec,0,65.0,male,ear
+ISIC_0024763,HAM_0006524,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024763.jpg,akiec,0,65.0,male,ear
+ISIC_0028076,HAM_0006434,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028076.jpg,akiec,0,60.0,male,lower extremity
+ISIC_0030142,HAM_0006434,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0030142.jpg,akiec,0,60.0,male,lower extremity
+ISIC_0025471,HAM_0001967,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025471.jpg,akiec,0,85.0,male,chest
+ISIC_0032404,HAM_0007038,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0032404.jpg,akiec,0,70.0,male,face
+ISIC_0025957,HAM_0007047,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025957.jpg,akiec,0,60.0,female,lower extremity
+ISIC_0025605,HAM_0007047,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025605.jpg,akiec,0,60.0,female,lower extremity
+ISIC_0024800,HAM_0007088,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024800.jpg,akiec,0,50.0,male,back
+ISIC_0026848,HAM_0007308,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0026848.jpg,akiec,0,55.0,male,face
+ISIC_0027294,HAM_0001520,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027294.jpg,akiec,0,75.0,female,lower extremity
+ISIC_0025780,HAM_0006587,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0025780.jpg,akiec,0,70.0,male,face
+ISIC_0029827,HAM_0002699,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0029827.jpg,akiec,0,60.0,male,back
+ISIC_0031506,HAM_0006902,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0031506.jpg,akiec,0,70.0,male,hand
+ISIC_0024511,HAM_0001505,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0024511.jpg,akiec,0,55.0,female,face
+ISIC_0027615,HAM_0006180,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0027615.jpg,akiec,0,70.0,male,upper extremity
+ISIC_0028990,HAM_0006180,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_1/ISIC_0028990.jpg,akiec,0,70.0,male,upper extremity
+ISIC_0033705,HAM_0001576,/mnt/d/SkinDS/SkinDataSet/HAM10000_images_part_2/ISIC_0033705.jpg,akiec,0,60.0,male,face

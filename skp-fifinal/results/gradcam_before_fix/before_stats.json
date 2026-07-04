@@ -1,0 +1,202 @@
+[
+    {
+        "sample_name": "sample_01",
+        "img_name": "ISIC_0025767.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.9558155536651611,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.0723876953125,
+        "heatmap_std": 0.200439453125
+    },
+    {
+        "sample_name": "sample_02",
+        "img_name": "ISIC_0032417.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.9948392510414124,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.23876953125,
+        "heatmap_std": 0.3125
+    },
+    {
+        "sample_name": "sample_03",
+        "img_name": "ISIC_0025915.jpg",
+        "predicted_class": "Nevus",
+        "confidence": 0.7499790787696838,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.1451416015625,
+        "heatmap_std": 0.2177734375
+    },
+    {
+        "sample_name": "sample_04",
+        "img_name": "ISIC_0031029.jpg",
+        "predicted_class": "Nevus",
+        "confidence": 0.8657304048538208,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.5048828125,
+        "heatmap_std": 0.258056640625
+    },
+    {
+        "sample_name": "sample_05",
+        "img_name": "ISIC_0030661.jpg",
+        "predicted_class": "Nevus",
+        "confidence": 0.42313623428344727,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.031219482421875,
+        "heatmap_std": 0.1478271484375
+    },
+    {
+        "sample_name": "sample_06",
+        "img_name": "ISIC_0027053.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.3966292142868042,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.1591796875,
+        "heatmap_std": 0.227294921875
+    },
+    {
+        "sample_name": "sample_07",
+        "img_name": "ISIC_0028560.jpg",
+        "predicted_class": "Nevus",
+        "confidence": 0.4784732758998871,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.271728515625,
+        "heatmap_std": 0.302490234375
+    },
+    {
+        "sample_name": "sample_08",
+        "img_name": "ISIC_0031650.jpg",
+        "predicted_class": "Melanoma",
+        "confidence": 0.45761653780937195,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.1324462890625,
+        "heatmap_std": 0.2008056640625
+    },
+    {
+        "sample_name": "sample_09",
+        "img_name": "ISIC_0029301.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.8304851055145264,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.049896240234375,
+        "heatmap_std": 0.1744384765625
+    },
+    {
+        "sample_name": "sample_10",
+        "img_name": "ISIC_0026637.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.5487759709358215,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.06005859375,
+        "heatmap_std": 0.190673828125
+    },
+    {
+        "sample_name": "sample_11",
+        "img_name": "ISIC_0025286.jpg",
+        "predicted_class": "Nevus",
+        "confidence": 0.9924561977386475,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.50439453125,
+        "heatmap_std": 0.2763671875
+    },
+    {
+        "sample_name": "sample_12",
+        "img_name": "ISIC_0030768.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.9418213963508606,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.080810546875,
+        "heatmap_std": 0.2264404296875
+    },
+    {
+        "sample_name": "sample_13",
+        "img_name": "ISIC_0029837.jpg",
+        "predicted_class": "Nevus",
+        "confidence": 0.7556505799293518,
+        "heatmap_min": 0.1558837890625,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.5146484375,
+        "heatmap_std": 0.228515625
+    },
+    {
+        "sample_name": "sample_14",
+        "img_name": "ISIC_0031624.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.9858932495117188,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.11199951171875,
+        "heatmap_std": 0.2484130859375
+    },
+    {
+        "sample_name": "sample_15",
+        "img_name": "ISIC_0025510.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.8906621336936951,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.058807373046875,
+        "heatmap_std": 0.189453125
+    },
+    {
+        "sample_name": "sample_16",
+        "img_name": "ISIC_0027023.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.5590493083000183,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.0474853515625,
+        "heatmap_std": 0.1868896484375
+    },
+    {
+        "sample_name": "sample_17",
+        "img_name": "ISIC_0025388.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.9762524366378784,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.0838623046875,
+        "heatmap_std": 0.2191162109375
+    },
+    {
+        "sample_name": "sample_18",
+        "img_name": "ISIC_0028080.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.6942838430404663,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.046142578125,
+        "heatmap_std": 0.165771484375
+    },
+    {
+        "sample_name": "sample_19",
+        "img_name": "ISIC_0027957.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.47707027196884155,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.038726806640625,
+        "heatmap_std": 0.1746826171875
+    },
+    {
+        "sample_name": "sample_20",
+        "img_name": "ISIC_0031212.jpg",
+        "predicted_class": "Pigmented Benign Keratosis",
+        "confidence": 0.7657952904701233,
+        "heatmap_min": 0.0,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.06756591796875,
+        "heatmap_std": 0.19091796875
+    }
+]

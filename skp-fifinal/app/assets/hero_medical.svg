@@ -1,0 +1,235 @@
+<svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: auto; max-width: 500px; display: block; margin: auto; overflow: visible;">
+  <defs>
+    <!-- Wireframe Gradient -->
+    <linearGradient id="wireframe-grad" x1="140" y1="110" x2="340" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#14B8A6" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.3" />
+    </linearGradient>
+
+    <!-- Scan Line Gradient -->
+    <linearGradient id="scan-beam-grad" x1="120" y1="0" x2="380" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0" />
+      <stop offset="30%" stop-color="#14B8A6" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#14B8A6" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Base Platform Fill -->
+    <radialGradient id="platform-fill" cx="250" cy="410" r="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.6" />
+      <stop offset="70%" stop-color="#0F172A" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.4" />
+    </radialGradient>
+
+    <!-- General Radial Glow -->
+    <radialGradient id="hologram-glow" cx="250" cy="250" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#14B8A6" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Glow Filter -->
+    <filter id="glow-filter" x="-20%" y="-20%" width="140%" height="140%" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    /* CSS animations inside SVG for independent movement */
+    @keyframes sway-hologram {
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(0.5deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
+    }
+    @keyframes sway-head {
+      0% { transform: rotateY(-4deg) rotateX(1deg); }
+      50% { transform: rotateY(4deg) rotateX(-1deg); }
+      100% { transform: rotateY(-4deg) rotateX(1deg); }
+    }
+    @keyframes rotate-clockwise {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes rotate-counter {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes scan-beam {
+      0% { transform: translateY(0px); opacity: 0; }
+      5% { opacity: 0.8; }
+      50% { opacity: 0.8; }
+      55% { opacity: 0; }
+      100% { transform: translateY(300px); opacity: 0; }
+    }
+    @keyframes cube-float {
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(4deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
+    }
+    @keyframes dot-flash {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.9; }
+    }
+    
+    .hologram-group {
+      animation: sway-hologram 8s ease-in-out infinite;
+      transform-origin: 250px 250px;
+    }
+    .head-wireframe {
+      animation: sway-head 9s ease-in-out infinite;
+      transform-origin: 250px 250px;
+    }
+    .scanner-ring-1 {
+      animation: rotate-clockwise 22s linear infinite;
+      transform-origin: 250px 250px;
+    }
+    .scanner-ring-2 {
+      animation: rotate-counter 18s linear infinite;
+      transform-origin: 250px 250px;
+    }
+    .scanner-ring-3 {
+      animation: rotate-clockwise 26s linear infinite;
+      transform-origin: 250px 250px;
+    }
+    .cube-group {
+      animation: cube-float 6s ease-in-out infinite;
+      transform-origin: 405px 165px;
+    }
+    .scan-beam-line {
+      animation: scan-beam 5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    .pulsing-node {
+      animation: dot-flash 3s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Deep Blue Radial Ambient Glow -->
+  <circle cx="250" cy="250" r="220" fill="url(#hologram-glow)" />
+
+  <!-- Base Grid Lines (Projector effect) -->
+  <g stroke="#3B82F6" stroke-width="0.5" opacity="0.15">
+    <line x1="150" y1="410" x2="250" y2="250" />
+    <line x1="350" y1="410" x2="250" y2="250" />
+    <line x1="250" y1="430" x2="250" y2="250" />
+  </g>
+
+  <!-- Main Hologram Group -->
+  <g class="hologram-group">
+    
+    <!-- Base Projection Platform -->
+    <ellipse cx="250" cy="410" rx="140" ry="22" fill="url(#platform-fill)" stroke="#3B82F6" stroke-width="2" filter="url(#glow-filter)" />
+    <ellipse cx="250" cy="410" rx="120" ry="18" stroke="#14B8A6" stroke-width="1.2" stroke-dasharray="8 4" opacity="0.6" />
+    <ellipse cx="250" cy="410" rx="90" ry="14" stroke="#3B82F6" stroke-width="0.75" stroke-dasharray="4 2" opacity="0.4" />
+
+    <!-- 3D Holographic Wireframe Head Mesh -->
+    <g class="head-wireframe">
+      
+      <!-- Horizontal Wireframe Contour Lines -->
+      <path d="M 200,135 C 230,125 270,125 300,135" stroke="url(#wireframe-grad)" stroke-width="1" opacity="0.5" />
+      <path d="M 175,175 C 220,155 280,155 325,175" stroke="url(#wireframe-grad)" stroke-width="1" opacity="0.6" />
+      <path d="M 160,215 C 210,190 290,190 338,215" stroke="url(#wireframe-grad)" stroke-width="1.2" opacity="0.75" />
+      <path d="M 152,255 C 205,230 295,230 338,255" stroke="url(#wireframe-grad)" stroke-width="1.2" opacity="0.75" />
+      <path d="M 155,295 C 200,270 290,270 328,295" stroke="url(#wireframe-grad)" stroke-width="1" opacity="0.6" />
+      <path d="M 165,335 C 205,315 280,315 310,335" stroke="url(#wireframe-grad)" stroke-width="1" opacity="0.5" />
+      <path d="M 195,375 C 220,365 265,365 285,375" stroke="url(#wireframe-grad)" stroke-width="1" opacity="0.4" />
+
+      <!-- Vertical Wireframe Contour Lines -->
+      <!-- Profile Curve -->
+      <path d="M 250,110 C 200,110 180,140 170,180 C 165,200 160,210 150,225 C 140,240 135,248 155,252 C 145,260 140,268 155,272 C 145,280 145,288 155,292 C 148,310 140,325 165,338 C 190,350 220,370 230,410"
+            stroke="url(#wireframe-grad)" stroke-width="2.2" fill="none" stroke-linecap="round" filter="url(#glow-filter)" />
+      
+      <!-- Rear Curve (Back of Head) -->
+      <path d="M 250,110 C 310,110 340,150 340,210 C 340,270 330,330 290,380 C 270,400 250,405 230,410"
+            stroke="url(#wireframe-grad)" stroke-width="1.5" fill="none" opacity="0.6" />
+
+      <!-- Intermediate Vertical Contours (3D volume lines) -->
+      <path d="M 250,110 C 230,120 205,150 195,190 C 190,210 185,225 175,240 C 165,255 165,260 178,264 C 170,274 170,280 178,284 C 172,298 168,315 185,328 C 205,340 230,360 240,410"
+            stroke="url(#wireframe-grad)" stroke-width="1" fill="none" opacity="0.4" />
+            
+      <path d="M 250,110 C 270,120 295,150 295,190 C 295,230 285,260 278,280 C 270,300 265,320 270,340 C 275,360 260,385 250,410"
+            stroke="url(#wireframe-grad)" stroke-width="1" fill="none" opacity="0.45" />
+
+      <path d="M 250,110 C 290,120 318,150 318,200 C 318,250 308,290 298,320 C 288,350 270,375 250,410"
+            stroke="url(#wireframe-grad)" stroke-width="1" fill="none" opacity="0.4" />
+
+      <!-- Neural Network Nodes on the mesh -->
+      <circle cx="250" cy="110" r="3" fill="#3B82F6" class="pulsing-node" style="animation-delay: 0s;" />
+      <circle cx="170" cy="180" r="3" fill="#14B8A6" class="pulsing-node" style="animation-delay: 0.5s;" />
+      <circle cx="150" cy="225" r="4" fill="#3B82F6" filter="url(#glow-filter)" class="pulsing-node" style="animation-delay: 1.0s;" />
+      <circle cx="155" cy="272" r="3" fill="#14B8A6" class="pulsing-node" style="animation-delay: 1.5s;" />
+      <circle cx="165" cy="338" r="3.5" fill="#3B82F6" class="pulsing-node" style="animation-delay: 2.0s;" />
+      <circle cx="340" cy="210" r="3" fill="#14B8A6" class="pulsing-node" style="animation-delay: 0.8s;" />
+      <circle cx="290" cy="380" r="3.5" fill="#3B82F6" class="pulsing-node" style="animation-delay: 2.3s;" />
+      <circle cx="195" cy="190" r="2.5" fill="#3B82F6" opacity="0.7" />
+      <circle cx="295" cy="190" r="2.5" fill="#14B8A6" opacity="0.7" />
+      <circle cx="278" cy="280" r="2.5" fill="#3B82F6" opacity="0.7" />
+    </g>
+
+    <!-- Animated 3D Circular Scanner Rings (Dashed, tilted) -->
+    <!-- Ring 1 (Tilted & rotates clockwise) -->
+    <g transform="translate(250, 240) rotate(-15) translate(-250, -240)" class="scanner-ring-1">
+      <ellipse cx="250" cy="240" rx="160" ry="40" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="12 8" opacity="0.55" />
+    </g>
+    
+    <!-- Ring 2 (Tilted counter-wise & rotates counter-clockwise) -->
+    <g transform="translate(250, 240) rotate(20) translate(-250, -240)" class="scanner-ring-2">
+      <ellipse cx="250" cy="240" rx="145" ry="32" stroke="#14B8A6" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.65" />
+    </g>
+
+    <!-- Ring 3 (Horizontal & rotates clockwise) -->
+    <g transform="translate(250, 240) rotate(5) translate(-250, -240)" class="scanner-ring-3">
+      <ellipse cx="250" cy="240" rx="175" ry="45" stroke="#3B82F6" stroke-width="0.75" stroke-dasharray="30 15 5 15" opacity="0.4" />
+    </g>
+
+    <!-- Scanner Laser Beam (Scanning sweep effect) -->
+    <!-- Constrained to scan height X: 110-390, Y: 110-380 -->
+    <g transform="translate(0, 110)">
+      <line class="scan-beam-line" x1="120" y1="0" x2="380" y2="0" stroke="url(#scan-beam-grad)" stroke-width="3" filter="url(#glow-filter)" />
+    </g>
+
+    <!-- Floating Background Particles (Slow random-like floating) -->
+    <g opacity="0.5" stroke="#3B82F6" stroke-width="0.5">
+      <line x1="80" y1="180" x2="110" y2="150" opacity="0.3" />
+      <line x1="110" y1="150" x2="130" y2="200" opacity="0.3" />
+      <circle cx="80" cy="180" r="2.5" fill="#3B82F6" class="pulsing-node" style="animation-delay: 0.2s;" />
+      <circle cx="110" cy="150" r="1.5" fill="#14B8A6" />
+      <circle cx="130" cy="200" r="2" fill="#3B82F6" />
+
+      <line x1="390" y1="280" x2="420" y2="250" opacity="0.3" />
+      <line x1="420" y1="250" x2="430" y2="310" opacity="0.3" />
+      <circle cx="390" cy="280" r="1.5" fill="#14B8A6" />
+      <circle cx="420" cy="250" r="2.5" fill="#3B82F6" class="pulsing-node" style="animation-delay: 1.2s;" />
+      <circle cx="430" cy="310" r="2" fill="#3B82F6" />
+      
+      <circle cx="210" cy="80" r="2" fill="#14B8A6" class="pulsing-node" style="animation-delay: 1.8s;" />
+      <circle cx="300" cy="75" r="1.5" fill="#3B82F6" />
+    </g>
+
+    <!-- Floating Holographic AI Cube (Top-Right) -->
+    <g class="cube-group">
+      <!-- 3D Isometric Cube outlines -->
+      <!-- Top Face -->
+      <path d="M 405 142 L 425 132 L 445 142 L 425 152 Z" fill="#1E293B" fill-opacity="0.5" stroke="#3B82F6" stroke-width="1.2" />
+      <!-- Left Face -->
+      <path d="M 405 142 L 425 152 L 425 174 L 405 164 Z" fill="#0F172A" fill-opacity="0.6" stroke="#3B82F6" stroke-width="1.2" />
+      <!-- Right Face -->
+      <path d="M 445 142 L 425 152 L 425 174 L 445 164 Z" fill="#1E293B" fill-opacity="0.6" stroke="#3B82F6" stroke-width="1.2" />
+      <!-- Inner Glowing Core -->
+      <circle cx="425" cy="153" r="4.5" fill="#14B8A6" filter="url(#glow-filter)" class="pulsing-node" />
+      <!-- Text 'AI' centered in the cube -->
+      <text x="425" y="157" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="9" font-weight="900" text-anchor="middle" letter-spacing="-0.5" opacity="0.95">AI</text>
+    </g>
+    
+    <!-- Decorative Medical cross marks -->
+    <g stroke="#14B8A6" stroke-width="1.5" opacity="0.6" stroke-linecap="round">
+      <path d="M 120 120 H 128 M 124 116 V 124" />
+      <path d="M 370 360 H 378 M 374 356 V 364" />
+    </g>
+  </g>
+</svg>

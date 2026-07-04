@@ -1,0 +1,74 @@
+================================================================================
+             HAM10000 DATASET LESION STRUCTURE ANALYSIS REPORT
+             Generated: 2026-06-12 12:52:17
+================================================================================
+
+SECTION 1: CORE METRICS
+--------------------------------------------------------------------------------
+  Total Images:                       10,015
+  Total Unique Lesions:               7,470
+  Average Images per Lesion:          1.3407
+  Median Images per Lesion:           1.0
+  Maximum Images per Lesion:          6
+  Single-image Lesions:               5,514
+  Multi-image Lesions:                1,956
+  Dataset Duplication Percentage:     25.41%
+
+SECTION 2: IMAGE-PER-LESION DISTRIBUTION
+--------------------------------------------------------------------------------
+  Images/Lesion   Lesion Count    Percentage     
+  -------------   ------------    ----------     
+  1               5,514           73.82         %
+  2               1,423           19.05         %
+  3               490             6.56          %
+  4               34              0.46          %
+  5               5               0.07          %
+  6               4               0.05          %
+
+SECTION 3: PER-CLASS LESION ANALYSIS
+--------------------------------------------------------------------------------
+  Class    Clinical Name             Images       Lesions      Dup Rate  
+  -----    -------------             ------       -------      --------  
+  akiec    Actinic Keratoses         327          228          1.43      
+  bcc      Basal Cell Carcinoma      514          327          1.57      
+  bkl      Benign Keratosis          1,099        727          1.51      
+  df       Dermatofibroma            115          73           1.58      
+  mel      Melanoma                  1,113        614          1.81      
+  nv       Melanocytic Nevi          6,705        5,403        1.24      
+  vasc     Vascular Lesions          142          98           1.45      
+
+SECTION 4: RESEARCH JUSTIFICATION FOR LESION-LEVEL SPLITTING
+--------------------------------------------------------------------------------
+  In medical imaging classification, data splits must occur at the patient
+  or lesion level rather than the individual image level. The HAM10000
+  dataset exhibits a significant many-to-one mapping, where 1,956
+  lesions (26.18%) are represented by more than one image.
+  Splitting images randomly into train, validation, and test sets without
+  respect to the lesion identity results in the presence of highly similar
+  or near-identical images of the same physical lesion across the splits.
+  This violates key statistical validation assumptions and invalidates model
+  generalizability metrics.
+
+SECTION 5: DATA LEAKAGE DISCUSSION
+--------------------------------------------------------------------------------
+  Image-level splitting causes severe data leakage. If a lesion has
+  multiple views, and one view is assigned to the training partition while
+  another view is placed in the test partition, the model is evaluated on
+  unseen images of already seen instances. Consequently, the model may
+  memorize lesion-specific characteristics (e.g., patient-specific skin
+  texture, lighting, background artifacts) instead of learning generalized
+  clinical features. This leads to artificially inflated test performance
+  and subsequent failure when deployed in clinical environments.
+
+SECTION 6: METHODOLOGY IMPLICATIONS
+--------------------------------------------------------------------------------
+  1. The dataset splitting strategy must partition on unique 'lesion_id'
+     to ensure no lesion spans across training, validation, or test sets.
+  2. Stratification should be performed at the lesion level to maintain
+     representative class distributions across splits.
+  3. The true independent sample size for statistical analysis is 7,470
+     (unique lesions) rather than the total image count of 10,015.
+
+================================================================================
+             End of Report. Saved to: C:\Users\ASUS\Desktop\SkinPrj\results\lesion_analysis.txt
+================================================================================

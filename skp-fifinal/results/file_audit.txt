@@ -1,0 +1,15 @@
+# XDerma File Audit Report
+
+This report audits the files in the workspace to detect duplicate files or stale compiled Python (`.pyc`) cache files.
+
+## 1. Duplicate File Analysis
+
+We ran a recursive search across the workspace for `gradcam_utils.py` and `app.py`:
+* **`gradcam_utils.py` instances:** Exactly one instance found at `c:\Users\ASUS\Desktop\SkinPrj\app\gradcam_utils.py`.
+* **`app.py` instances:** Exactly one instance found at `c:\Users\ASUS\Desktop\SkinPrj\app\app.py`.
+
+There are no duplicate copies of the core Streamlit application or utility library in the workspace directories (such as `src/`, `scripts/`, or root).
+
+## 2. Stale Pycache File Analysis
+
+A search for compiled Python bytecode files (`.pyc`) returned **0 matches** in the workspace directories. Stale pre-compiled files are not present in the directories scanned.

@@ -1,0 +1,36 @@
+{
+    "dataset_name": "HAM10000",
+    "total_images": 10015,
+    "total_lesions": 7470,
+    "classes": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+    ],
+    "class_counts": {
+        "akiec": 327,
+        "bcc": 514,
+        "bkl": 1099,
+        "df": 115,
+        "mel": 1113,
+        "nv": 6705,
+        "vasc": 142
+    },
+    "class_distribution_percent": {
+        "akiec": 3.2651,
+        "bcc": 5.1323,
+        "bkl": 10.9735,
+        "df": 1.1483,
+        "mel": 11.1133,
+        "nv": 66.9496,
+        "vasc": 1.4179
+    },
+    "multi_image_lesions": 1956,
+    "multi_image_percentage": 26.1847,
+    "dataset_path": "D:\\SkinDS\\SkinDataSet",
+    "generation_timestamp": "2026-06-12 12:52:17"
+}

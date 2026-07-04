@@ -1,0 +1,1298 @@
+timestamp: 2026-06-17 09:45:38
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 3.666254
+softmax probability: 0.474048
+heatmap min: 0.399658
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:17
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 9.329172
+softmax probability: 0.948809
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:19
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 10.467162
+softmax probability: 0.995092
+heatmap min: 0.184326
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:22
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.391135
+softmax probability: 0.720361
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:24
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 8.008754
+softmax probability: 0.882143
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:27
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 4.490973
+softmax probability: 0.392256
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:29
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 6.980071
+softmax probability: 0.422996
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:31
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 4.548460
+softmax probability: 0.431270
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:34
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 4.402397
+softmax probability: 0.487263
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:36
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.663795
+softmax probability: 0.825478
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:38
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 6.817661
+softmax probability: 0.489166
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:41
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 9.017795
+softmax probability: 0.992362
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:43
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 8.518905
+softmax probability: 0.925340
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:45
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 8.580794
+softmax probability: 0.774750
+heatmap min: 0.281982
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:48
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 9.129207
+softmax probability: 0.987643
+heatmap min: 0.088318
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:50
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 9.189194
+softmax probability: 0.859759
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:52
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 5.267019
+softmax probability: 0.596802
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:55
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 8.523067
+softmax probability: 0.983765
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:57
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.821297
+softmax probability: 0.724833
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:46:59
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 5.878343
+softmax probability: 0.450092
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 09:47:01
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 6.807986
+softmax probability: 0.769650
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:06:47
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 3.666254
+softmax probability: 0.474048
+heatmap min: 0.399658
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:08:41
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 6.849166
+softmax probability: 0.885553
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:14:30
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 8.510749
+softmax probability: 0.955578
+heatmap min: 0.050507
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:14:59
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 3.666254
+softmax probability: 0.474048
+heatmap min: 0.399658
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:20:16
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 3.666254
+softmax probability: 0.474048
+heatmap min: 0.399658
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:20:39
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 6.849166
+softmax probability: 0.885553
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:26:17
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 6.849166
+softmax probability: 0.885553
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:27:24
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 4.774997
+softmax probability: 0.347115
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:31:03
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 6.849166
+softmax probability: 0.885553
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:32:33
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 8.510749
+softmax probability: 0.955578
+heatmap min: 0.050507
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:37:32
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 6.849166
+softmax probability: 0.885553
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:49:06
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 4.774997
+softmax probability: 0.347115
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:55:44
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 3.666254
+softmax probability: 0.474048
+heatmap min: 0.399658
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:59:01
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 4.274072
+softmax probability: 0.423189
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:59:04
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.360167
+softmax probability: 0.966926
+heatmap min: 0.260254
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:59:06
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 9.554799
+softmax probability: 0.996644
+heatmap min: 0.064392
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:59:08
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 8.546335
+softmax probability: 0.903559
+heatmap min: 0.032837
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 10:59:10
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 12.864099
+softmax probability: 0.999956
+heatmap min: 0.546875
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-17 12:20:35
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 6.849166
+softmax probability: 0.885553
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-24 11:33:45
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-24 11:37:06
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 4.615073
+softmax probability: 0.360725
+heatmap min: 0.257568
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-24 11:49:26
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-24 13:19:19
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 9.219310
+softmax probability: 0.996697
+heatmap min: 0.305420
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-24 13:19:51
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 6.516852
+softmax probability: 0.853420
+heatmap min: 0.283203
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-24 13:20:25
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 4.615073
+softmax probability: 0.360725
+heatmap min: 0.257568
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-24 13:22:12
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-24 13:24:29
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-24 15:04:46
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-24 15:06:56
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 4.615073
+softmax probability: 0.360725
+heatmap min: 0.257568
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:19:36
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:20:24
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:22:56
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:29:47
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:30:26
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:35:45
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:36:10
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:36:25
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:36:30
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:36:35
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:36:40
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:36:45
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:36:51
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:36:51
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:37:02
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:37:07
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:37:12
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:37:17
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:37:22
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:37:27
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:37:32
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:37:36
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-27 14:38:04
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 12:45:32
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 12:46:43
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 12:47:47
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 12:49:12
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 12:56:22
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 12:57:19
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 12:58:55
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:01:15
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:02:55
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:03:51
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 6.516852
+softmax probability: 0.853420
+heatmap min: 0.283203
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:04:34
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 4.615073
+softmax probability: 0.360725
+heatmap min: 0.257568
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:06:00
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 13.364533
+softmax probability: 0.991787
+heatmap min: 0.306396
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:06:54
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:21:12
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:24:56
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:25:27
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:27:02
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:27:45
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:30:22
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:41:50
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 13:46:15
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 14:14:24
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 14:17:19
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 14:42:33
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 14:45:30
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 14:59:16
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 15:03:54
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 2.460225
+softmax probability: 0.493811
+heatmap min: 0.312744
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 15:15:32
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 15:23:20
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-28 15:24:29
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 16:09:40
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 23:37:24
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 23:39:02
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 23:39:35
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 23:41:13
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 23:41:32
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 23:48:58
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 23:50:18
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 23:51:17
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 23:52:44
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 23:54:48
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 7.814399
+softmax probability: 0.917695
+heatmap min: 0.000000
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-06-29 23:59:34
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-07-01 09:38:40
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-07-02 12:39:07
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------
+timestamp: 2026-07-02 12:44:28
+model path: models/skin15_best.keras
+model input shape: (None, 224, 224, 3)
+model output shape: (None, 15)
+selected Grad-CAM layer: top_conv
+logits value: 11.419456
+softmax probability: 0.999668
+heatmap min: 0.029221
+heatmap max: 1.000000
+heatmap shape: (7, 7)
+--------------------------------------------------

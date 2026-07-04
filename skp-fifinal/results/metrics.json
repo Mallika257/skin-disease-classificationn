@@ -1,0 +1,28 @@
+{
+    "num_classes": 15,
+    "class_names": [
+        "Acne",
+        "Actinic Keratosis",
+        "Basal Cell Carcinoma",
+        "Chickenpox",
+        "Dermato Fibroma",
+        "Dyshidrotic Eczema",
+        "Melanoma",
+        "Nail Fungus",
+        "Nevus",
+        "Normal Skin",
+        "Pigmented Benign Keratosis",
+        "Ringworm",
+        "Seborrheic Keratosis",
+        "Squamous Cell Carcinoma",
+        "Vascular Lesion"
+    ],
+    "top1_accuracy": 0.9162717219589257,
+    "top3_accuracy": 0.9726171669299631,
+    "macro_precision": 0.7687410323836538,
+    "macro_recall": 0.7194623181140481,
+    "macro_f1": 0.7187003374700481,
+    "weighted_precision": 0.9160803413191744,
+    "weighted_recall": 0.9162717219589257,
+    "weighted_f1": 0.9105974139879848
+}

@@ -1,0 +1,31 @@
+# XDerma Grad-CAM Import Audit
+
+This document lists all occurrences, import statements, and call sites of `generate_gradcam` and `gradcam_utils` across the workspace.
+
+## 1. Imports and Call Sites in Main Application
+* **File:** `app/app.py`
+  * **Line 20:** `from gradcam_utils import generate_gradcam` (Imports the utility module)
+  * **Line 105:** Calls `generate_gradcam` for the test image.
+  * **Line 279:** Calls `generate_gradcam` when a user uploads an image.
+
+## 2. Imports and Call Sites in Audit/Diagnostic Scripts
+* **File:** `scripts/visual_comparison.py`
+  * **Line 19:** `from gradcam_utils import generate_gradcam`
+  * **Line 83:** Calls `st_gradcam_res = generate_gradcam(...)`
+* **File:** `scripts/verify_gradcam_fix.py`
+  * **Line 17:** `from gradcam_utils import generate_gradcam, find_last_conv_layer, generate_gradcam_heatmap`
+  * **Line 60:** Calls `gradcam_res = generate_gradcam(...)`
+* **File:** `scripts/validate_deployment.py`
+  * **Line 109:** `from gradcam_utils import generate_gradcam`
+  * **Line 111:** Calls `gradcam_res = generate_gradcam(...)`
+* **File:** `scripts/run_gradcampp_comparison.py`
+  * **Line 20:** `from gradcam_utils import generate_gradcam, generate_gradcam_heatmap, generate_gradcam_plus_plus_heatmap`
+  * **Line 80:** Calls `generate_gradcam(...)`
+  * **Line 81:** Calls `generate_gradcam(...)`
+* **File:** `scripts/generate_after.py`
+  * **Line 19:** `from gradcam_utils import generate_gradcam, find_last_conv_layer`
+  * **Line 74:** Calls `gradcam_res = generate_gradcam(...)`
+
+## 3. Findings
+* There are no duplicate versions of `gradcam_utils.py` in the workspace; only one source file exists at `app/gradcam_utils.py`.
+* All validation and testing scripts route to the single `app/gradcam_utils.py` implementation by adding the `app/` directory dynamically to their system path (`sys.path.insert(0, app_dir)`).

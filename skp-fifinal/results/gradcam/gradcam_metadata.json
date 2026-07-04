@@ -1,0 +1,23 @@
+{
+    "image_name": "ISIC_0029176.jpg",
+    "predicted_class": "bcc",
+    "confidence": 0.6226228475570679,
+    "top_3_predictions": [
+        {
+            "class_code": "bcc",
+            "class_name": "Basal Cell Carcinoma",
+            "probability": 0.6226228475570679
+        },
+        {
+            "class_code": "bkl",
+            "class_name": "Benign Keratosis",
+            "probability": 0.2018086016178131
+        },
+        {
+            "class_code": "nv",
+            "class_name": "Melanocytic Nevus",
+            "probability": 0.09926102310419083
+        }
+    ],
+    "timestamp": "2026-06-12 15:22:32"
+}
